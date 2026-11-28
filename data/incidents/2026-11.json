@@ -3793,6 +3793,93 @@
       ],
       "created_at": "2026-11-28",
       "updated_at": "2026-11-28"
+    },
+    {
+      "id": "2026-11-27-gmo-pepabo",
+      "org": "gmo-pepabo",
+      "org_name": "GMOペパボ株式会社",
+      "org_aliases": [
+        "GMOペパボ",
+        "ペパボ",
+        "ロリポップ！レンタルサーバー",
+        "ロリポップ",
+        "lolipop.jp",
+        "pepabo.com"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "GMOペパボ 内部システムへの不正アクセスによる「ロリポップ！」顧客情報の漏えい",
+      "summary": "内部システムに認証情報を使った不正アクセスがあり、データ分析基盤を経由して「ロリポップ！レンタルサーバー」など 4 サービスの顧客情報 516,564 件が外部に持ち出された可能性。一部顧客では平文保存されていた FTP・WebDAV や Basic 認証のパスワードも含まれる。カード・口座情報は含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "窃取された認証情報で内部システムに侵入し、データ分析基盤からデータを持ち出し",
+      "data_types": [
+        "name",
+        "address",
+        "email",
+        "birthday",
+        "credential"
+      ],
+      "affected": 516564,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-11-24",
+      "disclosed_at": "2026-11-27",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "GMOペパボ株式会社",
+          "url": "https://pepabo.com/news/information/202611271430/",
+          "published_at": "2026-11-27",
+          "title": "当社サービスに対する不正アクセスによるお客様情報の漏えいについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "official",
+          "publisher": "ロリポップ！",
+          "url": "https://lolipop.jp/info/news/8279/",
+          "published_at": "2026-11-27",
+          "title": "「ロリポップ！レンタルサーバー」および関連サービスに対する不正アクセスによるお客様情報の漏えいについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/11/28/110735",
+          "published_at": "2026-11-28",
+          "title": "GMOペパボへの不正アクセスについてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-24",
+          "kind": "detected",
+          "text": "データ分析基盤の監査ログで不審なデータダウンロードを検知。使用された認証情報を無効化しアクセス経路を遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "updated",
+          "text": "漏えいの可能性があるパスワードの強制リセットを完了し、総務省へ報告",
+          "source": 0
+        },
+        {
+          "date": "2026-11-27",
+          "kind": "disclosed",
+          "text": "公表し対象顧客へ個別連絡。対象はロリポップ！レンタルサーバー、デプロイナウ、AIホームページ、AIエージェントクラウド。住所は郵便番号・都道府県のみ。捜査機関と連携し調査継続",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "hosting-provider",
+        "credential-theft",
+        "member-info",
+        "web-service"
+      ],
+      "created_at": "2026-11-29",
+      "updated_at": "2026-11-29"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T05:20:00+09:00",
+  "stats": {
+    "collected": 5,
+    "candidates": 4,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "GMOペパボの内部システムに不正アクセスがあり、「ロリポップ！」など 4 サービスの顧客情報 516,564 件が持ち出された可能性。平文保存のパスワード（Basic 認証 105,608 件など）も含まれ、ホスティング事業者の大規模事案となった。",
+      "incidents": [
+        "2026-11-27-gmo-pepabo"
+      ]
+    }
+  ],
+  "new": [
+    "2026-11-27-gmo-pepabo"
+  ],
+  "updated": [],
+  "skipped": []
+}

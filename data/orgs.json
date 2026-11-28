@@ -1987,5 +1987,24 @@
   "first": "2026-11-27",
   "last": "2026-11-27",
   "affected_total": 163953
+ },
+ "gmo-pepabo": {
+  "name": "GMOペパボ株式会社",
+  "aliases": [
+   "GMOペパボ",
+   "ペパボ",
+   "ロリポップ！レンタルサーバー",
+   "ロリポップ",
+   "lolipop.jp",
+   "pepabo.com"
+  ],
+  "industry": "it",
+  "country": "JP",
+  "incidents": [
+   "2026-11-27-gmo-pepabo"
+  ],
+  "first": "2026-11-27",
+  "last": "2026-11-27",
+  "affected_total": 516564
  }
 }
