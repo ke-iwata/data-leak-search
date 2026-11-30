@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:30:00+09:00",
+  "stats": {
+    "collected": 11,
+    "candidates": 5,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "EC サイトの被害が続く。大丸松坂屋百貨店はオンラインストアのアドレス帳機能の不正利用で 88 万件が流出、六花亭は決済画面改ざんでカード情報約 8,000 件の流出可能性。",
+      "incidents": [
+        "2026-11-30-daimaru-matsuzakaya",
+        "2026-11-18-rokkatei"
+      ]
+    },
+    {
+      "text": "配送マッチング「ピックゴー」への不正アクセスで、委託元の 7NOW・日本郵便・出前館など複数社の顧客情報に影響が広がっている。",
+      "incidents": [
+        "2026-11-02-cbcloud"
+      ]
+    },
+    {
+      "text": "内閣府沖縄総合事務局で Microsoft 365 の 15 アカウントが認証情報の不正利用で侵入され、約 2 年分のメールに含まれる個人情報が漏えいしたおそれ。",
+      "incidents": [
+        "2026-11-27-okinawa-general-bureau"
+      ]
+    },
+    {
+      "text": "海外では Decathlon の外部委託先が侵害され、約 13.8 万件の顧客注文・配送情報が公開された（HIBP 経由）。",
+      "incidents": [
+        "2026-11-30-decathlon"
+      ]
+    }
+  ],
+  "new": [
+    "2026-11-18-rokkatei",
+    "2026-11-02-cbcloud",
+    "2026-11-27-okinawa-general-bureau",
+    "2026-11-30-daimaru-matsuzakaya",
+    "2026-11-30-decathlon"
+  ],
+  "updated": [],
+  "skipped": []
+}

@@ -3880,6 +3880,383 @@
       ],
       "created_at": "2026-11-29",
       "updated_at": "2026-11-29"
+    },
+    {
+      "id": "2026-11-18-rokkatei",
+      "org": "rokkatei",
+      "org_name": "六花亭",
+      "org_aliases": [
+        "六花亭オンラインショップ",
+        "rokkatei.co.jp"
+      ],
+      "industry": "manufacturing",
+      "country": "JP",
+      "title": "六花亭 オンラインショップの決済画面改ざんによるカード情報・個人情報流出の可能性",
+      "summary": "菓子メーカーの六花亭が運営する「六花亭オンラインショップ」が不正アクセスを受け、決済画面のプログラムが改ざんされた。2026 年 10 月 21 日から 11 月 18 日までに入力されたカード情報約 8,000 件（セキュリティコード含む）が外部に送信された可能性があり、第二報で氏名・住所・電話番号・メールアドレスも対象となる可能性が判明した。カードの不正利用 1 件を確認している。",
+      "cause": "unauthorized_access",
+      "vector": "不正アクセスにより決済画面のプログラムを改ざんされ、入力情報を外部へ送信",
+      "data_types": [
+        "card",
+        "name",
+        "address",
+        "phone",
+        "email"
+      ],
+      "affected": 8000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-10-21",
+      "detected_at": "2026-11-18",
+      "disclosed_at": "2026-11-18",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "六花亭",
+          "url": "https://www.rokkatei.co.jp/news/info/20261121-25796/",
+          "published_at": "2026-11-21",
+          "title": "【第二報】「六花亭オンラインショップ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193155",
+          "published_at": "2026-11-30",
+          "title": "通販サイトに不正アクセス、個人情報流出のおそれ - 六花亭"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-21",
+          "kind": "occurred",
+          "text": "この日 21 時以降に決済画面で入力された情報が流出対象（11 月 18 日 11 時まで）",
+          "source": 0
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "detected",
+          "text": "不正アクセスを確認し、同日オンラインショップを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "disclosed",
+          "text": "第一報を公表。カード情報約 8,000 件の流出可能性（第一報本文は未読、件数は第二報と報道による）",
+          "source": 0
+        },
+        {
+          "date": "2026-11-20",
+          "kind": "updated",
+          "text": "利用者からの申し出でカードの不正利用 1 件を確認",
+          "source": 0
+        },
+        {
+          "date": "2026-11-21",
+          "kind": "updated",
+          "text": "第二報。カード情報に加え氏名・郵便番号・住所・電話番号・メールアドレスも流出の可能性。個人情報保護委員会へ報告、警察に被害届。その他データは調査継続",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "payment-skimming",
+        "food-service"
+      ],
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": "2026-11-02-cbcloud",
+      "org": "cbcloud",
+      "org_name": "CBcloud株式会社",
+      "org_aliases": [
+        "CBcloud",
+        "ピックゴー",
+        "PickGo",
+        "cb-cloud.com"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "CBcloud 配送マッチング「ピックゴー」法人向けサービスへの不正アクセスによる個人情報流出",
+      "summary": "荷主と配送ドライバーをつなぐ「ピックゴー」の法人向けサービスがシステムの不具合を悪用した不正アクセスを受け、荷主企業の担当者情報、集荷・届け先の氏名や住所、ドライバーの氏名・連絡先・車両番号・配送中の位置情報などが流出した可能性。委託元の 7NOW（約 16.9 万件）、日本郵便（3,763 件）、出前館などが自社顧客への影響を公表した。CBcloud 自身は総件数を公表しておらず、カード・口座情報やパスワードは含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "国外からのアクセスでシステムの不具合を悪用され、アカウントを不正利用された",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-11-01",
+      "detected_at": "2026-11-01",
+      "disclosed_at": "2026-11-02",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "日本郵便株式会社",
+          "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/414336381813.html",
+          "published_at": "2026-11-05",
+          "title": "当社の委託先における不正アクセスによるお客さま情報の漏えいについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "official",
+          "publisher": "CBcloud株式会社",
+          "url": "https://cb-cloud.com/news/AJZDw0h3",
+          "published_at": null,
+          "title": "「ピックゴー」への不正アクセス及び個人情報流出の可能性について（第1報）"
+        },
+        {
+          "role": "secondary",
+          "trust": "official",
+          "publisher": "CBcloud株式会社",
+          "url": "https://cb-cloud.com/news/MC7mDLUO",
+          "published_at": null,
+          "title": "「ピックゴー」への不正アクセス及び個人情報流出の可能性について（第2報）"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2153737.html",
+          "published_at": "2026-11-05",
+          "title": "「ピックゴー」に不正アクセス、顧客やドライバーの情報流出の可能性"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193492",
+          "published_at": "2026-11-30",
+          "title": "「ピックゴー」、顧客やドライバーの個人情報が流出か"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-01",
+          "kind": "occurred",
+          "text": "法人向けサービスへの第三者による不正アクセスが発生・確認。通信遮断と不正利用アカウントの停止、不具合の修正を実施",
+          "source": 0
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "disclosed",
+          "text": "CBcloud が第 1 報を公表（公表日は報道による。CBcloud の公表文は本文を取得できず）。委託元の日本郵便へ第一報",
+          "source": 3
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "updated",
+          "text": "第 2 報で流出可能性のある情報の範囲を公表。7NOW・出前館が自社の注文者情報への影響を公表（7NOW 計 169,151 件、出前館 氏名 799 件など）",
+          "source": 3
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "updated",
+          "text": "日本郵便が委託荷物の顧客の氏名計 3,763 件（姓名 1,672 件・姓のみ 2,091 件）の漏えいを公表。個人情報保護委員会へ報告済み",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "logistics",
+        "supply-chain",
+        "contractor",
+        "vulnerability-exploit"
+      ],
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": "2026-11-27-okinawa-general-bureau",
+      "org": "okinawa-general-bureau",
+      "org_name": "内閣府 沖縄総合事務局",
+      "org_aliases": [
+        "沖縄総合事務局",
+        "ogb.go.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "内閣府沖縄総合事務局 Microsoft 365 メールボックスへの不正アクセスによる個人情報漏えいのおそれ",
+      "summary": "沖縄総合事務局がクラウドで利用する Microsoft 365 の認証情報が第三者に不正利用され、15 アカウントのメールボックスに不正アクセスを受けた。2024 年 6 月〜2026 年 7 月に送受信されたメール 68,091 件に含まれる氏名 7,900 件、メールアドレス 9,567 件、電話番号 1,343 件などが漏えいしたおそれがある。要配慮個人情報やカード情報は含まれず、具体的な被害は確認されていない。",
+      "cause": "unauthorized_access",
+      "vector": "Microsoft 365 の認証情報を第三者に不正利用されメールボックスへ侵入（取得経路は未公表）",
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "address",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-11-27",
+      "status": "disclosed",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "内閣府 沖縄総合事務局",
+          "url": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+          "published_at": "2026-11-27",
+          "title": "不正アクセスによる個人情報漏えいの可能性について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193490",
+          "published_at": "2026-11-30",
+          "title": "15件のMS 365アカウントに不正アクセス - 内閣府"
+        }
+      ],
+      "timeline": [
+        {
+          "date": null,
+          "kind": "occurred",
+          "text": "2024 年 6 月〜2026 年 7 月に 15 アカウントで送受信されたメールが対象（不正アクセスの開始日・判明日は未公表）",
+          "source": 0
+        },
+        {
+          "date": "2026-11-27",
+          "kind": "disclosed",
+          "text": "調査と再発防止策の完了を受けて公表。連絡先を確認できる本人へ順次通知。対象は氏名 7,900 件、所属・役職 1,432 件、メールアドレス 9,567 件、電話番号 1,343 件、住所 107 件。件数は項目別で、合計人数は示されていない",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "government",
+        "account-takeover",
+        "business-contacts"
+      ],
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-daimaru-matsuzakaya",
+      "org": "daimaru-matsuzakaya",
+      "org_name": "株式会社大丸松坂屋百貨店",
+      "org_aliases": [
+        "大丸松坂屋",
+        "大丸松坂屋オンラインストア",
+        "スマショピ",
+        "daimaru-matsuzakaya.com"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "大丸松坂屋百貨店 オンラインストアのアドレス帳情報 88 万件の外部流出",
+      "summary": "通信販売サイト「大丸松坂屋オンラインストア」とスマートフォン注文サービス「スマショピ」で、アドレス帳ダウンロード機能を第三者に不正利用され、顧客のアドレス帳に登録された送り主・届け先の氏名、会社名、住所、電話番号、メモ欄など 882,519 件が流出した。退会済み顧客の情報も含む。両サービスを一時停止した。",
+      "cause": "unauthorized_access",
+      "vector": "オンラインストアのアドレス帳ダウンロード機能を第三者に不正利用された",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "other"
+      ],
+      "affected": 882519,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-11-30",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193488",
+          "published_at": "2026-11-30",
+          "title": "通販サイトのアドレス帳情報が外部流出 - 大丸松坂屋"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "Security NEXT が報道（同社の公表文は公式サイトで見つけられず、公表日は報道日で代用）。オンラインストアとスマショピを一時停止し、監視とセキュリティ対策を強化",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "mobile-app",
+        "api-abuse"
+      ],
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": "2026-11-30-decathlon",
+      "org": "decathlon",
+      "org_name": "Decathlon",
+      "org_aliases": [
+        "デカトロン",
+        "decathlon.fr"
+      ],
+      "industry": "retail",
+      "country": "FR",
+      "title": "Decathlon 外部委託先への侵害による顧客の注文・配送情報の流出",
+      "summary": "フランスのスポーツ用品小売 Decathlon の外部サービス提供事業者の一つが侵害を受け、2021 年以降の顧客のメールアドレス、氏名、電話番号、住所、注文・配送情報がハッキングフォーラムで公開された。Have I Been Pwned によるとユニークなメールアドレスは 137,535 件。同社は事案を認め、パスワードは含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "外部サービス提供事業者への侵害（詳細は未確認）",
+      "data_types": [
+        "email",
+        "name",
+        "phone",
+        "address",
+        "other"
+      ],
+      "affected": 137535,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-11-22",
+      "detected_at": null,
+      "disclosed_at": "2026-11-30",
+      "status": "disclosed",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/Decathlon",
+          "published_at": "2026-11-30",
+          "title": "Decathlon (decathlon.fr) — 137,535 accounts"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-22",
+          "kind": "occurred",
+          "text": "HIBP 記載の侵害日",
+          "source": 0
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "disclosed",
+          "text": "HIBP に登録。Decathlon 自身の公表文は確認できず、公表日は HIBP 登録日で代用",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "contractor",
+        "supply-chain",
+        "leak-published",
+        "order-history"
+      ],
+      "created_at": "2026-12-01",
+      "updated_at": "2026-12-01"
     }
   ]
 }

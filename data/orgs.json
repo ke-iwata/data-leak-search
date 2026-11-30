@@ -1252,6 +1252,23 @@
   "last": "2026-11-02",
   "affected_total": 3000000
  },
+ "cbcloud": {
+  "name": "CBcloud株式会社",
+  "aliases": [
+   "CBcloud",
+   "ピックゴー",
+   "PickGo",
+   "cb-cloud.com"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-11-02-cbcloud"
+  ],
+  "first": "2026-11-02",
+  "last": "2026-11-02",
+  "affected_total": 0
+ },
  "dennys-japan": {
   "name": "株式会社デニーズジャパン",
   "aliases": [
@@ -1774,6 +1791,21 @@
   "last": "2026-11-18",
   "affected_total": 6001
  },
+ "rokkatei": {
+  "name": "六花亭",
+  "aliases": [
+   "六花亭オンラインショップ",
+   "rokkatei.co.jp"
+  ],
+  "industry": "manufacturing",
+  "country": "JP",
+  "incidents": [
+   "2026-11-18-rokkatei"
+  ],
+  "first": "2026-11-18",
+  "last": "2026-11-18",
+  "affected_total": 8000
+ },
  "osaki-electric": {
   "name": "大崎電気工業株式会社",
   "aliases": [
@@ -1972,6 +2004,21 @@
   "last": "2026-11-26",
   "affected_total": 0
  },
+ "okinawa-general-bureau": {
+  "name": "内閣府 沖縄総合事務局",
+  "aliases": [
+   "沖縄総合事務局",
+   "ogb.go.jp"
+  ],
+  "industry": "public",
+  "country": "JP",
+  "incidents": [
+   "2026-11-27-okinawa-general-bureau"
+  ],
+  "first": "2026-11-27",
+  "last": "2026-11-27",
+  "affected_total": 0
+ },
  "mext": {
   "name": "文部科学省",
   "aliases": [
@@ -2006,5 +2053,37 @@
   "first": "2026-11-27",
   "last": "2026-11-27",
   "affected_total": 516564
+ },
+ "decathlon": {
+  "name": "Decathlon",
+  "aliases": [
+   "デカトロン",
+   "decathlon.fr"
+  ],
+  "industry": "retail",
+  "country": "FR",
+  "incidents": [
+   "2026-11-30-decathlon"
+  ],
+  "first": "2026-11-30",
+  "last": "2026-11-30",
+  "affected_total": 137535
+ },
+ "daimaru-matsuzakaya": {
+  "name": "株式会社大丸松坂屋百貨店",
+  "aliases": [
+   "大丸松坂屋",
+   "大丸松坂屋オンラインストア",
+   "スマショピ",
+   "daimaru-matsuzakaya.com"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-11-30-daimaru-matsuzakaya"
+  ],
+  "first": "2026-11-30",
+  "last": "2026-11-30",
+  "affected_total": 882519
  }
 }

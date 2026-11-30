@@ -1,4 +1,20 @@
 {
+ "https://haveibeenpwned.com/Breach/Decathlon": {
+  "incident": "2026-11-30-decathlon",
+  "at": "2026-11-30"
+ },
+ "https://www.security-next.com/193488": {
+  "incident": "2026-11-30-daimaru-matsuzakaya",
+  "at": "2026-11-30"
+ },
+ "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf": {
+  "incident": "2026-11-27-okinawa-general-bureau",
+  "at": "2026-11-27"
+ },
+ "https://www.security-next.com/193490": {
+  "incident": "2026-11-27-okinawa-general-bureau",
+  "at": "2026-11-30"
+ },
  "https://www.security-next.com/193439": {
   "incident": "2026-11-27-mext",
   "at": "2026-11-27"
@@ -74,6 +90,14 @@
  "https://piyolog.hatenadiary.jp/entry/2026/11/27/004031": {
   "incident": "2026-11-19-ringbell",
   "at": "2026-11-27"
+ },
+ "https://www.rokkatei.co.jp/news/info/20261121-25796": {
+  "incident": "2026-11-18-rokkatei",
+  "at": "2026-11-21"
+ },
+ "https://www.security-next.com/193155": {
+  "incident": "2026-11-18-rokkatei",
+  "at": "2026-11-30"
  },
  "https://www.osaki.co.jp/ja/notice/20261118.html": {
   "incident": "2026-11-18-osaki-electric",
@@ -382,6 +406,26 @@
  "https://www.security-next.com/192337": {
   "incident": "2026-11-02-istyle",
   "at": "2026-11-04"
+ },
+ "https://www.post.japanpost.jp/newsrelease/pressrelease/414336381813.html": {
+  "incident": "2026-11-02-cbcloud",
+  "at": "2026-11-05"
+ },
+ "https://cb-cloud.com/news/AJZDw0h3": {
+  "incident": "2026-11-02-cbcloud",
+  "at": "2026-11-02"
+ },
+ "https://cb-cloud.com/news/MC7mDLUO": {
+  "incident": "2026-11-02-cbcloud",
+  "at": "2026-11-02"
+ },
+ "https://internet.watch.impress.co.jp/docs/news/2153737.html": {
+  "incident": "2026-11-02-cbcloud",
+  "at": "2026-11-05"
+ },
+ "https://www.security-next.com/193492": {
+  "incident": "2026-11-02-cbcloud",
+  "at": "2026-11-30"
  },
  "https://www.club-tourism.co.jp/jpn/news/2026/1031": {
   "incident": "2026-10-31-club-tourism",
