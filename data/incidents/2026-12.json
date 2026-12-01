@@ -1,0 +1,124 @@
+{
+  "month": "2026-12",
+  "incidents": [
+    {
+      "id": "2026-12-01-nhk-culture",
+      "org": "nhk-culture",
+      "org_name": "株式会社NHK文化センター",
+      "org_aliases": [
+        "NHK文化センター",
+        "NHKカルチャー",
+        "nhk-cul.co.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "NHK文化センター Web サイトへのサイバー攻撃による講座受講者情報の流出",
+      "summary": "NHK文化センターの Web サイトがサイバー攻撃を受け、保存されていた講座受講者の個人情報を第三者がダウンロードした。過去 5 年間に窓口・電話・Web で申し込んだ受講者など約 121 万人分の氏名、住所、電話番号、生年月日、メールアドレス、会員番号などが対象とみられる。サイトは停止中で調査が続いている。",
+      "cause": "unauthorized_access",
+      "vector": "Web サイトへのサイバー攻撃（侵入経路は未公表）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "other"
+      ],
+      "affected": 1210000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-11-28",
+      "disclosed_at": "2026-12-01",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193565",
+          "published_at": "2026-12-01",
+          "title": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-28",
+          "kind": "detected",
+          "text": "システム保守委託先からの連絡で攻撃を把握",
+          "source": 0
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "報道で確認。組織の公表文は公式サイトが応答せず未確認のため、公表日は報道日で代用。Web サイトを停止し調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "member-info"
+      ],
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-mhlw",
+      "org": "mhlw",
+      "org_name": "厚生労働省",
+      "org_aliases": [
+        "厚生労働省",
+        "厚労省",
+        "mhlw.go.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "厚生労働省 個人情報を含む研修関係の行政文書ファイルの所在不明",
+      "summary": "研修に関する決裁文書を綴じた行政文書ファイルが所在不明となり、捜索の過程で他に 3 冊のファイルの所在不明も判明した。職員の氏名・住所・生年月日・健康診断結果や、講師・関係機関職員の氏名・所属などが含まれ、対象は約 1,400 人。保存期間は満了していたが、廃棄に必要な内閣総理大臣の同意を得ていなかった。",
+      "cause": "lost_device",
+      "vector": "紙の行政文書ファイルの所在不明（経緯は不明）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "health",
+        "internal_doc",
+        "other"
+      ],
+      "affected": 1400,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-01",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193571",
+          "published_at": "2026-12-01",
+          "title": "個人情報を含む行政文書ファイルが所在不明 - 厚労省"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "報道で確認。対象は 2013 年度の研修関係文書。省の公表文は見つからず、公表日は報道日で代用",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "lost-media",
+        "government",
+        "employee-info"
+      ],
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02"
+    }
+  ]
+}

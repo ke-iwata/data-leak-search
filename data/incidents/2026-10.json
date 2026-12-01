@@ -4652,6 +4652,73 @@
       ],
       "created_at": "2026-11-26",
       "updated_at": "2026-11-26"
+    },
+    {
+      "id": "2026-10-30-saku-hospital",
+      "org": "saku-hospital",
+      "org_name": "佐久総合病院",
+      "org_aliases": [
+        "佐久総合病院",
+        "JA長野厚生連 佐久総合病院",
+        "sakuhp.or.jp"
+      ],
+      "industry": "medical",
+      "country": "JP",
+      "title": "佐久総合病院 患者情報を含むバックアップ用 HDD の所在不明",
+      "summary": "保険請求用の診療情報をバックアップしていた可搬型 HDD が所在不明となった。2019 年 4 月から 2026 年 2 月末までの患者 87,765 人の氏名、生年月日、性別、保険者番号、傷病名、検査・投薬・処置、症状詳記が含まれる。院内の職員専用区域で保管しており、誤廃棄の可能性があるとしている。",
+      "cause": "lost_device",
+      "vector": "保険請求部門が保管していた可搬型 HDD の所在不明。職員専用区域での保管中で、誤廃棄の可能性",
+      "data_types": [
+        "name",
+        "birthday",
+        "health",
+        "other"
+      ],
+      "affected": 87765,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-10-30",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "佐久総合病院",
+          "url": "https://sakuhp.or.jp/news/20261030.html",
+          "published_at": "2026-10-30",
+          "title": "個人情報保存媒体の紛失に係るお詫びと対応について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193454",
+          "published_at": "2026-12-01",
+          "title": "患者情報含むバックアップHDDを紛失 - 佐久総合病院"
+        }
+      ],
+      "timeline": [
+        {
+          "date": null,
+          "kind": "detected",
+          "text": "2026 年 6 月に所在不明が判明（日付は非公表）",
+          "source": 0
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "disclosed",
+          "text": "公表。個人情報保護委員会・警察と連携し、対象者へ個別通知を開始",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "lost-media",
+        "health-info"
+      ],
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02"
     }
   ]
 }

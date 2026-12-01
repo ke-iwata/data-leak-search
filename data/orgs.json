@@ -1131,6 +1131,21 @@
   "last": "2026-10-29",
   "affected_total": 0
  },
+ "saku-hospital": {
+  "name": "佐久総合病院",
+  "aliases": [
+   "JA長野厚生連 佐久総合病院",
+   "sakuhp.or.jp"
+  ],
+  "industry": "medical",
+  "country": "JP",
+  "incidents": [
+   "2026-10-30-saku-hospital"
+  ],
+  "first": "2026-10-30",
+  "last": "2026-10-30",
+  "affected_total": 87765
+ },
  "ryohin-keikaku": {
   "name": "株式会社良品計画",
   "aliases": [
@@ -1370,6 +1385,23 @@
   "first": "2026-11-06",
   "last": "2026-11-06",
   "affected_total": 0
+ },
+ "mizkan": {
+  "name": "株式会社Mizkan",
+  "aliases": [
+   "ミツカン",
+   "Mizkan",
+   "ミツカン365",
+   "mizkan.co.jp"
+  ],
+  "industry": "manufacturing",
+  "country": "JP",
+  "incidents": [
+   "2026-11-06-mizkan"
+  ],
+  "first": "2026-11-06",
+  "last": "2026-11-06",
+  "affected_total": 29
  },
  "jnsa": {
   "name": "特定非営利活動法人日本ネットワークセキュリティ協会",
@@ -1868,6 +1900,25 @@
   "last": "2026-11-19",
   "affected_total": 2490000
  },
+ "mitsui-fudosan-commercial-management": {
+  "name": "三井不動産商業マネジメント株式会社",
+  "aliases": [
+   "三井不動産商業マネジメント",
+   "三井ショッピングパーク",
+   "三井ショッピングパークアプリ",
+   "三井ショッピングパークポイント",
+   "mitsui-shopping-park.com",
+   "mf-shogyo.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-11-19-mitsui-fudosan-commercial-management"
+  ],
+  "first": "2026-11-19",
+  "last": "2026-11-19",
+  "affected_total": 3119000
+ },
  "smbc": {
   "name": "株式会社三井住友銀行",
   "aliases": [
@@ -2085,5 +2136,36 @@
   "first": "2026-11-30",
   "last": "2026-11-30",
   "affected_total": 882519
+ },
+ "nhk-culture": {
+  "name": "株式会社NHK文化センター",
+  "aliases": [
+   "NHK文化センター",
+   "NHKカルチャー",
+   "nhk-cul.co.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-01-nhk-culture"
+  ],
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "affected_total": 1210000
+ },
+ "mhlw": {
+  "name": "厚生労働省",
+  "aliases": [
+   "厚労省",
+   "mhlw.go.jp"
+  ],
+  "industry": "public",
+  "country": "JP",
+  "incidents": [
+   "2026-12-01-mhlw"
+  ],
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "affected_total": 1400
  }
 }

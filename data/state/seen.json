@@ -1,4 +1,12 @@
 {
+ "https://www.security-next.com/193565": {
+  "incident": "2026-12-01-nhk-culture",
+  "at": "2026-12-01"
+ },
+ "https://www.security-next.com/193571": {
+  "incident": "2026-12-01-mhlw",
+  "at": "2026-12-01"
+ },
  "https://haveibeenpwned.com/Breach/Decathlon": {
   "incident": "2026-11-30-decathlon",
   "at": "2026-11-30"
@@ -90,6 +98,18 @@
  "https://piyolog.hatenadiary.jp/entry/2026/11/27/004031": {
   "incident": "2026-11-19-ringbell",
   "at": "2026-11-27"
+ },
+ "https://www.mf-shogyo.co.jp/pdf/info-20261119-94.pdf": {
+  "incident": "2026-11-19-mitsui-fudosan-commercial-management",
+  "at": "2026-11-19"
+ },
+ "https://www.mf-shogyo.co.jp/pdf/info-20261126-95.pdf": {
+  "incident": "2026-11-19-mitsui-fudosan-commercial-management",
+  "at": "2026-11-26"
+ },
+ "https://www.security-next.com/193159": {
+  "incident": "2026-11-19-mitsui-fudosan-commercial-management",
+  "at": "2026-12-01"
  },
  "https://www.rokkatei.co.jp/news/info/20261121-25796": {
   "incident": "2026-11-18-rokkatei",
@@ -339,6 +359,18 @@
   "incident": "2026-11-06-saitama-shimin-iryo-hospital",
   "at": "2026-11-06"
  },
+ "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase18.pdf": {
+  "incident": "2026-11-06-mizkan",
+  "at": "2026-11-06"
+ },
+ "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase19.pdf": {
+  "incident": "2026-11-06-mizkan",
+  "at": "2026-11-17"
+ },
+ "https://www.security-next.com/193576": {
+  "incident": "2026-11-06-mizkan",
+  "at": "2026-12-01"
+ },
  "https://www.security-next.com/192491": {
   "incident": "2026-11-06-jnsa",
   "at": "2026-11-09"
@@ -434,6 +466,14 @@
  "https://www.security-next.com/192254": {
   "incident": "2026-10-31-club-tourism",
   "at": "2026-11-04"
+ },
+ "https://sakuhp.or.jp/news/20261030.html": {
+  "incident": "2026-10-30-saku-hospital",
+  "at": "2026-10-30"
+ },
+ "https://www.security-next.com/193454": {
+  "incident": "2026-10-30-saku-hospital",
+  "at": "2026-12-01"
  },
  "https://internet.watch.impress.co.jp/docs/news/2152666.html": {
   "incident": "2026-10-30-ryohin-keikaku",
@@ -1150,5 +1190,9 @@
  "https://www.security-next.com/193365": {
   "skipped": "フィッシングの注意喚起で事案ではない",
   "at": "2026-11-27"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355": {
+  "skipped": "データセンターの電源設備障害で、情報漏えい事案ではない（事業者は不正アクセス等ではないと告知）",
+  "at": "2026-12-02"
  }
 }

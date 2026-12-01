@@ -4257,6 +4257,186 @@
       ],
       "created_at": "2026-12-01",
       "updated_at": "2026-12-01"
+    },
+    {
+      "id": "2026-11-06-mizkan",
+      "org": "mizkan",
+      "org_name": "株式会社Mizkan",
+      "org_aliases": [
+        "ミツカン",
+        "Mizkan",
+        "ミツカン365",
+        "mizkan.co.jp"
+      ],
+      "industry": "manufacturing",
+      "country": "JP",
+      "title": "株式会社Mizkan コミュニティサイト「ミツカン365」への不正アクセスによる会員情報の改ざん・漏えい",
+      "summary": "コミュニティサイト「ミツカン365」で会員情報変更機能と表示処理の不備を突かれ、501 名の登録情報が改ざんされ、29 名の顧客 ID とメールアドレスが漏えいした。第 2 報で、非公開の「My クックリスト」登録情報 3,437 名分も不正に閲覧されていたことが判明した。サイトは停止中。",
+      "cause": "unauthorized_access",
+      "vector": "会員情報変更機能と画面表示の仕組みの不備を悪用して登録情報を書き換え、仕込んだ不正なプログラムを閲覧時に作動させて情報を取得",
+      "data_types": [
+        "email",
+        "other"
+      ],
+      "affected": 29,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-10-30",
+      "detected_at": "2026-11-02",
+      "disclosed_at": "2026-11-06",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社Mizkan",
+          "url": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase18.pdf",
+          "published_at": "2026-11-06",
+          "title": "「ミツカン 365」への不正アクセスに伴う お客様情報の改ざん・漏えいに関するお詫びとお知らせ"
+        },
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社Mizkan",
+          "url": "https://www.mizkan.co.jp/file.jsp?id=2021_Renewal/files/pdf/emg/news/oshirase19.pdf",
+          "published_at": "2026-11-17",
+          "title": "（第 2 報）「ミツカン 365」への不正アクセスに伴う お客様情報の改ざん・漏えいに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193576",
+          "published_at": "2026-12-01",
+          "title": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-30",
+          "kind": "occurred",
+          "text": "第三者による不正アクセスで会員情報の改ざんと個人情報の漏えいが発生",
+          "source": 0
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "detected",
+          "text": "「ニックネームが勝手に変更された」との複数の問い合わせから調査し判明。同日サイトを停止し、悪用された不備を修正",
+          "source": 0
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "updated",
+          "text": "個人情報保護委員会へ速報",
+          "source": 0
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "disclosed",
+          "text": "第一報を公表。改ざん 487 名、うち 29 名の顧客 ID・メールアドレスが漏えい",
+          "source": 0
+        },
+        {
+          "date": "2026-11-17",
+          "kind": "updated",
+          "text": "第 2 報。改ざん対象を 487 名から 501 名に訂正し、非公開の「My クックリスト」登録情報 3,437 名分の不正閲覧を追加で公表",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "member-info",
+        "vulnerability-exploit"
+      ],
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": "2026-11-19-mitsui-fudosan-commercial-management",
+      "org": "mitsui-fudosan-commercial-management",
+      "org_name": "三井不動産商業マネジメント株式会社",
+      "org_aliases": [
+        "三井不動産商業マネジメント",
+        "三井ショッピングパーク",
+        "三井ショッピングパークアプリ",
+        "三井ショッピングパークポイント",
+        "mitsui-shopping-park.com",
+        "mf-shogyo.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "三井ショッピングパークアプリへの不正アクセスによるポイント会員情報の漏えい",
+      "summary": "三井不動産と三井不動産商業マネジメントが運営する「三井ショッピングパークアプリ」が不正アクセスを受け、三井ショッピングパークポイント会員約 311 万 9 千人の会員番号・氏名・生年月日・住所・メールアドレス・電話番号・性別が漏えいした。カード情報とパスワードは含まないとしている。アプリは停止中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "birthday",
+        "address",
+        "email",
+        "phone",
+        "other"
+      ],
+      "affected": 3119000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-11-18",
+      "disclosed_at": "2026-11-19",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "三井不動産株式会社・三井不動産商業マネジメント株式会社",
+          "url": "https://www.mf-shogyo.co.jp/pdf/info-20261119-94.pdf",
+          "published_at": "2026-11-19",
+          "title": "三井ショッピングパークポイント会員情報の漏えいおよび三井ショッピングパークアプリサービス提供の一時停止について"
+        },
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "三井不動産株式会社・三井不動産商業マネジメント株式会社",
+          "url": "https://www.mf-shogyo.co.jp/pdf/info-20261126-95.pdf",
+          "published_at": "2026-11-26",
+          "title": "三井ショッピングパークポイント会員情報の漏えいについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193159",
+          "published_at": "2026-12-01",
+          "title": "三井ショッピングパークアプリで会員情報が流出"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-18",
+          "kind": "detected",
+          "text": "アプリへの不正アクセスを確認し、同日アプリの提供を停止。停止前に一部個人情報の漏えいがあったことを確認",
+          "source": 0
+        },
+        {
+          "date": "2026-11-19",
+          "kind": "disclosed",
+          "text": "第一報を公表。対象件数は調査中。個人情報保護委員会へ速報済み",
+          "source": 0
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "updated",
+          "text": "続報。対象を約 311 万 9 千人と公表し、情報種別に電話番号・性別を追加。侵入経路と手段を特定し、決済・ポイントの不正利用は確認されていないとした（具体的な経路は非公表）",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "mobile-app",
+        "member-info",
+        "point-service"
+      ],
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02"
     }
   ]
 }

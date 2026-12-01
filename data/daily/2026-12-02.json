@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:30:00+09:00",
+  "stats": {
+    "collected": 17,
+    "candidates": 8,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "三井ショッピングパークアプリへの不正アクセスで、ポイント会員約 311 万 9 千人の氏名・住所・生年月日などが漏えい。NHK文化センターも Web サイトへの攻撃で受講者約 121 万人分が流出とみられる。",
+      "incidents": [
+        "2026-11-19-mitsui-fudosan-commercial-management",
+        "2026-12-01-nhk-culture"
+      ]
+    },
+    {
+      "text": "ミツカンのコミュニティサイトでは表示機能の不備を突いた不正なプログラムの書き込みで、会員情報の改ざんと漏えいが発生（第 2 報で非公開リスト 3,437 名分の閲覧も判明）。",
+      "incidents": [
+        "2026-11-06-mizkan"
+      ]
+    },
+    {
+      "text": "紛失では、佐久総合病院で患者 87,765 人分の診療情報を含むバックアップ HDD、厚生労働省で職員の健康診断結果などを含む文書ファイルが所在不明に。",
+      "incidents": [
+        "2026-10-30-saku-hospital",
+        "2026-12-01-mhlw"
+      ]
+    }
+  ],
+  "new": [
+    "2026-11-06-mizkan",
+    "2026-11-19-mitsui-fudosan-commercial-management",
+    "2026-12-01-nhk-culture",
+    "2026-10-30-saku-hospital",
+    "2026-12-01-mhlw"
+  ],
+  "updated": [],
+  "skipped": [
+    {
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355",
+      "reason": "データセンターの電源設備障害で、情報漏えい事案ではない（事業者は不正アクセス等ではないと告知）"
+    }
+  ]
+}
