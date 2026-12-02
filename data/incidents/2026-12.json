@@ -119,6 +119,145 @@
       ],
       "created_at": "2026-12-02",
       "updated_at": "2026-12-02"
+    },
+    {
+      "id": "2026-12-01-medical-note",
+      "org": "medical-note",
+      "org_name": "株式会社メディカルノート",
+      "org_aliases": [
+        "メディカルノート",
+        "Medical Note",
+        "Hospital Manager",
+        "medicalnote.jp",
+        "medicalnote.co.jp"
+      ],
+      "industry": "medical",
+      "country": "JP",
+      "title": "メディカルノート 不正アクセスで病院予約・医療相談・会員情報が漏えい",
+      "summary": "医療情報メディアと病院向け予約システム「Hospital Manager」を運営するメディカルノートが不正アクセスを受けた。11 月 30 日時点で、予約者情報 12,428 件、医療相談の内容 5,858 件、Medical Note ID 約 57.7 万件（主にメールアドレス）、同社宛て受信メール 14,624 通などが漏えい対象。導入先の複数病院も患者・予約情報の影響を公表しており、全サービスを停止して調査中。",
+      "cause": "unauthorized_access",
+      "vector": "侵入経路は未公表（病院側の説明ではシステムサーバーや提供事業者のクラウドサービスへの不正アクセス）",
+      "data_types": [
+        "name",
+        "phone",
+        "email",
+        "health",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-11-25",
+      "detected_at": "2026-11-26",
+      "disclosed_at": "2026-12-01",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235",
+          "published_at": "2026-12-02",
+          "title": "メディカルノートへの不正アクセスについてまとめてみた"
+        },
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社メディカルノート",
+          "url": "https://medicalnote.co.jp/posts/klyniEA8",
+          "published_at": "2026-12-01",
+          "title": "当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-25",
+          "kind": "occurred",
+          "text": "11 月 25 日から 26 日にかけて不正アクセス",
+          "source": 0
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "detected",
+          "text": "Hospital Manager への外部アクセスを遮断しサービス停止。導入先病院が 11 月 27 日から順次影響を公表",
+          "source": 0
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "同社が公表し全サービスを一時停止。合計件数は未公表で、サービス間の重複あり。公表文は表題のみ確認し、件数はまとめ記事による",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "booking-info",
+        "health-info",
+        "web-service",
+        "saas"
+      ],
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-02-mbs",
+      "org": "mbs",
+      "org_name": "株式会社MBS",
+      "org_aliases": [
+        "MBS",
+        "毎日放送",
+        "MBSFLight",
+        "mbs.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "MBS 映像素材受渡システムへの不正侵入で利用者情報流出の可能性",
+      "summary": "MBS（旧毎日放送）が番組制作で使う素材搬入システム「MBSFLight」が海外から不正侵入を受け、データベースが操作された。システム利用者の氏名、連絡先、アカウント情報約 1,100 件が流出したおそれがある。システムは停止し調査中で、放送業務への影響はないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "海外から素材搬入システムに不正侵入されデータベースを操作された（手口は未公表）",
+      "data_types": [
+        "name",
+        "phone",
+        "email",
+        "credential"
+      ],
+      "affected": 1100,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-02",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193632",
+          "published_at": "2026-12-02",
+          "title": "映像素材の受渡システムが侵害、個人情報流出か - MBS"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-29",
+          "kind": "detected",
+          "text": "11 月 29 日以降にメール通知の不具合の問い合わせがあり、開発会社の調査で不正操作の痕跡を確認（痕跡確認の日付は未記載）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "disclosed",
+          "text": "報道で確認。組織の公表文は公式サイトを取得できず未確認のため、公表日は報道日で代用。システムを停止し調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "media",
+        "business-contacts",
+        "contractor"
+      ],
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03"
     }
   ]
 }

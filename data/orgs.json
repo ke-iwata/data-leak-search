@@ -1420,6 +1420,22 @@
   "last": "2026-11-06",
   "affected_total": 15128
  },
+ "step-golf": {
+  "name": "ステップゴルフ株式会社",
+  "aliases": [
+   "ステップゴルフ",
+   "STEP GOLF",
+   "stepgolf.co.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-11-07-step-golf"
+  ],
+  "first": "2026-11-07",
+  "last": "2026-11-07",
+  "affected_total": 192426
+ },
  "teket": {
   "name": "株式会社teket",
   "aliases": [
@@ -1809,6 +1825,22 @@
   "last": "2026-11-17",
   "affected_total": 15720000
  },
+ "arte": {
+  "name": "ARTE",
+  "aliases": [
+   "arte.tv",
+   "ARTE VOD",
+   "Educ'ARTE"
+  ],
+  "industry": "service",
+  "country": "FR",
+  "incidents": [
+   "2026-11-17-arte"
+  ],
+  "first": "2026-11-17",
+  "last": "2026-11-17",
+  "affected_total": 576724
+ },
  "shintoku-town": {
   "name": "新得町",
   "aliases": [
@@ -2167,5 +2199,40 @@
   "first": "2026-12-01",
   "last": "2026-12-01",
   "affected_total": 1400
+ },
+ "medical-note": {
+  "name": "株式会社メディカルノート",
+  "aliases": [
+   "メディカルノート",
+   "Medical Note",
+   "Hospital Manager",
+   "medicalnote.jp",
+   "medicalnote.co.jp"
+  ],
+  "industry": "medical",
+  "country": "JP",
+  "incidents": [
+   "2026-12-01-medical-note"
+  ],
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "affected_total": 0
+ },
+ "mbs": {
+  "name": "株式会社MBS",
+  "aliases": [
+   "MBS",
+   "毎日放送",
+   "MBSFLight",
+   "mbs.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-02-mbs"
+  ],
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "affected_total": 1100
  }
 }

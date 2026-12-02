@@ -1,10 +1,22 @@
 {
+ "https://www.security-next.com/193632": {
+  "incident": "2026-12-02-mbs",
+  "at": "2026-12-02"
+ },
  "https://www.security-next.com/193565": {
   "incident": "2026-12-01-nhk-culture",
   "at": "2026-12-01"
  },
  "https://www.security-next.com/193571": {
   "incident": "2026-12-01-mhlw",
+  "at": "2026-12-01"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/02/115235": {
+  "incident": "2026-12-01-medical-note",
+  "at": "2026-12-02"
+ },
+ "https://medicalnote.co.jp/posts/klyniEA8": {
+  "incident": "2026-12-01-medical-note",
   "at": "2026-12-01"
  },
  "https://haveibeenpwned.com/Breach/Decathlon": {
@@ -146,6 +158,10 @@
  "https://www.security-next.com/193015": {
   "incident": "2026-11-17-rakuten-securities",
   "at": "2026-11-18"
+ },
+ "https://haveibeenpwned.com/Breach/ARTE": {
+  "incident": "2026-11-17-arte",
+  "at": "2026-12-02"
  },
  "https://www.r-ccs.riken.jp/outreach/topics/20261116-1/index.html": {
   "incident": "2026-11-16-riken",
@@ -350,6 +366,14 @@
  "https://corporate.teket.jp/news/privacy_261108": {
   "incident": "2026-11-08-teket",
   "at": "2026-11-08"
+ },
+ "https://www.stepgolf.co.jp/news/261126": {
+  "incident": "2026-11-07-step-golf",
+  "at": "2026-11-26"
+ },
+ "https://www.security-next.com/192749": {
+  "incident": "2026-11-07-step-golf",
+  "at": "2026-12-02"
  },
  "https://www.security-next.com/192582": {
   "incident": "2026-11-06-shiseido",
@@ -1194,5 +1218,9 @@
  "https://piyolog.hatenadiary.jp/entry/2026/12/02/010355": {
   "skipped": "データセンターの電源設備障害で、情報漏えい事案ではない（事業者は不正アクセス等ではないと告知）",
   "at": "2026-12-02"
+ },
+ "https://haveibeenpwned.com/Breach/BreachForums2026": {
+  "skipped": "犯罪フォーラムが対立フォーラムに侵害されたもので、組織・公的機関・信頼できるメディアの公表がある正規組織の事案ではないため対象外",
+  "at": "2026-12-03"
  }
 }
