@@ -4585,6 +4585,91 @@
       ],
       "created_at": "2026-12-03",
       "updated_at": "2026-12-03"
+    },
+    {
+      "id": "2026-11-02-prestige-international",
+      "org": "prestige-international",
+      "org_name": "株式会社プレステージ・インターナショナル",
+      "org_aliases": [
+        "プレステージ・インターナショナル",
+        "プレステージ・コアソリューション",
+        "Prestige International",
+        "prestigein.com"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "プレステージ・インターナショナル グループ業務システムへの不正アクセスでロードサービス利用者情報最大約 550 万件が持ち出し",
+      "summary": "グループ会社プレステージ・コアソリューションが損保・自動車メーカーなどから受託するロードサービス受付・手配の業務システムが不正アクセスを受け、利用者の個人情報が外部に持ち出された。件数は重複を含め最大約 550 万件で、氏名・住所・連絡先・車両情報・事故故障の受付情報、一部の口座情報を含む。続報でクレジットカード番号 3 件も含まれると報じられた。",
+      "cause": "unauthorized_access",
+      "vector": "不正に利用された認証情報で業務システムに侵入（侵入経路は調査中）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "bank",
+        "card",
+        "other"
+      ],
+      "affected": 5500000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-10-29",
+      "disclosed_at": "2026-11-02",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社プレステージ・インターナショナル",
+          "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261102_01.pdf",
+          "published_at": "2026-11-02",
+          "title": "当社グループの業務システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/192755",
+          "published_at": "2026-12-03",
+          "title": "不正アクセスで受託業務の個人情報が流出 - プレステージ関連会社"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "kind": "detected",
+          "text": "業務システムで不正アクセスを検知し、不正利用された認証情報を無効化",
+          "source": 0
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "updated",
+          "text": "不正アクセスの継続を確認しシステムを停止（ロードサービスは代替運用で継続）",
+          "source": 0
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "disclosed",
+          "text": "第一報を公表。最大約 550 万件（重複含む）の持ち出しを確認、個人情報保護委員会へ報告・警察に相談。この時点ではカード情報の漏えいは未確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "updated",
+          "text": "報道でクレジットカード番号 3 件が含まれると判明（第一報の「カード情報の漏えいは確認されていない」から変化）。原因・範囲は外部機関と調査中",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "contractor",
+        "supply-chain",
+        "automotive",
+        "credential-theft"
+      ],
+      "created_at": "2026-12-04",
+      "updated_at": "2026-12-04"
     }
   ]
 }

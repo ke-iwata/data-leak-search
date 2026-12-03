@@ -258,6 +258,201 @@
       ],
       "created_at": "2026-12-03",
       "updated_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-fukui-pref",
+      "org": "fukui-pref",
+      "org_name": "福井県",
+      "org_aliases": [
+        "291JOBS",
+        "福井県庁",
+        "pref.fukui.lg.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "福井県 就職支援サイト「291JOBS」で登録者の履歴書等が外部から閲覧可能に",
+      "summary": "福井県の就職支援サイト「291JOBS」で、保守委託先の設定誤りにより登録者がアップロードした履歴書・職務経歴書が外部から閲覧できる状態だった。368 人分 864 ファイルが対象で、うち 10 人分 14 ファイルへのアクセスを確認。サイトを停止しデータを移した。",
+      "cause": "other",
+      "vector": "保守委託先の設定誤りでアップロードファイルが外部から参照可能になっていた",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "other"
+      ],
+      "affected": 368,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-10-29",
+      "disclosed_at": "2026-12-03",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193495",
+          "published_at": "2026-12-03",
+          "title": "就職支援サイトで個人情報が閲覧可能に - 福井県"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "kind": "detected",
+          "text": "過去の登録者がネット検索で自分の履歴書を見つけ県に連絡し判明",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "報道で確認。県の公表文は未確認のため公表日は報道日で代用（11 月 6 日に公表したとする二次情報あり）。対象者には委託先から書面で謝罪",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "government",
+        "web-misconfiguration",
+        "contractor",
+        "resume"
+      ],
+      "created_at": "2026-12-04",
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-anrakutei",
+      "org": "anrakutei",
+      "org_name": "株式会社安楽亭",
+      "org_aliases": [
+        "安楽亭",
+        "アークミール",
+        "anrakutei.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "安楽亭 サーバ侵害で顧客・従業員の個人情報約 56 万件が流出",
+      "summary": "焼肉チェーンの安楽亭のサーバが第三者に侵害され、子会社アークミールを含む顧客・従業員の個人情報約 56 万件が外部に流出した。予約・テイクアウト利用者、アプリ会員、問い合わせ者、メルマガ登録者、グループ従業員の情報が対象。",
+      "cause": "unauthorized_access",
+      "vector": "第三者によるサーバ侵害（侵入手口は未公表）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "other"
+      ],
+      "affected": 560000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-11-27",
+      "detected_at": "2026-11-28",
+      "disclosed_at": "2026-12-03",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193696",
+          "published_at": "2026-12-03",
+          "title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "kind": "occurred",
+          "text": "第三者によるサーバ侵害",
+          "source": 0
+        },
+        {
+          "date": "2026-11-28",
+          "kind": "detected",
+          "text": "不審な通信記録を確認して判明",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "報道で確認。組織の公表文は未確認のため公表日は報道日で代用。侵入経路を遮断し個人情報保護委員会へ報告、対象者へメールで順次連絡",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "food-service",
+        "member-info",
+        "employee-info",
+        "booking-info"
+      ],
+      "created_at": "2026-12-04",
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-tokyu-recreation",
+      "org": "tokyu-recreation",
+      "org_name": "株式会社東急レクリエーション",
+      "org_aliases": [
+        "109シネマズ",
+        "109 CINEMAS",
+        "東急レクリエーション",
+        "tokyu-rec.co.jp",
+        "109cinemas.net"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "東急レクリエーション 「109シネマズ」公式サイト侵害で個人情報流出の可能性・チケット販売停止",
+      "summary": "映画館「109シネマズ」の公式サイトの映画情報ページが第三者にアクセスされ関連システムが侵害された。2014〜2024 年のウェブキャンペーン応募者最大 91,364 件の個人情報が流出した可能性がある。チケットのオンライン販売を含む全ウェブサービスを停止し調査中。",
+      "cause": "unauthorized_access",
+      "vector": "公式サイトの映画情報ページへの不正アクセスから関連システムを侵害（手口は未公表）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 91364,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-01",
+      "detected_at": null,
+      "disclosed_at": "2026-12-03",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193709",
+          "published_at": "2026-12-03",
+          "title": "「109シネマズ」で個人情報流出か - チケット販売にも影響"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "kind": "occurred",
+          "text": "早朝に第三者が映画情報ページにアクセス。同日夜にチケット販売を含む全ウェブサービスを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "報道で確認。組織の公表文は未確認のため公表日は報道日で代用。外部機関と調査中、12 月 4〜6 日上映分のオンライン新規販売も停止",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "member-info",
+        "service-outage"
+      ],
+      "created_at": "2026-12-04",
+      "updated_at": "2026-12-04"
     }
   ]
 }

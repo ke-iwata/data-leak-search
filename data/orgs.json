@@ -1232,6 +1232,23 @@
   "last": "2026-11-02",
   "affected_total": 5490000
  },
+ "prestige-international": {
+  "name": "株式会社プレステージ・インターナショナル",
+  "aliases": [
+   "プレステージ・インターナショナル",
+   "プレステージ・コアソリューション",
+   "Prestige International",
+   "prestigein.com"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-11-02-prestige-international"
+  ],
+  "first": "2026-11-02",
+  "last": "2026-11-02",
+  "affected_total": 5500000
+ },
  "nojima": {
   "name": "株式会社ノジマ",
   "aliases": [
@@ -2234,5 +2251,55 @@
   "first": "2026-12-02",
   "last": "2026-12-02",
   "affected_total": 1100
+ },
+ "tokyu-recreation": {
+  "name": "株式会社東急レクリエーション",
+  "aliases": [
+   "109シネマズ",
+   "109 CINEMAS",
+   "東急レクリエーション",
+   "tokyu-rec.co.jp",
+   "109cinemas.net"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-03-tokyu-recreation"
+  ],
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "affected_total": 91364
+ },
+ "fukui-pref": {
+  "name": "福井県",
+  "aliases": [
+   "291JOBS",
+   "福井県庁",
+   "pref.fukui.lg.jp"
+  ],
+  "industry": "public",
+  "country": "JP",
+  "incidents": [
+   "2026-12-03-fukui-pref"
+  ],
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "affected_total": 368
+ },
+ "anrakutei": {
+  "name": "株式会社安楽亭",
+  "aliases": [
+   "安楽亭",
+   "アークミール",
+   "anrakutei.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-03-anrakutei"
+  ],
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "affected_total": 560000
  }
 }

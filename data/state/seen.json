@@ -1,4 +1,16 @@
 {
+ "https://www.security-next.com/193709": {
+  "incident": "2026-12-03-tokyu-recreation",
+  "at": "2026-12-03"
+ },
+ "https://www.security-next.com/193495": {
+  "incident": "2026-12-03-fukui-pref",
+  "at": "2026-12-03"
+ },
+ "https://www.security-next.com/193696": {
+  "incident": "2026-12-03-anrakutei",
+  "at": "2026-12-03"
+ },
  "https://www.security-next.com/193632": {
   "incident": "2026-12-02-mbs",
   "at": "2026-12-02"
@@ -446,6 +458,14 @@
  "https://www.security-next.com/192460": {
   "incident": "2026-11-02-wills",
   "at": "2026-11-09"
+ },
+ "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261102_01.pdf": {
+  "incident": "2026-11-02-prestige-international",
+  "at": "2026-11-02"
+ },
+ "https://www.security-next.com/192755": {
+  "incident": "2026-11-02-prestige-international",
+  "at": "2026-12-03"
  },
  "https://www.nojima.co.jp/wp-content/uploads/2026/11/fa47750556e505f2ddb83dc080a6420f.pdf": {
   "incident": "2026-11-02-nojima",
@@ -1222,5 +1242,9 @@
  "https://haveibeenpwned.com/Breach/BreachForums2026": {
   "skipped": "犯罪フォーラムが対立フォーラムに侵害されたもので、組織・公的機関・信頼できるメディアの公表がある正規組織の事案ではないため対象外",
   "at": "2026-12-03"
+ },
+ "https://www.security-next.com/193718": {
+  "skipped": "TeamCity の脆弱性情報で事案ではない",
+  "at": "2026-12-04"
  }
 }

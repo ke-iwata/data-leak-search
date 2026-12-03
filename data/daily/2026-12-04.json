@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:40:00+09:00",
+  "stats": {
+    "collected": 14,
+    "candidates": 7,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "プレステージ・インターナショナルのグループ会社が受託するロードサービス業務システムが侵害され、最大約 550 万件が持ち出し。続報でカード番号 3 件も含まれると報じられた。",
+      "incidents": [
+        "2026-11-02-prestige-international"
+      ]
+    },
+    {
+      "text": "焼肉チェーンの安楽亭でサーバ侵害により顧客・従業員約 56 万件が流出。109シネマズも公式サイト侵害で最大 9.1 万件流出のおそれ、チケットのオンライン販売を停止。",
+      "incidents": [
+        "2026-12-03-anrakutei",
+        "2026-12-03-tokyu-recreation"
+      ]
+    },
+    {
+      "text": "福井県の就職支援サイト「291JOBS」で委託先の設定誤りにより 368 人分の履歴書等が外部から閲覧可能だった。",
+      "incidents": [
+        "2026-12-03-fukui-pref"
+      ]
+    }
+  ],
+  "new": [
+    "2026-11-02-prestige-international",
+    "2026-12-03-fukui-pref",
+    "2026-12-03-anrakutei",
+    "2026-12-03-tokyu-recreation"
+  ],
+  "updated": [],
+  "skipped": [
+    {
+      "url": "https://www.security-next.com/193718",
+      "reason": "TeamCity の脆弱性情報で事案ではない"
+    }
+  ]
+}
