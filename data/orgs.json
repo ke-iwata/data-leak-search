@@ -2039,6 +2039,21 @@
   "last": "2026-11-24",
   "affected_total": 10214652
  },
+ "kyoritsu-biyo": {
+  "name": "医療法人社団美人会 共立美容外科",
+  "aliases": [
+   "共立美容外科",
+   "kyoritsu-biyo.com"
+  ],
+  "industry": "medical",
+  "country": "JP",
+  "incidents": [
+   "2026-11-24-kyoritsu-biyo"
+  ],
+  "first": "2026-11-24",
+  "last": "2026-11-24",
+  "affected_total": 2736
+ },
  "hiroshima-pref": {
   "name": "広島県",
   "aliases": [
@@ -2118,6 +2133,24 @@
   "first": "2026-11-27",
   "last": "2026-11-27",
   "affected_total": 0
+ },
+ "mizuno": {
+  "name": "美津濃株式会社",
+  "aliases": [
+   "ミズノ",
+   "Mizuno",
+   "ミズノスポーツサービス",
+   "BIZ MANAGER",
+   "mizuno.com"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-11-27-mizuno"
+  ],
+  "first": "2026-11-27",
+  "last": "2026-11-27",
+  "affected_total": 55000
  },
  "mext": {
   "name": "文部科学省",
@@ -2201,6 +2234,24 @@
   "first": "2026-12-01",
   "last": "2026-12-01",
   "affected_total": 1210000
+ },
+ "mitsubishi-motors": {
+  "name": "三菱自動車工業株式会社",
+  "aliases": [
+   "三菱自動車",
+   "Mitsubishi Motors",
+   "PHEV World",
+   "三菱オートギャラリー",
+   "mitsubishi-motors.com"
+  ],
+  "industry": "manufacturing",
+  "country": "JP",
+  "incidents": [
+   "2026-12-01-mitsubishi-motors"
+  ],
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "affected_total": 2062
  },
  "mhlw": {
   "name": "厚生労働省",
@@ -2301,5 +2352,22 @@
   "first": "2026-12-03",
   "last": "2026-12-03",
   "affected_total": 560000
+ },
+ "viewcard": {
+  "name": "株式会社ビューカード",
+  "aliases": [
+   "ビューカード",
+   "VIEW's NET",
+   "VIEW’s NET",
+   "ビューカードアプリ"
+  ],
+  "industry": "finance",
+  "country": "JP",
+  "incidents": [
+   "2026-12-04-viewcard"
+  ],
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "affected_total": 4838
  }
 }

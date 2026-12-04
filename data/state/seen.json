@@ -1,4 +1,8 @@
 {
+ "https://www.security-next.com/193707": {
+  "incident": "2026-12-04-viewcard",
+  "at": "2026-12-04"
+ },
  "https://www.security-next.com/193709": {
   "incident": "2026-12-03-tokyu-recreation",
   "at": "2026-12-03"
@@ -18,6 +22,14 @@
  "https://www.security-next.com/193565": {
   "incident": "2026-12-01-nhk-culture",
   "at": "2026-12-01"
+ },
+ "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261201/index.html": {
+  "incident": "2026-12-01-mitsubishi-motors",
+  "at": "2026-12-01"
+ },
+ "https://www.security-next.com/193636": {
+  "incident": "2026-12-01-mitsubishi-motors",
+  "at": "2026-12-04"
  },
  "https://www.security-next.com/193571": {
   "incident": "2026-12-01-mhlw",
@@ -46,6 +58,14 @@
  "https://www.security-next.com/193490": {
   "incident": "2026-11-27-okinawa-general-bureau",
   "at": "2026-11-30"
+ },
+ "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarena.html": {
+  "incident": "2026-11-27-mizuno",
+  "at": "2026-11-27"
+ },
+ "https://www.security-next.com/193768": {
+  "incident": "2026-11-27-mizuno",
+  "at": "2026-12-04"
  },
  "https://www.security-next.com/193439": {
   "incident": "2026-11-27-mext",
@@ -82,6 +102,14 @@
  "https://www.security-next.com/193228": {
   "incident": "2026-11-24-tower-records",
   "at": "2026-11-24"
+ },
+ "https://www.kyoritsu-biyo.com/news/20261124": {
+  "incident": "2026-11-24-kyoritsu-biyo",
+  "at": "2026-11-24"
+ },
+ "https://www.security-next.com/193449": {
+  "incident": "2026-11-24-kyoritsu-biyo",
+  "at": "2026-12-04"
  },
  "https://www.security-next.com/192872": {
   "incident": "2026-11-24-hiroshima-pref",
@@ -1246,5 +1274,9 @@
  "https://www.security-next.com/193718": {
   "skipped": "TeamCity の脆弱性情報で事案ではない",
   "at": "2026-12-04"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906": {
+  "skipped": "マルウェア（RAT）の解析まとめで個別の漏えい事案ではない",
+  "at": "2026-12-05"
  }
 }

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T05:40:00+09:00",
+  "stats": {
+    "collected": 15,
+    "candidates": 8,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "ミズノの施設運営管理システム「BIZ MANAGER」への不正ログインで、当初 2 施設とされた被害が 80 施設・約 5 万 5000 件に拡大。",
+      "incidents": [
+        "2026-11-27-mizuno"
+      ]
+    },
+    {
+      "text": "ビューカードの会員サイト「VIEW's NET」が侵害され 4,838 件流出、三菱自動車も見学予約システムの侵害とサイト改ざんで 2,062 件流出の可能性。いずれもサービスを停止。",
+      "incidents": [
+        "2026-12-04-viewcard",
+        "2026-12-01-mitsubishi-motors"
+      ]
+    },
+    {
+      "text": "共立美容外科でホームページのフォーム入力内容 2,736 人分が漏えい。相談内容や希望施術など機微な情報を含む。",
+      "incidents": [
+        "2026-11-24-kyoritsu-biyo"
+      ]
+    }
+  ],
+  "new": [
+    "2026-11-27-mizuno",
+    "2026-11-24-kyoritsu-biyo",
+    "2026-12-01-mitsubishi-motors",
+    "2026-12-04-viewcard"
+  ],
+  "updated": [],
+  "skipped": [
+    {
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
+      "reason": "マルウェア（RAT）の解析まとめで個別の漏えい事案ではない"
+    }
+  ]
+}

@@ -4670,6 +4670,159 @@
       ],
       "created_at": "2026-12-04",
       "updated_at": "2026-12-04"
+    },
+    {
+      "id": "2026-11-24-kyoritsu-biyo",
+      "org": "kyoritsu-biyo",
+      "org_name": "医療法人社団美人会 共立美容外科",
+      "org_aliases": [
+        "共立美容外科",
+        "kyoritsu-biyo.com"
+      ],
+      "industry": "medical",
+      "country": "JP",
+      "title": "共立美容外科 ホームページへの不正アクセスでフォーム入力の個人情報漏えい",
+      "summary": "美容外科のホームページサーバが第三者に侵入され、問い合わせ・予約フォームから送信された 2,736 人分の個人情報が漏えいした。対象は 2024 年 8〜11 月の利用者で、相談内容や希望施術も含む。住所・決済情報・カルテは含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "ホームページサーバへの不正侵入（侵入経路は未公表）",
+      "data_types": [
+        "name",
+        "phone",
+        "email",
+        "birthday",
+        "health",
+        "other"
+      ],
+      "affected": 2736,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-11-16",
+      "detected_at": "2026-11-20",
+      "disclosed_at": "2026-11-24",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "共立美容外科",
+          "url": "https://www.kyoritsu-biyo.com/news/20261124/",
+          "published_at": "2026-11-24",
+          "title": "当院ホームページへの不正アクセスによる個人情報の漏えいについて（お詫びとお知らせ）"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193449",
+          "published_at": "2026-12-04",
+          "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "kind": "occurred",
+          "text": "この日以降、ホームページサーバに第三者が侵入",
+          "source": 0
+        },
+        {
+          "date": "2026-11-20",
+          "kind": "detected",
+          "text": "監視で異常を検知し、同日サーバを外部から遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-11-24",
+          "kind": "disclosed",
+          "text": "第 1 報を公表。個人情報保護委員会と厚生労働省に報告、警察に相談。新しい環境でサイトを再構築するとした",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-form",
+        "health-info",
+        "web-service"
+      ],
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-27-mizuno",
+      "org": "mizuno",
+      "org_name": "美津濃株式会社",
+      "org_aliases": [
+        "ミズノ",
+        "Mizuno",
+        "ミズノスポーツサービス",
+        "BIZ MANAGER",
+        "mizuno.com"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "ミズノ 施設運営管理システム「BIZ MANAGER」不正アクセスでスポーツ施設利用者情報流出",
+      "summary": "ミズノとミズノスポーツサービスが指定管理などで運営するスポーツ施設の運営管理システム「BIZ MANAGER」の管理画面に第三者が不正ログインし、利用者情報の閲覧と CSV ダウンロードが行われた。当初は 2 施設分とされたが、その後 80 施設の利用者約 5 万 5000 件が流出または流出の可能性ありと拡大した。決済情報は保有していないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "施設運営管理システムの管理画面への不正ログイン（初期侵入経路は未公表）。IP アドレス検証方法や WAF 設定の見直し、追加認証の導入を実施",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "other"
+      ],
+      "affected": 55000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-11-25",
+      "disclosed_at": "2026-11-27",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "authority",
+          "publisher": "栃木県",
+          "url": "https://www.pref.tochigi.lg.jp/c09/houdou/houdou/nikkanarena.html",
+          "published_at": "2026-11-27",
+          "title": "日環アリーナ栃木における個人情報の漏えいについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193768",
+          "published_at": "2026-12-04",
+          "title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-25",
+          "kind": "detected",
+          "text": "管理画面への第三者のログイン、個人情報画面の参照と CSV ダウンロードを確認",
+          "source": 0
+        },
+        {
+          "date": "2026-11-27",
+          "kind": "disclosed",
+          "text": "指定管理施設の所管である栃木県が公表。日環アリーナ栃木の個人利用者 13,015 人分が対象。改ざんは確認されていないとした",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "updated",
+          "text": "報道で、対象が 80 施設・約 5 万 5000 件（流出または流出の可能性）に拡大したと確認。件数は確定値ではない。個人情報保護委員会に報告済み。ミズノの公表文は取得できず（403）、拡大を公表した日付は報道で未確認",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "saas",
+        "web-service"
+      ],
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
     }
   ]
 }

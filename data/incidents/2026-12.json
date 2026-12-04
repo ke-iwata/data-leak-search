@@ -453,6 +453,144 @@
       ],
       "created_at": "2026-12-04",
       "updated_at": "2026-12-04"
+    },
+    {
+      "id": "2026-12-01-mitsubishi-motors",
+      "org": "mitsubishi-motors",
+      "org_name": "三菱自動車工業株式会社",
+      "org_aliases": [
+        "三菱自動車",
+        "Mitsubishi Motors",
+        "PHEV World",
+        "三菱オートギャラリー",
+        "mitsubishi-motors.com"
+      ],
+      "industry": "manufacturing",
+      "country": "JP",
+      "title": "三菱自動車 見学予約関連システムへの不正アクセスで予約者情報流出の可能性",
+      "summary": "見学予約関連システムが不正アクセスを受け、過去の見学施設「PHEV World」の予約者 2,062 件の氏名・メールアドレス・電話番号が取得された可能性がある。PHEV World と三菱オートギャラリーのサイトで改ざんも確認され、関連サイトを停止して調査中。",
+      "cause": "unauthorized_access",
+      "vector": "見学予約関連システムへの不正アクセスとサイト改ざん（手口は未公表）",
+      "data_types": [
+        "name",
+        "email",
+        "phone"
+      ],
+      "affected": 2062,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-11-23",
+      "disclosed_at": "2026-12-01",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "三菱自動車工業",
+          "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261201/index.html",
+          "published_at": "2026-12-01",
+          "title": "当社見学予約関連システムへの不正アクセスに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193636",
+          "published_at": "2026-12-04",
+          "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-23",
+          "kind": "detected",
+          "text": "第三者による不正アクセスを確認。システムを停止しアクセス経路を遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "公表。対象は 2017 年 3 月〜2020 年 7 月の予約者情報で、件数は調査で変わる可能性あり。閲覧・取得の有無は調査中。個人情報保護委員会に報告",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "booking-info",
+        "web-service",
+        "automotive",
+        "service-outage"
+      ],
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-04-viewcard",
+      "org": "viewcard",
+      "org_name": "株式会社ビューカード",
+      "org_aliases": [
+        "ビューカード",
+        "VIEW's NET",
+        "VIEW’s NET",
+        "ビューカードアプリ"
+      ],
+      "industry": "finance",
+      "country": "JP",
+      "title": "ビューカード 会員サイト「VIEW's NET」侵害で会員の個人情報流出",
+      "summary": "JR 東日本グループのクレジットカード会社の会員サイト「VIEW's NET」が外部から侵害され、一部会員 4,838 件の氏名・住所・電話番号・生年月日・性別が流出した。カード番号は対象外としている。会員サイトとアプリを停止し原因を調査中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "other"
+      ],
+      "affected": 4838,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-11-30",
+      "detected_at": "2026-12-01",
+      "disclosed_at": "2026-12-04",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193707",
+          "published_at": "2026-12-04",
+          "title": "JR東日本グループのビューカード会員サイトで個人情報流出"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "occurred",
+          "text": "会員サイトが外部から侵害される",
+          "source": 0
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "detected",
+          "text": "侵害が判明。会員サイトとアプリを停止（カード決済や駅 ATM は平常どおり）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "報道で確認。組織の公表文は取得できず（403）、公表日は報道日で代用。対象者へ報告と謝罪を行う予定",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "web-service",
+        "service-outage"
+      ],
+      "created_at": "2026-12-05",
+      "updated_at": "2026-12-05"
     }
   ]
 }
