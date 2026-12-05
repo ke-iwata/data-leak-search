@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T05:15:00+09:00",
+  "stats": {
+    "collected": 7,
+    "candidates": 4,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "新規なし。候補 4 件（ミズノ、共立美容外科、ビューカード、三菱自動車）はいずれも前日までに事案化済みの処理済み URL で、新たな続報情報は無し。",
+      "incidents": []
+    }
+  ],
+  "new": [],
+  "updated": [],
+  "skipped": []
+}
