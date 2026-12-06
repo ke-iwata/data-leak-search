@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T05:10:00+09:00",
+  "stats": {
+    "collected": 1,
+    "candidates": 0,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "新規なし。週末で収集期間内の新着は 1 件のみで、漏えい事案の候補は 0 件（キーワード照合で除外）。",
+      "incidents": []
+    }
+  ],
+  "new": [],
+  "updated": [],
+  "skipped": []
+}
