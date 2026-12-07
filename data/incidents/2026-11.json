@@ -4823,6 +4823,78 @@
       ],
       "created_at": "2026-12-05",
       "updated_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-12-koka-city",
+      "org": "koka-city",
+      "org_name": "甲賀市",
+      "org_aliases": [
+        "甲賀市",
+        "滋賀県甲賀市",
+        "city.koka.lg.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "甲賀市 音声放送システムのサーバへのランサムウェア攻撃",
+      "summary": "滋賀県甲賀市の地域情報基盤施設（音声放送システム）のサーバがランサムウェア攻撃を受け、各戸の音声放送端末機と屋外拡声器が使えなくなった。端末機設置者の氏名または事業所名が漏えいした可能性があり調査中。11 月 26 日から仮復旧で放送を再開している。",
+      "cause": "ransomware",
+      "vector": "音声放送システムのサーバへの不正アクセス（経路・手法は調査中）",
+      "data_types": [
+        "name",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-11-12",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "甲賀市",
+          "url": "https://www.city.koka.lg.jp/item/45146.htm",
+          "published_at": "2026-11-12",
+          "title": "地域情報基盤施設（音声放送システム）への不正アクセスについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193816",
+          "published_at": "2026-12-07",
+          "title": "ランサム被害で音声放送システムが一時停止 - 甲賀市"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-12",
+          "kind": "disclosed",
+          "text": "障害と攻撃を公表（市の告知の最初の基準日。掲載日はページに明記なし）。端末機設置者の氏名・事業所名の漏えい可能性を調査",
+          "source": 0
+        },
+        {
+          "date": "2026-11-17",
+          "kind": "updated",
+          "text": "委託先と連携し、概ね 2 週間での復旧を目標と案内",
+          "source": 0
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "updated",
+          "text": "仮復旧で緊急情報などの放送を再開。本復旧は原因究明後に再構築予定で時期未定。漏えい状況は 11-25 時点でも調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "government",
+        "service-outage",
+        "network-intrusion"
+      ],
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08"
     }
   ]
 }

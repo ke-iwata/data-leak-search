@@ -1685,6 +1685,21 @@
   "last": "2026-11-12",
   "affected_total": 0
  },
+ "koka-city": {
+  "name": "甲賀市",
+  "aliases": [
+   "滋賀県甲賀市",
+   "city.koka.lg.jp"
+  ],
+  "industry": "public",
+  "country": "JP",
+  "incidents": [
+   "2026-11-12-koka-city"
+  ],
+  "first": "2026-11-12",
+  "last": "2026-11-12",
+  "affected_total": 0
+ },
  "goqsystem": {
   "name": "株式会社GoQSystem",
   "aliases": [
@@ -2257,16 +2272,19 @@
   "name": "厚生労働省",
   "aliases": [
    "厚労省",
-   "mhlw.go.jp"
+   "mhlw.go.jp",
+   "共育プロジェクト",
+   "トモイク"
   ],
   "industry": "public",
   "country": "JP",
   "incidents": [
+   "2026-12-03-mhlw",
    "2026-12-01-mhlw"
   ],
   "first": "2026-12-01",
-  "last": "2026-12-01",
-  "affected_total": 1400
+  "last": "2026-12-03",
+  "affected_total": 7908
  },
  "medical-note": {
   "name": "株式会社メディカルノート",
@@ -2337,6 +2355,21 @@
   "last": "2026-12-03",
   "affected_total": 368
  },
+ "doordash": {
+  "name": "DoorDash, Inc.",
+  "aliases": [
+   "DoorDash",
+   "doordash.com"
+  ],
+  "industry": "service",
+  "country": "US",
+  "incidents": [
+   "2026-12-03-doordash"
+  ],
+  "first": "2026-12-03",
+  "last": "2026-12-03",
+  "affected_total": 273905108
+ },
  "anrakutei": {
   "name": "株式会社安楽亭",
   "aliases": [
@@ -2369,5 +2402,23 @@
   "first": "2026-12-04",
   "last": "2026-12-04",
   "affected_total": 4838
+ },
+ "autobacs": {
+  "name": "株式会社オートバックスセブン",
+  "aliases": [
+   "オートバックスセブン",
+   "オートバックス",
+   "AUTOBACS",
+   "オートスタイル",
+   "autobacs.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-04-autobacs"
+  ],
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "affected_total": 38510
  }
 }

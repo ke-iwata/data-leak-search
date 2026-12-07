@@ -3,13 +3,41 @@
   "incident": "2026-12-04-viewcard",
   "at": "2026-12-04"
  },
+ "https://www.autobacs.co.jp/ja/news/news-202612041000.html": {
+  "incident": "2026-12-04-autobacs",
+  "at": "2026-12-04"
+ },
+ "https://www.security-next.com/193813": {
+  "incident": "2026-12-04-autobacs",
+  "at": "2026-12-07"
+ },
  "https://www.security-next.com/193709": {
   "incident": "2026-12-03-tokyu-recreation",
   "at": "2026-12-03"
  },
+ "https://www.mhlw.go.jp/stf/newpage_77767.html": {
+  "incident": "2026-12-03-mhlw",
+  "at": "2026-12-03"
+ },
+ "https://www.security-next.com/193759": {
+  "incident": "2026-12-03-mhlw",
+  "at": "2026-12-07"
+ },
  "https://www.security-next.com/193495": {
   "incident": "2026-12-03-fukui-pref",
   "at": "2026-12-03"
+ },
+ "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident": {
+  "incident": "2026-12-03-doordash",
+  "at": "2026-12-03"
+ },
+ "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack": {
+  "incident": "2026-12-03-doordash",
+  "at": "2026-12-03"
+ },
+ "https://haveibeenpwned.com/Breach/DoorDash2026": {
+  "incident": "2026-12-03-doordash",
+  "at": "2026-12-07"
  },
  "https://www.security-next.com/193696": {
   "incident": "2026-12-03-anrakutei",
@@ -278,6 +306,14 @@
  "https://www.security-next.com/192344": {
   "incident": "2026-11-12-tamura-city",
   "at": "2026-11-12"
+ },
+ "https://www.city.koka.lg.jp/item/45146.htm": {
+  "incident": "2026-11-12-koka-city",
+  "at": "2026-11-12"
+ },
+ "https://www.security-next.com/193816": {
+  "incident": "2026-11-12-koka-city",
+  "at": "2026-12-07"
  },
  "https://goq.co.jp/security-incident-2.html": {
   "incident": "2026-11-12-goqsystem",

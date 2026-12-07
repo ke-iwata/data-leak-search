@@ -591,6 +591,243 @@
       ],
       "created_at": "2026-12-05",
       "updated_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-03-mhlw",
+      "org": "mhlw",
+      "org_name": "厚生労働省",
+      "org_aliases": [
+        "厚生労働省",
+        "厚労省",
+        "mhlw.go.jp",
+        "共育プロジェクト",
+        "トモイク"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "厚生労働省 委託事業「共育プロジェクト」サイトへの不正アクセスによる個人情報漏えいのおそれ",
+      "summary": "厚生労働省の委託事業「共働き・共育て推進事業（共育プロジェクト）」の受託先・再委託先が運営するウェブサイトが第三者の不正アクセスを受けた。投稿型コンテンツ利用者やイベント申込者のメールアドレス・電話番号、一部企業担当者の氏名・連絡先など計 6,508 人分が漏えいしたおそれ。改ざん・削除や二次被害は確認されていない。",
+      "cause": "unauthorized_access",
+      "vector": "再委託先が運営するウェブサイトへの不正アクセス（不正プログラムを設置。侵入経路は検証中）",
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "other"
+      ],
+      "affected": 6508,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-03",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "厚生労働省",
+          "url": "https://www.mhlw.go.jp/stf/newpage_77767.html",
+          "published_at": "2026-12-03",
+          "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193759",
+          "published_at": "2026-12-07",
+          "title": "共育推進事業サイトで個人情報流出の可能性 - 厚労省"
+        }
+      ],
+      "timeline": [
+        {
+          "date": null,
+          "kind": "detected",
+          "text": "受託先（博報堂）と再委託先（コクーンエイト）から省へ不正アクセスの報告。判明日は公表されていない",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "省が公表。不正アクセス元 IP の遮断、不正プログラムの撤去、一部機能の改修を実施し安全性を確認。原因は委託先と検証中。12-01 公表の行政文書ファイル所在不明（2026-12-01-mhlw）とは別事案",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "government",
+        "contractor",
+        "supply-chain",
+        "web-service"
+      ],
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-04-autobacs",
+      "org": "autobacs",
+      "org_name": "株式会社オートバックスセブン",
+      "org_aliases": [
+        "オートバックスセブン",
+        "オートバックス",
+        "AUTOBACS",
+        "オートスタイル",
+        "autobacs.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "オートバックスセブン EC サイト「オートスタイル」への不正アクセスによる個人情報漏えいの可能性と不審メール配信",
+      "summary": "EC サイト「オートスタイル」の一部システムの脆弱性を突かれ、会員情報 38,510 件（氏名・メールアドレス・住所・電話番号）と配送先情報延べ 117,170 件が漏えいした可能性。メール送信機能が悪用され、約 32,700 件の不審メールが正規アドレスから送られた。カード情報はサイトで保有しておらず対象外。",
+      "cause": "unauthorized_access",
+      "vector": "EC サイトの一部システムの脆弱性を悪用され、メール送信機能も不正利用",
+      "data_types": [
+        "name",
+        "email",
+        "address",
+        "phone"
+      ],
+      "affected": 38510,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-11-28",
+      "detected_at": "2026-11-30",
+      "disclosed_at": "2026-12-04",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社オートバックスセブン",
+          "url": "https://www.autobacs.co.jp/ja/news/news-202612041000.html",
+          "published_at": "2026-12-04",
+          "title": "当社が運営するECサイト「オートスタイル」への不正アクセスによる個人情報漏えいの可能性および不審メール配信に関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193813",
+          "published_at": "2026-12-07",
+          "title": "通販サイトで個人情報流出か、メールの不正配信も - オートバックス"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-28",
+          "kind": "occurred",
+          "text": "不正アクセスの開始（11-28〜11-30）。この間に約 32,700 件の不審メール（パスワード再設定・退会完了などの件名）が送信",
+          "source": 0
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "detected",
+          "text": "検知し、対象サーバの外部接続を遮断。サイトのサービスを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "公表し、対象者への個別通知を開始。affected は会員情報の件数（配送先情報は延べ 117,170 件で別計上）。11 月に報じられた外部サービス経由の会員番号漏えいとは別件として扱う",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "vulnerability-exploit",
+        "phishing-mail"
+      ],
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-03-doordash",
+      "org": "doordash",
+      "org_name": "DoorDash, Inc.",
+      "org_aliases": [
+        "DoorDash",
+        "doordash.com"
+      ],
+      "industry": "service",
+      "country": "US",
+      "title": "DoorDash AI ツールを使った不正アクセスによる利用者情報の流出",
+      "summary": "フードデリバリー大手 DoorDash が、攻撃者が自動化された AI ツールで脆弱性を突き、利用者情報にアクセスしたと公表。大半は氏名・メールアドレス・電話番号・配達先住所などの連絡先情報で、一部配達員の配達実績も含む。パスワード・カード情報・銀行口座情報は対象外。HIBP にはメールアドレス約 2.7 億件が登録された。",
+      "cause": "unauthorized_access",
+      "vector": "自動化された AI ツールによる脆弱性探索と悪用（詳細は非公表）",
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "address",
+        "other"
+      ],
+      "affected": 273905108,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-10-22",
+      "detected_at": null,
+      "disclosed_at": "2026-12-03",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "DoorDash",
+          "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+          "published_at": null,
+          "title": "November 2026 Security Incident"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+          "published_at": "2026-12-03",
+          "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
+        },
+        {
+          "role": "secondary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+          "published_at": "2026-12-07",
+          "title": "DoorDash (2026) (doordash.com) — 273,905,108 accounts"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-22",
+          "kind": "occurred",
+          "text": "報道によれば 10-22〜11-25 に攻撃者が脆弱性を探索・悪用（初回侵入日は非公表）。HIBP の侵害日も 2026-10-22",
+          "source": 1
+        },
+        {
+          "date": null,
+          "kind": "detected",
+          "text": "2026 年 11 月に不正な活動を発見（日は非公表）。アクセスを遮断し修正、外部調査会社と法執行機関に連絡",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "disclosed",
+          "text": "告知ページと利用者への通知で公表（告知ページに日付がなく、公表日は報道で確認）。影響人数は非公表",
+          "source": 1
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "updated",
+          "text": "HIBP に登録。メールアドレス 273,905,108 件（会社の公表人数ではないため affected は推定扱い）。犯行を主張するグループがサンプルを公開したとされる",
+          "source": 2
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "member-info",
+        "food-service",
+        "generative-ai"
+      ],
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08"
     }
   ]
 }
