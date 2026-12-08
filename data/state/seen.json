@@ -1,4 +1,8 @@
 {
+ "https://www.security-next.com/193894": {
+  "incident": "2026-12-08-mhlw",
+  "at": "2026-12-08"
+ },
  "https://www.security-next.com/193707": {
   "incident": "2026-12-04-viewcard",
   "at": "2026-12-04"
@@ -45,6 +49,18 @@
  },
  "https://www.security-next.com/193632": {
   "incident": "2026-12-02-mbs",
+  "at": "2026-12-02"
+ },
+ "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf": {
+  "incident": "2026-12-02-fukoku-life",
+  "at": "2026-12-02"
+ },
+ "https://www.security-next.com/193892": {
+  "incident": "2026-12-02-fukoku-life",
+  "at": "2026-12-08"
+ },
+ "https://www.esecurityplanet.com/threats/news-fukoku-life-data-breach-japan": {
+  "incident": "2026-12-02-fukoku-life",
   "at": "2026-12-02"
  },
  "https://www.security-next.com/193565": {
@@ -230,6 +246,14 @@
  "https://haveibeenpwned.com/Breach/ARTE": {
   "incident": "2026-11-17-arte",
   "at": "2026-12-02"
+ },
+ "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111610": {
+  "incident": "2026-11-16-tokyo-waterworks",
+  "at": "2026-11-16"
+ },
+ "https://www.security-next.com/193899": {
+  "incident": "2026-11-16-tokyo-waterworks",
+  "at": "2026-12-08"
  },
  "https://www.r-ccs.riken.jp/outreach/topics/20261116-1/index.html": {
   "incident": "2026-11-16-riken",
@@ -1314,5 +1338,17 @@
  "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906": {
   "skipped": "マルウェア（RAT）の解析まとめで個別の漏えい事案ではない",
   "at": "2026-12-05"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737": {
+  "skipped": "HashiCorp の CI システム侵害（HCSEC-2026-64）。ビルド・署名用認証情報への不正アクセスの可能性を調査中で、漏えいや顧客データへの影響は",
+  "at": "2026-12-09"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056": {
+  "skipped": "NHN テコラスの管理サーバー・一部顧客環境・MMDS への不正アクセス。情報漏えいの有無は精査中で未確認のため見送り（続報で漏えいが判明すれば登録）",
+  "at": "2026-12-09"
+ },
+ "https://www.security-next.com/193770": {
+  "skipped": "栃木県のサイクリング情報サイト改ざんと偽サイト。個人情報の流出は報じられておらず情報漏えい事案ではない",
+  "at": "2026-12-09"
  }
 }

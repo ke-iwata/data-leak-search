@@ -828,6 +828,145 @@
       ],
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-02-fukoku-life",
+      "org": "fukoku-life",
+      "org_name": "富国生命保険相互会社",
+      "org_aliases": [
+        "富国生命",
+        "フコク生命",
+        "富国生命保険",
+        "Fukoku Life",
+        "fukoku-life.co.jp",
+        "フコク生命お客さまマイページ"
+      ],
+      "industry": "finance",
+      "country": "JP",
+      "title": "富国生命保険 顧客向けマイページへの不正アクセスによる契約者情報の漏えい",
+      "summary": "顧客向けポータル「フコク生命お客さまマイページ」で通常と異なる大量のアクセスを検知し、調査の結果、第三者の不正アクセスによる個人情報の漏えいを確認した。対象となる可能性があるのは約 52 万人で、マイページ非利用者も含まれうる。契約者・被保険者の氏名、生年月日、性別、住所、電話番号、記号証券番号、口座振替契約の口座情報が対象で、マイナンバーやクレジットカード情報は含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "顧客向けマイページへの大量アクセス（侵入経路は調査中）",
+      "data_types": [
+        "name",
+        "birthday",
+        "address",
+        "phone",
+        "bank",
+        "other"
+      ],
+      "affected": 520000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-01",
+      "disclosed_at": "2026-12-02",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "富国生命保険相互会社",
+          "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+          "published_at": "2026-12-02",
+          "title": "当社システムに対する不正アクセスの発生および情報漏えいに関するお詫び"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193892",
+          "published_at": "2026-12-08",
+          "title": "顧客向けページに大量アクセス、個人情報が流出 - 富国生命"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "eSecurity Planet",
+          "url": "https://www.esecurityplanet.com/threats/news-fukoku-life-data-breach-japan/",
+          "published_at": null,
+          "title": "Fukoku Life Confirms Data Breach: About 520,000 Customers May Be Affected"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "kind": "detected",
+          "text": "マイページで通常と異なる大量のアクセスを検知し、調査を開始。不正アクセス確認後にマイページのサービスを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "disclosed",
+          "text": "不正アクセスと個人情報漏えいを公表。対象の可能性は約 52 万人（企業向け保険のみの加入者は対象外）、詳細な範囲は調査中。不正利用は確認されていない",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "member-info",
+        "insurance"
+      ],
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-08-mhlw",
+      "org": "mhlw",
+      "org_name": "厚生労働省",
+      "org_aliases": [
+        "厚労省",
+        "認定臨床研究審査委員会申請・情報公開システム",
+        "jcrb.mhlw.go.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "厚生労働省 認定臨床研究審査委員会申請・情報公開システムの侵害による非公開ファイル流出の可能性",
+      "summary": "認定臨床研究審査委員会の認定申請受付と情報公開に使うシステムが侵害され、ファイル約 5,700 件が外部に流出した可能性がある。うち約 2,500 件は非公開ファイルで、委員の略歴（勤務歴・資格情報など）や設置法人の登記事項証明書など個人情報を含む。保守業者からの報告を受けシステムを停止した。",
+      "cause": "unauthorized_access",
+      "vector": "特定の IP アドレスからの多数のアクセス（侵入経路の詳細は不明）",
+      "data_types": [
+        "name",
+        "internal_doc",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-04",
+      "disclosed_at": "2026-12-08",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193894",
+          "published_at": "2026-12-08",
+          "title": "複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "kind": "detected",
+          "text": "システムの保守業者から委員会に関する情報が流出した可能性があると報告を受け、同日システムの運用を停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "報道で公表を確認（省の発表日は未確認のため報道日を採用）。流出の可能性はファイル約 5,700 件、うち非公開約 2,500 件。省の発表ページは見つからず、システムのサイトも停止中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "government",
+        "web-service"
+      ],
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09"
     }
   ]
 }

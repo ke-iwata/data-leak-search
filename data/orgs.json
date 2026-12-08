@@ -761,12 +761,13 @@
   "industry": "public",
   "country": "JP",
   "incidents": [
+   "2026-11-16-tokyo-waterworks",
    "2026-10-26-tokyo-waterworks",
    "2026-10-23-tokyo-waterworks"
   ],
   "first": "2026-10-23",
-  "last": "2026-10-26",
-  "affected_total": 2016
+  "last": "2026-11-16",
+  "affected_total": 2887
  },
  "korean-air": {
   "name": "大韓航空（Korean Air）",
@@ -2274,16 +2275,19 @@
    "厚労省",
    "mhlw.go.jp",
    "共育プロジェクト",
-   "トモイク"
+   "トモイク",
+   "認定臨床研究審査委員会申請・情報公開システム",
+   "jcrb.mhlw.go.jp"
   ],
   "industry": "public",
   "country": "JP",
   "incidents": [
+   "2026-12-08-mhlw",
    "2026-12-03-mhlw",
    "2026-12-01-mhlw"
   ],
   "first": "2026-12-01",
-  "last": "2026-12-03",
+  "last": "2026-12-08",
   "affected_total": 7908
  },
  "medical-note": {
@@ -2320,6 +2324,25 @@
   "first": "2026-12-02",
   "last": "2026-12-02",
   "affected_total": 1100
+ },
+ "fukoku-life": {
+  "name": "富国生命保険相互会社",
+  "aliases": [
+   "富国生命",
+   "フコク生命",
+   "富国生命保険",
+   "Fukoku Life",
+   "fukoku-life.co.jp",
+   "フコク生命お客さまマイページ"
+  ],
+  "industry": "finance",
+  "country": "JP",
+  "incidents": [
+   "2026-12-02-fukoku-life"
+  ],
+  "first": "2026-12-02",
+  "last": "2026-12-02",
+  "affected_total": 520000
  },
  "tokyu-recreation": {
   "name": "株式会社東急レクリエーション",

@@ -4895,6 +4895,74 @@
       ],
       "created_at": "2026-12-08",
       "updated_at": "2026-12-08"
+    },
+    {
+      "id": "2026-11-16-tokyo-waterworks",
+      "org": "tokyo-waterworks",
+      "org_name": "東京都水道局",
+      "org_aliases": [
+        "都水道局",
+        "東京都水道局",
+        "waterworks.metro.tokyo.lg.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "東京都水道局 緊急総点検で個人情報を含む外付けHDD 1 台の所在不明が判明",
+      "summary": "10 月の HDD 4 台紛失などを受けて全部署で実施した情報資産の緊急総点検で、別の外付けハードディスク 1 台の所在不明が判明した。令和 4 年度末に廃止した工業用水道事業のユーザー情報など、氏名・住所・電話番号・使用水量を含む個人情報 871 件（うち 51 件は口座情報を含む）を記録していた。流出は確認されていない。",
+      "cause": "lost_device",
+      "vector": "執務室で保管していた外付けHDDの所在不明",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "bank",
+        "other"
+      ],
+      "affected": 871,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-11-16",
+      "status": "disclosed",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "東京都",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111610",
+          "published_at": "2026-11-16",
+          "title": "個人情報を含む情報を記録した外付けハードディスク（HDD）の紛失について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193899",
+          "published_at": "2026-12-08",
+          "title": "個人情報含むHDDが所在不明、緊急点検で判明 - 都水道局"
+        }
+      ],
+      "timeline": [
+        {
+          "date": null,
+          "kind": "detected",
+          "text": "2026-10-23〜11-06 に全部署で実施した情報資産の緊急総点検で判明（判明日は特定できず）",
+          "source": 0
+        },
+        {
+          "date": "2026-11-16",
+          "kind": "disclosed",
+          "text": "紛失を公表。執務室内の捜索を継続中。該当者へ連絡し謝罪。全職員の自己点検・研修と契約事業者の点検を実施予定",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "lost-media",
+        "government"
+      ],
+      "created_at": "2026-12-09",
+      "updated_at": "2026-12-09"
     }
   ]
 }
