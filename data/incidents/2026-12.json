@@ -967,6 +967,87 @@
       ],
       "created_at": "2026-12-09",
       "updated_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-04-daiso-sangyo",
+      "org": "daiso-sangyo",
+      "org_name": "株式会社大創産業",
+      "org_aliases": [
+        "大創産業",
+        "ダイソー",
+        "DAISO",
+        "daiso-sangyo.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "株式会社大創産業 店舗別注システムへの不正アクセスによる顧客情報漏えい",
+      "summary": "DAISO 店舗の商品取り寄せ（別注）受付システムで管理者権限を不正に取得され、顧客情報約 26.6 万件が閲覧・取得された。2021 年 2 月以降の別注申込者が対象で、氏名・電話番号・一部のメールアドレス・注文内容が含まれる。住所やカード情報はシステムに保有していない。",
+      "cause": "unauthorized_access",
+      "vector": "自社サーバー上の店舗別注システムで管理者権限を不正取得された（侵入経路は調査中）",
+      "data_types": [
+        "name",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 266080,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-01",
+      "disclosed_at": "2026-12-04",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社大創産業",
+          "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+          "published_at": "2026-12-04",
+          "title": "店舗別注システムへの不正アクセスによる個人情報漏洩のお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193808",
+          "published_at": "2026-12-09",
+          "title": "商品取寄システムに不正アクセス、個人情報が流出 - ダイソー"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "occurred",
+          "text": "店舗別注システムで一時的なアクセス障害が発生し調査を開始。予防措置として管理者 ID を変更",
+          "source": 0
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "detected",
+          "text": "不正アクセスの可能性を検知し 18 時にシステムを閉鎖（新規受付停止）。アクセスログで顧客情報の閲覧・取得を確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "updated",
+          "text": "個人情報保護委員会に報告し、所轄警察署に連絡",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "お詫びとお知らせを公表。対象は 2021 年 2 月 18 日〜2026 年 11 月 30 日の別注申込者のうち約 26.6 万件（件数で、人数とは限らない）。対象者へ SMS・電話・メールで順次連絡",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "order-history",
+        "web-service"
+      ],
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10"
     }
   ]
 }

@@ -7,6 +7,14 @@
   "incident": "2026-12-04-viewcard",
   "at": "2026-12-04"
  },
+ "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf": {
+  "incident": "2026-12-04-daiso-sangyo",
+  "at": "2026-12-04"
+ },
+ "https://www.security-next.com/193808": {
+  "incident": "2026-12-04-daiso-sangyo",
+  "at": "2026-12-09"
+ },
  "https://www.autobacs.co.jp/ja/news/news-202612041000.html": {
   "incident": "2026-12-04-autobacs",
   "at": "2026-12-04"
@@ -1350,5 +1358,9 @@
  "https://www.security-next.com/193770": {
   "skipped": "栃木県のサイクリング情報サイト改ざんと偽サイト。個人情報の流出は報じられておらず情報漏えい事案ではない",
   "at": "2026-12-09"
+ },
+ "https://www.security-next.com/193234": {
+  "skipped": "千葉県立高校 7 校のメールアカウント 7 件が不正利用され迷惑メール約 48.5 万件が送信。県は個人情報の流出を確認していないとしており情報漏えい事案ではな",
+  "at": "2026-12-10"
  }
 }

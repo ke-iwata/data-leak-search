@@ -2426,6 +2426,23 @@
   "last": "2026-12-04",
   "affected_total": 4838
  },
+ "daiso-sangyo": {
+  "name": "株式会社大創産業",
+  "aliases": [
+   "大創産業",
+   "ダイソー",
+   "DAISO",
+   "daiso-sangyo.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-04-daiso-sangyo"
+  ],
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "affected_total": 266080
+ },
  "autobacs": {
   "name": "株式会社オートバックスセブン",
   "aliases": [
