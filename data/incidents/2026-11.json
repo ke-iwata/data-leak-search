@@ -4963,6 +4963,81 @@
       ],
       "created_at": "2026-12-09",
       "updated_at": "2026-12-09"
+    },
+    {
+      "id": "2026-11-10-kohnan-hospital",
+      "org": "kohnan-hospital",
+      "org_name": "広南病院",
+      "org_aliases": [
+        "一般財団法人広南会",
+        "広南会",
+        "kohnan-sendai.or.jp"
+      ],
+      "industry": "medical",
+      "country": "JP",
+      "title": "広南病院 看護部サイトの問い合わせフォームへの不正アクセスによる個人情報漏えい",
+      "summary": "仙台市の広南病院のホームページ（看護部サイト）に第三者が侵入し、看護部お問い合わせフォームの利用者約 124 名の氏名・住所・電話番号・生年月日・メールアドレス・卒業校名・問い合わせ内容が漏えいした。カード情報など金融情報は含まれず、医療情報システムへの影響も確認されていない。",
+      "cause": "unauthorized_access",
+      "vector": "ホームページ（看護部サイト）のシステムへの第三者による侵入。手口は調査中",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "other"
+      ],
+      "affected": 124,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-10-30",
+      "disclosed_at": "2026-11-10",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "広南病院",
+          "url": "https://www.kohnan-sendai.or.jp/news/patient/jyouhou.html",
+          "published_at": "2026-11-10",
+          "title": "当院ホームページへの不正アクセスによる個人情報漏洩に関するご報告とお詫び（第１報）"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193164",
+          "published_at": "2026-12-10",
+          "title": "看護部の問い合わせフォームで個人情報が流出 - 広南病院"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-30",
+          "kind": "detected",
+          "text": "問い合わせフォームに短時間で不審なメールが集中し、管理会社の調査で不正アクセスを検知。同日中に侵入経路と攻撃元の通信を遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "updated",
+          "text": "この時点で影響を約 124 名と確認（2022 年 12 月 17 日〜2026 年 10 月 29 日のフォーム利用者が対象）",
+          "source": 0
+        },
+        {
+          "date": "2026-11-10",
+          "kind": "disclosed",
+          "text": "第 1 報を公表。個人情報保護委員会・厚生労働省・警察に報告し、外部専門会社が調査中。該当者へ順次メールで連絡",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-form",
+        "contractor"
+      ],
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11"
     }
   ]
 }

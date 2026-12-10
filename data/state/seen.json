@@ -1,4 +1,16 @@
 {
+ "https://www.watch.impress.co.jp/docs/news/2163319.html": {
+  "incident": "2026-12-08-montbell",
+  "at": "2026-12-09"
+ },
+ "https://news.web.nhk/newsweb/na/nd-20261208de88677": {
+  "incident": "2026-12-08-montbell",
+  "at": "2026-12-08"
+ },
+ "https://www.security-next.com/194002": {
+  "incident": "2026-12-08-montbell",
+  "at": "2026-12-10"
+ },
  "https://www.security-next.com/193894": {
   "incident": "2026-12-08-mhlw",
   "at": "2026-12-08"
@@ -402,6 +414,14 @@
  "https://www.security-next.com/192805": {
   "incident": "2026-11-10-soft99",
   "at": "2026-11-20"
+ },
+ "https://www.kohnan-sendai.or.jp/news/patient/jyouhou.html": {
+  "incident": "2026-11-10-kohnan-hospital",
+  "at": "2026-11-10"
+ },
+ "https://www.security-next.com/193164": {
+  "incident": "2026-11-10-kohnan-hospital",
+  "at": "2026-12-10"
  },
  "https://www.kentei.ne.jp/51816": {
   "incident": "2026-11-10-jcci",

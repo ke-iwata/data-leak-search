@@ -1048,6 +1048,95 @@
       ],
       "created_at": "2026-12-10",
       "updated_at": "2026-12-10"
+    },
+    {
+      "id": "2026-12-08-montbell",
+      "org": "montbell",
+      "org_name": "株式会社モンベル",
+      "org_aliases": [
+        "モンベル",
+        "mont-bell",
+        "montbell",
+        "モンベルクラブ",
+        "montbell.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "株式会社モンベル ウェブサイトへの不正アクセスによる会員情報漏えい",
+      "summary": "アウトドア用品のモンベルの「モンベル・ウェブサイト」が不正アクセスを受け、会員やサイト利用者の個人情報が延べ約 439 万件（重複を含む）漏えいした。氏名・住所・電話番号・生年月日・メールアドレス・ログイン ID・暗号化されたパスワードなどに加え、カード登録者はカード番号の一部と有効期限が含まれる。侵入経路と人数は調査中で、サイトのサービスを一時停止している。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "credential",
+        "card",
+        "other"
+      ],
+      "affected": 4390000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-03",
+      "detected_at": "2026-12-07",
+      "disclosed_at": "2026-12-08",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Impress Watch",
+          "url": "https://www.watch.impress.co.jp/docs/news/2163319.html",
+          "published_at": "2026-12-09",
+          "title": "モンベルに不正アクセス、個人情報が漏えい 対象は延べ約439万件"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261208de88677",
+          "published_at": "2026-12-08",
+          "title": "モンベル 会員など個人情報 のべ約439万件漏えい"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194002",
+          "published_at": "2026-12-10",
+          "title": "ウェブサイトで顧客の個人情報が流出 - モンベル"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "kind": "occurred",
+          "text": "第三者がサイトに登録された個人情報を不正に取得したことを確認（それ以前の取得の有無と侵入経路は調査中）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "detected",
+          "text": "不正アクセスを把握。モンベル・ウェブサイトのサービスを一時停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "disclosed",
+          "text": "延べ約 439 万件の漏えいを公表。対象は 2015 年 10 月 1 日〜2026 年 12 月 2 日のモンベルクラブ会員とサイトでの申込者（ふるさと納税含む）。カード番号の全桁とセキュリティコードは保持していないとし、個人情報保護委員会に報告。公式発表ページはサイト停止中（503）で読めず、報道本文で確認",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "ec-site",
+        "furusato-nozei",
+        "service-outage"
+      ],
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11"
     }
   ]
 }

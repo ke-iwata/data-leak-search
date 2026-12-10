@@ -1587,6 +1587,22 @@
   "last": "2026-11-10",
   "affected_total": 136968
  },
+ "kohnan-hospital": {
+  "name": "広南病院",
+  "aliases": [
+   "一般財団法人広南会",
+   "広南会",
+   "kohnan-sendai.or.jp"
+  ],
+  "industry": "medical",
+  "country": "JP",
+  "incidents": [
+   "2026-11-10-kohnan-hospital"
+  ],
+  "first": "2026-11-10",
+  "last": "2026-11-10",
+  "affected_total": 124
+ },
  "jcci": {
   "name": "日本商工会議所",
   "aliases": [
@@ -2460,5 +2476,23 @@
   "first": "2026-12-04",
   "last": "2026-12-04",
   "affected_total": 38510
+ },
+ "montbell": {
+  "name": "株式会社モンベル",
+  "aliases": [
+   "モンベル",
+   "mont-bell",
+   "montbell",
+   "モンベルクラブ",
+   "montbell.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-08-montbell"
+  ],
+  "first": "2026-12-08",
+  "last": "2026-12-08",
+  "affected_total": 4390000
  }
 }

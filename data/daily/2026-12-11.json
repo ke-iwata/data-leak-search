@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T05:25:00+09:00",
+  "stats": {
+    "collected": 17,
+    "candidates": 4,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "モンベルのウェブサイトが不正アクセスを受け、会員・申込者の個人情報が延べ約 439 万件漏えい。カード番号の一部と有効期限、暗号化パスワードも含まれ、サイトは停止中。",
+      "incidents": [
+        "2026-12-08-montbell"
+      ]
+    },
+    {
+      "text": "仙台の広南病院で看護部サイトの問い合わせフォームが侵害され、利用者約 124 名の連絡先や卒業校名が漏えい（11 月 10 日公表分を Security NEXT 報道で把握）。",
+      "incidents": [
+        "2026-11-10-kohnan-hospital"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-08-montbell",
+    "2026-11-10-kohnan-hospital"
+  ],
+  "updated": [],
+  "skipped": []
+}
