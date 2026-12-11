@@ -2494,5 +2494,39 @@
   "first": "2026-12-08",
   "last": "2026-12-08",
   "affected_total": 4390000
+ },
+ "zenginkyo": {
+  "name": "一般社団法人全国銀行協会",
+  "aliases": [
+   "全国銀行協会",
+   "全銀協",
+   "全国銀行個人信用情報センター",
+   "個信センター",
+   "zenginkyo.or.jp"
+  ],
+  "industry": "finance",
+  "country": "JP",
+  "incidents": [
+   "2026-12-10-zenginkyo"
+  ],
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "affected_total": 124000
+ },
+ "tv-asahi": {
+  "name": "株式会社テレビ朝日",
+  "aliases": [
+   "テレビ朝日",
+   "テレ朝",
+   "tv-asahi.co.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-11-tv-asahi"
+  ],
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "affected_total": 0
  }
 }

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T05:30:00+09:00",
+  "stats": {
+    "collected": 17,
+    "candidates": 4,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "全国銀行協会の全国銀行個人信用情報センターで、ウェブの本人申告・本人開示システムが不正アクセスを受け、9 月 14 日以降の申込者約 12 万 4 千人の個人情報が流出した可能性。一部は本人確認書類画像や借入情報を含む。",
+      "incidents": [
+        "2026-12-10-zenginkyo"
+      ]
+    },
+    {
+      "text": "テレビ朝日の業務システムに第三者がアクセスし、個人情報を含む情報が流出した可能性。件数・種類は調査中で、放送への影響はないとしている。",
+      "incidents": [
+        "2026-12-11-tv-asahi"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-10-zenginkyo",
+    "2026-12-11-tv-asahi"
+  ],
+  "updated": [],
+  "skipped": [
+    {
+      "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt",
+      "reason": "犯罪フォーラム（breached.st）が対立フォーラムに侵害されたもの。組織・公的機関・信頼できるメディアの公表がある正規組織の事案ではないため対象外（BreachForums2026 と同じ判断）"
+    }
+  ]
+}

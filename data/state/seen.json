@@ -1,4 +1,16 @@
 {
+ "https://www.security-next.com/194064": {
+  "incident": "2026-12-11-tv-asahi",
+  "at": "2026-12-11"
+ },
+ "https://www.zenginkyo.or.jp/news/2026/n121001": {
+  "incident": "2026-12-10-zenginkyo",
+  "at": "2026-12-10"
+ },
+ "https://www.security-next.com/194095": {
+  "incident": "2026-12-10-zenginkyo",
+  "at": "2026-12-11"
+ },
  "https://www.watch.impress.co.jp/docs/news/2163319.html": {
   "incident": "2026-12-08-montbell",
   "at": "2026-12-09"
@@ -1382,5 +1394,9 @@
  "https://www.security-next.com/193234": {
   "skipped": "千葉県立高校 7 校のメールアカウント 7 件が不正利用され迷惑メール約 48.5 万件が送信。県は個人情報の流出を確認していないとしており情報漏えい事案ではな",
   "at": "2026-12-10"
+ },
+ "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt": {
+  "skipped": "犯罪フォーラム（breached.st）が対立フォーラムに侵害されたもの。組織・公的機関・信頼できるメディアの公表がある正規組織の事案ではないため対象外（Bre",
+  "at": "2026-12-12"
  }
 }

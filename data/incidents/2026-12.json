@@ -1137,6 +1137,134 @@
       ],
       "created_at": "2026-12-11",
       "updated_at": "2026-12-11"
+    },
+    {
+      "id": "2026-12-10-zenginkyo",
+      "org": "zenginkyo",
+      "org_name": "一般社団法人全国銀行協会",
+      "org_aliases": [
+        "全国銀行協会",
+        "全銀協",
+        "全国銀行個人信用情報センター",
+        "個信センター",
+        "zenginkyo.or.jp"
+      ],
+      "industry": "finance",
+      "country": "JP",
+      "title": "全国銀行協会 全国銀行個人信用情報センターの本人申告・本人開示システムへの不正アクセス",
+      "summary": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムが不正アクセスを受け、2026 年 9 月 14 日以降のウェブ申込者約 12 万 4 千人の個人情報が流出した可能性。氏名・住所・生年月日・電話番号・メールアドレスなどに加え、本人開示の申込者は本人確認書類画像、うち約 8 千人は借入情報を含む登録情報開示報告書が対象。信用情報センター本体のシステムとは独立したシステムで、原因は調査中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "birthday",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 124000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-09",
+      "disclosed_at": "2026-12-10",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "一般社団法人全国銀行協会",
+          "url": "https://www.zenginkyo.or.jp/news/2026/n121001/",
+          "published_at": "2026-12-10",
+          "title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに対する不正アクセス発生による個人情報流出の可能性について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194095",
+          "published_at": "2026-12-11",
+          "title": "信用情報センターで個人情報流出の可能性 - 全銀協"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "detected",
+          "text": "インターネット本人申告・本人開示システムへの不正アクセスを検知。同日サービスを休止し不正アクセスを遮断（発生時期は未記載。対象は 9 月 14 日以降の申込者）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "流出の可能性を公表。本人申告約 11 万 2 千人・本人開示約 1 万 2 千人（うち借入情報の対象約 8 千人）。関係当局へ報告し、ウェブ受付は安全確認まで休止、郵送受付は一部のみ。旧姓・旧住所での開示申込者の人数は確認中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "credit-bureau",
+        "web-service",
+        "service-outage"
+      ],
+      "created_at": "2026-12-12",
+      "updated_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-11-tv-asahi",
+      "org": "tv-asahi",
+      "org_name": "株式会社テレビ朝日",
+      "org_aliases": [
+        "テレビ朝日",
+        "テレ朝",
+        "tv-asahi.co.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "株式会社テレビ朝日 業務システムへの不正アクセスによる情報流出の可能性",
+      "summary": "テレビ朝日の業務システムに第三者からのアクセスがあり、個人情報を含む一部の情報が外部に流出した可能性。外部からの通信を遮断して関係システムを停止し、個人情報保護委員会などに報告した。流出した情報の種類・件数と原因は外部の協力を得て調査中で、放送への影響は確認されていないとしている。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-08",
+      "disclosed_at": "2026-12-11",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194064",
+          "published_at": "2026-12-11",
+          "title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "detected",
+          "text": "業務システムへの第三者によるアクセスを確認。外部からの通信を遮断し関係システムを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "個人情報を含む一部情報の流出可能性を報道で把握（同社の公表日と発表ページは未確認のため報道日を公表日として記録。公式サイトは取得できず）。個人情報保護委員会などに報告済みで、12 月 10 日時点で放送への影響はないとし、同社を装った連絡への注意を呼びかけ",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "broadcaster",
+        "service-outage"
+      ],
+      "created_at": "2026-12-12",
+      "updated_at": "2026-12-12"
     }
   ]
 }
