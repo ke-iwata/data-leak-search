@@ -2528,5 +2528,20 @@
   "first": "2026-12-11",
   "last": "2026-12-11",
   "affected_total": 0
+ },
+ "fnatic": {
+  "name": "Fnatic",
+  "aliases": [
+   "fnatic.com",
+   "FNATIC"
+  ],
+  "industry": "service",
+  "country": "GB",
+  "incidents": [
+   "2026-12-11-fnatic"
+  ],
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "affected_total": 269727
  }
 }

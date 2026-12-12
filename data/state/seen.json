@@ -3,6 +3,10 @@
   "incident": "2026-12-11-tv-asahi",
   "at": "2026-12-11"
  },
+ "https://haveibeenpwned.com/Breach/Fnatic": {
+  "incident": "2026-12-11-fnatic",
+  "at": "2026-12-12"
+ },
  "https://www.zenginkyo.or.jp/news/2026/n121001": {
   "incident": "2026-12-10-zenginkyo",
   "at": "2026-12-10"

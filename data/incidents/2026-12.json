@@ -1265,6 +1265,71 @@
       ],
       "created_at": "2026-12-12",
       "updated_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-11-fnatic",
+      "org": "fnatic",
+      "org_name": "Fnatic",
+      "org_aliases": [
+        "fnatic.com",
+        "FNATIC"
+      ],
+      "industry": "service",
+      "country": "GB",
+      "title": "Fnatic 会員アカウント情報約 27 万件が流出",
+      "summary": "e スポーツチームを運営する Fnatic がデータ侵害を受け、HIBP は 269,727 件のメールアドレスを収録した。ユーザー名・国・生年月日・連携 SNS・メンバーシップ購入履歴のほか、一部アカウントはハッシュ化パスワードも含む。HIBP によると Fnatic は個人情報の流出を認め、「AI を用いた高度なサイバー攻撃」によるものと説明している。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "email",
+        "birthday",
+        "credential",
+        "other"
+      ],
+      "affected": 269727,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-12-11",
+      "detected_at": null,
+      "disclosed_at": "2026-12-11",
+      "status": "disclosed",
+      "confidence": 0.6,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/Fnatic",
+          "published_at": "2026-12-12",
+          "title": "Fnatic (fnatic.com) — 269,727 accounts"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-11",
+          "kind": "occurred",
+          "text": "HIBP の記録上の侵害日",
+          "source": 0
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "Fnatic が X の公式アカウントで告知（投稿 ID から算出した日時は 2026-12-11 19:41 UTC。投稿本文は取得できず）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-12",
+          "kind": "updated",
+          "text": "HIBP に 269,727 件のメールアドレスが登録",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "web-service",
+        "generative-ai"
+      ],
+      "created_at": "2026-12-13",
+      "updated_at": "2026-12-13"
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:20:00+09:00",
+  "stats": {
+    "collected": 7,
+    "candidates": 3,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "英国の e スポーツチーム Fnatic で会員アカウント約 27 万件（メール・生年月日・購入履歴、一部ハッシュ化パスワード）が流出。Fnatic は「AI を用いた高度なサイバー攻撃」と説明（HIBP 経由）。",
+      "incidents": [
+        "2026-12-11-fnatic"
+      ]
+    },
+    {
+      "text": "全銀協・個人信用情報センター、テレビ朝日の続報記事は既に処理済みの出典で、新たな事実はなし。",
+      "incidents": [
+        "2026-12-10-zenginkyo",
+        "2026-12-11-tv-asahi"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-11-fnatic"
+  ],
+  "updated": [],
+  "skipped": []
+}
