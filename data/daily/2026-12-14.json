@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T05:10:00+09:00",
+  "stats": {
+    "collected": 1,
+    "candidates": 1,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "新規なし。収集できた候補は HIBP の Fnatic（約 27 万件）1 件のみで、昨日登録済みの事案と同一の処理済み出典のため新たな事実はなし。",
+      "incidents": [
+        "2026-12-11-fnatic"
+      ]
+    }
+  ],
+  "new": [],
+  "updated": [],
+  "skipped": []
+}
