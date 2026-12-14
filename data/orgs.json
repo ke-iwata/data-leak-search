@@ -2495,6 +2495,22 @@
   "last": "2026-12-08",
   "affected_total": 4390000
  },
+ "nissen": {
+  "name": "株式会社ニッセン",
+  "aliases": [
+   "ニッセン",
+   "ニッセンオンライン",
+   "nissen.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-09-nissen"
+  ],
+  "first": "2026-12-09",
+  "last": "2026-12-09",
+  "affected_total": 0
+ },
  "zenginkyo": {
   "name": "一般社団法人全国銀行協会",
   "aliases": [
@@ -2528,6 +2544,41 @@
   "first": "2026-12-11",
   "last": "2026-12-11",
   "affected_total": 0
+ },
+ "ntt-west": {
+  "name": "NTT西日本株式会社",
+  "aliases": [
+   "NTT西日本",
+   "NTT西",
+   "ntt-west.co.jp",
+   "証明書発行サービス"
+  ],
+  "industry": "it",
+  "country": "JP",
+  "incidents": [
+   "2026-12-11-ntt-west"
+  ],
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "affected_total": 0
+ },
+ "hatena": {
+  "name": "株式会社はてな",
+  "aliases": [
+   "はてな",
+   "はてなブログ",
+   "Hatena",
+   "hatenablog.com",
+   "hatena.ne.jp"
+  ],
+  "industry": "it",
+  "country": "JP",
+  "incidents": [
+   "2026-12-11-hatena"
+  ],
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "affected_total": 18835
  },
  "fnatic": {
   "name": "Fnatic",

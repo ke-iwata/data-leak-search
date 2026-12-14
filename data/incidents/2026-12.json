@@ -1330,6 +1330,233 @@
       ],
       "created_at": "2026-12-13",
       "updated_at": "2026-12-13"
+    },
+    {
+      "id": "2026-12-09-nissen",
+      "org": "nissen",
+      "org_name": "株式会社ニッセン",
+      "org_aliases": [
+        "ニッセン",
+        "ニッセンオンライン",
+        "nissen.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "ニッセン 通販サイト「ニッセンオンライン」への不正アクセスによる顧客情報漏えいと不審通知の配信",
+      "summary": "通販サイト「ニッセンオンライン」の一部機能が第三者に悪用され、11 月 26 日〜12 月 8 日にログイン状態でマイページを閲覧した顧客の一部で、氏名・住所・電話番号・生年月日・メールアドレスと、カード番号の一部・有効期限・名義が漏えいした。アプリの認証トークンの一部も含まれ、商品 Q&A の自動通知機能を悪用した不審なメール・プッシュ通知も配信された。件数は調査中。",
+      "cause": "unauthorized_access",
+      "vector": "サイトの一部機能を悪用され会員情報を取得、商品 Q&A の自動通知機能から不審なメール・アプリ通知を配信",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "card",
+        "credential",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-11-26",
+      "detected_at": null,
+      "disclosed_at": "2026-12-09",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ニッセン",
+          "url": "https://www.nissen.co.jp/oshirase/261208/",
+          "published_at": "2026-12-09",
+          "title": "弊社サイトへの不正アクセスによる情報漏えいおよび不審なメール・通知配信に関するお詫びとお知らせ（第一報）"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194015",
+          "published_at": "2026-12-14",
+          "title": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-26",
+          "kind": "occurred",
+          "text": "この日から 12 月 8 日までにログイン状態でマイページを閲覧した顧客の一部の情報が漏えい対象",
+          "source": 0
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "occurred",
+          "text": "12 月 7〜8 日、商品 Q&A の自動通知機能を悪用した不審なメール・プッシュ通知が配信",
+          "source": 0
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "第一報を公表。該当箇所の修正、不正データの削除、外部からの不正アクセス遮断、判明した認証トークンの無効化を実施。カード情報は一部のみで決済には使えないと説明。対象者・件数は調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "phishing-mail",
+        "mobile-app"
+      ],
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "2026-12-11-hatena",
+      "org": "hatena",
+      "org_name": "株式会社はてな",
+      "org_aliases": [
+        "はてな",
+        "はてなブログ",
+        "Hatena",
+        "hatenablog.com",
+        "hatena.ne.jp"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "はてな 「はてなブログ」の脆弱性を悪用した不正アクセスによる情報漏えいとアカウント不正利用",
+      "summary": "「はてなブログ」の外部 URL 取得機能（SSRF 型の不備）を悪用されて内部ネットワークに到達され、通信中のセッション情報・IP アドレス・URL が最大 18,835 人分読み取られた可能性。128 アカウントがなりすまし被害に遭い、従業員アカウント経由で管理画面も閲覧され、検索 DB から下書き記事なども読まれた。パスワードとカード番号は含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "外部 URL 取得機能の内部ネットワーク遮断をすり抜けられる不備（SSRF）、認証なしの内部ステータスページ、URL 内のセッション情報、検索 DB のアクセス制御不備が重なった",
+      "data_types": [
+        "credential",
+        "email",
+        "internal_doc",
+        "other"
+      ],
+      "affected": 18835,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-06",
+      "detected_at": "2026-12-07",
+      "disclosed_at": "2026-12-11",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社はてな",
+          "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+          "published_at": "2026-12-11",
+          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
+          "published_at": "2026-12-14",
+          "title": "はてなブログへの不正アクセスについてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "kind": "occurred",
+          "text": "23 時 33 分ごろ、記録で確認できる最初の不正アクセス",
+          "source": 0
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "detected",
+          "text": "21 時ごろ、エラー監視で不審な操作を検知し対応開始。対象者と全従業員のログインを無効化",
+          "source": 0
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "updated",
+          "text": "外部 URL 取得機能を一時停止し修正後に再開。URL へのセッション情報付与を廃止。予防的に 79,574 アカウントをログアウト",
+          "source": 1
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "お詫びと報告を公表。最大 18,835 人のセッション情報等が読み取られた可能性（判別不能 4,102 人を含む）、なりすまし 128 アカウント、従業員アカウント経由の閲覧 92 人、下書き記事の読み取り最大 2,170 人。調査は継続",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "vulnerability-exploit",
+        "account-takeover"
+      ],
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": "2026-12-11-ntt-west",
+      "org": "ntt-west",
+      "org_name": "NTT西日本株式会社",
+      "org_aliases": [
+        "NTT西日本",
+        "NTT西",
+        "ntt-west.co.jp",
+        "証明書発行サービス"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "NTT西日本 大学向け「証明書発行サービス」への不正アクセスで証明書漏えいの可能性",
+      "summary": "大学などに提供する「証明書発行サービス」（学生・卒業生がオンライン申請しコンビニで在籍証明書・卒業証明書などを受け取れる）で不審なアクセスログが見つかり、第三者による不正アクセスの可能性が高いと判断してサービスを停止した。一部の大学などで学生などの証明書が不正にダウンロードされた可能性があり、影響範囲は調査中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-10",
+      "disclosed_at": "2026-12-11",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "NTT西日本株式会社",
+          "url": "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf",
+          "published_at": "2026-12-11",
+          "title": "【初報】「証明書発行サービス」への不正アクセスについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194161",
+          "published_at": "2026-12-14",
+          "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "detected",
+          "text": "不審なアクセスログを発見し、サービスを緊急停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "初報を公表。一部の大学などで学生などの証明書が不正にダウンロードされた可能性。影響範囲・再開時期は調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "university",
+        "web-service",
+        "service-outage"
+      ],
+      "created_at": "2026-12-15",
+      "updated_at": "2026-12-15"
     }
   ]
 }

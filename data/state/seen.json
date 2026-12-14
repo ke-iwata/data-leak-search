@@ -3,6 +3,22 @@
   "incident": "2026-12-11-tv-asahi",
   "at": "2026-12-11"
  },
+ "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf": {
+  "incident": "2026-12-11-ntt-west",
+  "at": "2026-12-11"
+ },
+ "https://www.security-next.com/194161": {
+  "incident": "2026-12-11-ntt-west",
+  "at": "2026-12-14"
+ },
+ "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000": {
+  "incident": "2026-12-11-hatena",
+  "at": "2026-12-11"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323": {
+  "incident": "2026-12-11-hatena",
+  "at": "2026-12-14"
+ },
  "https://haveibeenpwned.com/Breach/Fnatic": {
   "incident": "2026-12-11-fnatic",
   "at": "2026-12-12"
@@ -14,6 +30,14 @@
  "https://www.security-next.com/194095": {
   "incident": "2026-12-10-zenginkyo",
   "at": "2026-12-11"
+ },
+ "https://www.nissen.co.jp/oshirase/261208": {
+  "incident": "2026-12-09-nissen",
+  "at": "2026-12-09"
+ },
+ "https://www.security-next.com/194015": {
+  "incident": "2026-12-09-nissen",
+  "at": "2026-12-14"
  },
  "https://www.watch.impress.co.jp/docs/news/2163319.html": {
   "incident": "2026-12-08-montbell",
@@ -1402,5 +1426,9 @@
  "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt": {
   "skipped": "犯罪フォーラム（breached.st）が対立フォーラムに侵害されたもの。組織・公的機関・信頼できるメディアの公表がある正規組織の事案ではないため対象外（Bre",
   "at": "2026-12-12"
+ },
+ "https://www.security-next.com/194128": {
+  "skipped": "東芝テック製複合機の初期設定に関する脆弱性情報で事案ではない",
+  "at": "2026-12-15"
  }
 }
