@@ -2594,5 +2594,22 @@
   "first": "2026-12-11",
   "last": "2026-12-11",
   "affected_total": 269727
+ },
+ "trend-micro": {
+  "name": "トレンドマイクロ株式会社",
+  "aliases": [
+   "トレンドマイクロ",
+   "Trend Micro",
+   "TrendAI",
+   "trendmicro.com"
+  ],
+  "industry": "it",
+  "country": "JP",
+  "incidents": [
+   "2026-12-15-trend-micro"
+  ],
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "affected_total": 0
  }
 }

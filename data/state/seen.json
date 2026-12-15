@@ -1,4 +1,8 @@
 {
+ "https://www.security-next.com/194244": {
+  "incident": "2026-12-15-trend-micro",
+  "at": "2026-12-15"
+ },
  "https://www.security-next.com/194064": {
   "incident": "2026-12-11-tv-asahi",
   "at": "2026-12-11"
@@ -10,6 +14,10 @@
  "https://www.security-next.com/194161": {
   "incident": "2026-12-11-ntt-west",
   "at": "2026-12-14"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222": {
+  "incident": "2026-12-11-ntt-west",
+  "at": "2026-12-15"
  },
  "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000": {
   "incident": "2026-12-11-hatena",

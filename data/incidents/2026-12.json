@@ -1505,10 +1505,11 @@
       "industry": "it",
       "country": "JP",
       "title": "NTT西日本 大学向け「証明書発行サービス」への不正アクセスで証明書漏えいの可能性",
-      "summary": "大学などに提供する「証明書発行サービス」（学生・卒業生がオンライン申請しコンビニで在籍証明書・卒業証明書などを受け取れる）で不審なアクセスログが見つかり、第三者による不正アクセスの可能性が高いと判断してサービスを停止した。一部の大学などで学生などの証明書が不正にダウンロードされた可能性があり、影響範囲は調査中。",
+      "summary": "大学などに提供する「証明書発行サービス」（学生・卒業生がオンライン申請しコンビニで各種証明書を受け取れる）で不審なアクセスログが見つかり、第三者による不正アクセスの可能性が高いと判断してサービスを停止した。卒業（見込）証明書・成績証明書・健康診断証明書などが不正にダウンロードされた可能性があり、12 月 14 日時点で少なくとも 7 校が漏えいの可能性の連絡を受けたと告知。件数・影響範囲は調査中。",
       "cause": "unauthorized_access",
       "vector": null,
       "data_types": [
+        "health",
         "other"
       ],
       "affected": null,
@@ -1534,6 +1535,14 @@
           "url": "https://www.security-next.com/194161",
           "published_at": "2026-12-14",
           "title": "NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222",
+          "published_at": "2026-12-15",
+          "title": "NTT西日本の「証明書発行サービス」への不正アクセスについてまとめてみた"
         }
       ],
       "timeline": [
@@ -1548,6 +1557,12 @@
           "kind": "disclosed",
           "text": "初報を公表。一部の大学などで学生などの証明書が不正にダウンロードされた可能性。影響範囲・再開時期は調査中",
           "source": 0
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "updated",
+          "text": "利用校の告知（計51組織）を集計した報道によると、NTT西日本から自校の証明書漏えいの可能性を連絡されたとする学校が7校、影響確認中が12校。対象は卒業（見込）証明書・成績証明書・健康診断証明書など。不正ダウンロードの件数・対象校数は未公表のまま。データ種別に health を追加",
+          "source": 2
         }
       ],
       "keywords": [
@@ -1556,7 +1571,69 @@
         "service-outage"
       ],
       "created_at": "2026-12-15",
-      "updated_at": "2026-12-15"
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-15-trend-micro",
+      "org": "trend-micro",
+      "org_name": "トレンドマイクロ株式会社",
+      "org_aliases": [
+        "トレンドマイクロ",
+        "Trend Micro",
+        "TrendAI",
+        "trendmicro.com"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "トレンドマイクロ IIS の脆弱性「NemesIIS」悪用によるパートナーポータルの顧客情報漏えい",
+      "summary": "Microsoft IIS / .NET Framework の脆弱性 CVE-2026-142748（NemesIIS）を悪用した攻撃を受け、IIS サーバ 1 台から同社パートナーポータルに関する顧客情報の一部が流出した。一部顧客の氏名・会社名・メールアドレス・ユーザー名に加え、ポータルのログインパスワードが含まれる。件数は報道時点で不明。",
+      "cause": "unauthorized_access",
+      "vector": "12 月 8 日に修正が公開された IIS / .NET Framework の脆弱性 CVE-2026-142748（NemesIIS）を悪用された",
+      "data_types": [
+        "name",
+        "email",
+        "credential",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-15",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194244",
+          "published_at": "2026-12-15",
+          "title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "occurred",
+          "text": "Microsoft が該当脆弱性の修正を公開。公開直後から世界規模で悪用が始まり、その後に同社の IIS サーバ 1 台が侵害された（侵害日は未特定）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "disclosed",
+          "text": "報道で漏えいが判明。同社の公式発表ページは確認できず、disclosed_at は報道日を採用",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "vulnerability-exploit",
+        "security-vendor",
+        "business-contacts",
+        "credential-theft"
+      ],
+      "created_at": "2026-12-16",
+      "updated_at": "2026-12-16"
     }
   ]
 }
