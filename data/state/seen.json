@@ -3,6 +3,30 @@
   "incident": "2026-12-15-trend-micro",
   "at": "2026-12-15"
  },
+ "https://www.golfdo.co.jp/corporate/c_news/other/20261215-826": {
+  "incident": "2026-12-15-golf-do",
+  "at": "2026-12-15"
+ },
+ "https://www.security-next.com/194275": {
+  "incident": "2026-12-15-golf-do",
+  "at": "2026-12-16"
+ },
+ "https://colopl.co.jp/news/other/2026121502.php": {
+  "incident": "2026-12-15-colopl",
+  "at": "2026-12-15"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043": {
+  "incident": "2026-12-04-josys",
+  "at": "2026-12-16"
+ },
+ "https://internet.gmo/info/news/5": {
+  "incident": "2026-12-14-gmo-internet",
+  "at": "2026-12-16"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951": {
+  "incident": "2026-12-14-gmo-internet",
+  "at": "2026-12-17"
+ },
  "https://www.security-next.com/194064": {
   "incident": "2026-12-11-tv-asahi",
   "at": "2026-12-11"
@@ -63,8 +87,20 @@
   "incident": "2026-12-08-mhlw",
   "at": "2026-12-08"
  },
+ "https://www.princehotels.co.jp/file.jsp?id=531037": {
+  "incident": "2026-12-07-seibu-holdings",
+  "at": "2026-12-07"
+ },
+ "https://www.security-next.com/193896": {
+  "incident": "2026-12-07-seibu-holdings",
+  "at": "2026-12-16"
+ },
  "https://www.security-next.com/193707": {
   "incident": "2026-12-04-viewcard",
+  "at": "2026-12-04"
+ },
+ "https://www.josys.com/jp/news/notice-unauthorized-access-20261204": {
+  "incident": "2026-12-04-josys",
   "at": "2026-12-04"
  },
  "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf": {
@@ -1186,6 +1222,14 @@
  "https://www.security-next.com/193305": {
   "incident": "2026-09-26-keio",
   "at": "2026-11-25"
+ },
+ "https://www.ppc.go.jp/news/press/2026/261216_houdou": {
+  "incident": "2026-09-25-park24",
+  "at": "2026-12-16"
+ },
+ "https://atmarkit.itmedia.co.jp/ait/articles/2609/30/news038.html": {
+  "incident": "2026-09-25-park24",
+  "at": "2026-09-30"
  },
  "https://docs.bromcom.com/knowledge-base/sso-personal-data-breach-faqs": {
   "incident": "2026-09-24-bromcom",

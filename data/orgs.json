@@ -145,6 +145,26 @@
   "last": "2026-09-24",
   "affected_total": 355051
  },
+ "park24": {
+  "name": "パーク24株式会社",
+  "aliases": [
+   "パーク24",
+   "タイムズモビリティ",
+   "タイムズカー",
+   "タイムズクラブ",
+   "Times Car",
+   "timescar.jp",
+   "park24.co.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-09-25-park24"
+  ],
+  "first": "2026-09-25",
+  "last": "2026-09-25",
+  "affected_total": 6790306
+ },
  "keio": {
   "name": "京王電鉄株式会社",
   "aliases": [
@@ -669,15 +689,19 @@
    "GMOインターネット",
    "お名前.com",
    "お名前.com デスクトップクラウド",
-   "onamae.com"
+   "onamae.com",
+   "お名前.com レンタルサーバー",
+   "ConoHa WING",
+   "ConoHa"
   ],
   "industry": "it",
   "country": "JP",
   "incidents": [
+   "2026-12-14-gmo-internet",
    "2026-10-21-gmo-internet"
   ],
   "first": "2026-10-21",
-  "last": "2026-10-21",
+  "last": "2026-12-14",
   "affected_total": 0
  },
  "digital-arts": {
@@ -2442,6 +2466,23 @@
   "last": "2026-12-04",
   "affected_total": 4838
  },
+ "josys": {
+  "name": "株式会社ジョーシス",
+  "aliases": [
+   "ジョーシス",
+   "Josys",
+   "josys.com",
+   "IT資産管理 by ジョーシス"
+  ],
+  "industry": "it",
+  "country": "JP",
+  "incidents": [
+   "2026-12-04-josys"
+  ],
+  "first": "2026-12-04",
+  "last": "2026-12-04",
+  "affected_total": 0
+ },
  "daiso-sangyo": {
   "name": "株式会社大創産業",
   "aliases": [
@@ -2476,6 +2517,25 @@
   "first": "2026-12-04",
   "last": "2026-12-04",
   "affected_total": 38510
+ },
+ "seibu-holdings": {
+  "name": "株式会社西武ホールディングス",
+  "aliases": [
+   "西武ホールディングス",
+   "西武HD",
+   "西武・プリンスホテルズワールドワイド",
+   "SEIBU PRINCE CLUB",
+   "Seibu Prince Global Rewards",
+   "seibuholdings.co.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-07-seibu-holdings"
+  ],
+  "first": "2026-12-07",
+  "last": "2026-12-07",
+  "affected_total": 2860000
  },
  "montbell": {
   "name": "株式会社モンベル",
@@ -2611,5 +2671,39 @@
   "first": "2026-12-15",
   "last": "2026-12-15",
   "affected_total": 0
+ },
+ "golf-do": {
+  "name": "株式会社ゴルフドゥ",
+  "aliases": [
+   "ゴルフドゥ",
+   "ゴルフ・ドゥ",
+   "ゴルフドゥ！オンラインショップ",
+   "GOLF-DO",
+   "golfdo.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-15-golf-do"
+  ],
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "affected_total": 29750
+ },
+ "colopl": {
+  "name": "株式会社コロプラ",
+  "aliases": [
+   "コロプラ",
+   "COLOPL",
+   "colopl.co.jp"
+  ],
+  "industry": "it",
+  "country": "JP",
+  "incidents": [
+   "2026-12-15-colopl"
+  ],
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "affected_total": 146
  }
 }

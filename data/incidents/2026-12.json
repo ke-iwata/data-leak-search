@@ -1634,6 +1634,388 @@
       ],
       "created_at": "2026-12-16",
       "updated_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-04-josys",
+      "org": "josys",
+      "org_name": "株式会社ジョーシス",
+      "org_aliases": [
+        "ジョーシス",
+        "Josys",
+        "josys.com",
+        "IT資産管理 by ジョーシス"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "ジョーシス「Josys」不正アクセスによる外部連携用アクセスキー窃取の可能性",
+      "summary": "アイデンティティ管理 SaaS「Josys」に第三者が不正アクセスし、利用企業が外部アプリ連携用に登録した API アクセスキーが窃取された可能性がある。影響企業数は非公表で個別連絡中。窃取された認証情報はコロプラの業務端末への侵入に使われた。",
+      "cause": "unauthorized_access",
+      "vector": "侵入経路は非公表。11 月 30 日未明から 12 月 3 日まで不正アクセスが継続",
+      "data_types": [
+        "credential"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-11-30",
+      "detected_at": "2026-12-02",
+      "disclosed_at": "2026-12-04",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ジョーシス",
+          "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+          "published_at": "2026-12-04",
+          "title": "当社サービスへの不正アクセスに関するご報告"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+          "published_at": "2026-12-16",
+          "title": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "occurred",
+          "text": "未明から不正アクセスが始まる",
+          "source": 0
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "detected",
+          "text": "14 時に不正アクセスを確認し調査開始。12 月 3 日 11 時に経路を遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "disclosed",
+          "text": "API 連携用アクセスキー窃取の可能性を公表し対象企業へ個別連絡。OAuth 連携や SaaS の ID・パスワードは対象外とした。同日夜から全機能を停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "updated",
+          "text": "機能・接続元を制限して段階的にサービス再開。OEM 提供の「IT資産管理 by ジョーシス」も制限付きで再開",
+          "source": 1
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "updated",
+          "text": "コロプラが、本件で窃取された認証情報が自社業務端末で使われたと公表（別事案 2026-12-15-colopl）",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "saas",
+        "credential-theft",
+        "supply-chain",
+        "api-key-exposure"
+      ],
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-07-seibu-holdings",
+      "org": "seibu-holdings",
+      "org_name": "株式会社西武ホールディングス",
+      "org_aliases": [
+        "西武ホールディングス",
+        "西武HD",
+        "西武・プリンスホテルズワールドワイド",
+        "SEIBU PRINCE CLUB",
+        "Seibu Prince Global Rewards",
+        "seibuholdings.co.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "西武ホールディングス「SEIBU PRINCE CLUB」会員約 286 万人の個人情報漏えい",
+      "summary": "Seibu Prince Global Rewards のマイページから呼び出す会員情報照会の仕組みに第三者が直接アクセスを繰り返し、SEIBU PRINCE CLUB 会員約 286 万人分の氏名・住所・生年月日・PASMO 番号などが流出した。ログインパスワードとカード番号は対象外。",
+      "cause": "unauthorized_access",
+      "vector": "マイページ「興味・関心事」から呼び出される会員情報照会の仕組みに第三者が直接アクセスを繰り返した",
+      "data_types": [
+        "name",
+        "address",
+        "birthday",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 2860000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-11-19",
+      "detected_at": "2026-12-04",
+      "disclosed_at": "2026-12-07",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社西武ホールディングス",
+          "url": "https://www.princehotels.co.jp/file.jsp?id=531037",
+          "published_at": "2026-12-07",
+          "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193896",
+          "published_at": "2026-12-16",
+          "title": "会員サービスで第三者が個人情報を参照 - 西武HD"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-19",
+          "kind": "occurred",
+          "text": "12 月 1 日にかけて第三者が会員情報照会の仕組みへ直接アクセスを繰り返す",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "detected",
+          "text": "マイページ「興味・関心事」への不審なアクセスを把握し、登録・変更機能と照会機能を停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "西武・プリンスホテルズワールドワイドと連名で約 286 万人分の漏えいを公表。個人情報保護委員会へ報告済み。登録内容の改ざん有無は調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "point-service",
+        "api-abuse",
+        "transit-ic-card"
+      ],
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-14-gmo-internet",
+      "org": "gmo-internet",
+      "org_name": "GMOインターネット株式会社",
+      "org_aliases": [
+        "GMOインターネット",
+        "お名前.com",
+        "お名前.com レンタルサーバー",
+        "ConoHa WING",
+        "ConoHa",
+        "onamae.com"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "GMOインターネット「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスで顧客サーバー内データ閲覧の可能性",
+      "summary": "レンタルサーバー基盤への不正アクセスを受け、「お名前.com レンタルサーバー」と「ConoHa WING」の全 Web サーバーを停止した。一部顧客のサーバーに格納されたデータが第三者に閲覧された恐れがある。影響顧客数と侵入経路は調査中で、バックアップから新環境へ順次復旧している。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-12",
+      "disclosed_at": "2026-12-14",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "GMOインターネット株式会社",
+          "url": "https://internet.gmo/info/news/5/",
+          "published_at": "2026-12-16",
+          "title": "【重要】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について(2026年12月16日 5:45時点)"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951",
+          "published_at": "2026-12-17",
+          "title": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "kind": "detected",
+          "text": "19 時 50 分頃、一部 Web サーバーで不正アクセスの可能性を検知",
+          "source": 0
+        },
+        {
+          "date": "2026-12-13",
+          "kind": "detected",
+          "text": "13 時 20 分頃に不正アクセスを確認し全 Web サーバーを停止。同日の告知は「緊急メンテナンス」としていた",
+          "source": 1
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "コーポレートサイトで不正アクセスとサービス停止を公表。この時点では同社保有の個人情報の漏えいは確認されていないとした",
+          "source": 1
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "updated",
+          "text": "再開の遅れと、一部顧客のサーバー内データが閲覧された恐れを公表。メールサーバーへの不正アクセスの痕跡はなし。10 月の「デスクトップクラウド」事案（2026-10-21-gmo-internet）とは別件として記録",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "hosting-provider",
+        "service-outage",
+        "web-service"
+      ],
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-15-colopl",
+      "org": "colopl",
+      "org_name": "株式会社コロプラ",
+      "org_aliases": [
+        "コロプラ",
+        "COLOPL",
+        "colopl.co.jp"
+      ],
+      "industry": "it",
+      "country": "JP",
+      "title": "コロプラ 業務用端末への不正アクセスで社内ファイル名の一部が流出",
+      "summary": "ジョーシスへの不正アクセスで窃取された認証情報が使われ、一部の業務用端末で不正なプログラムが実行された。主に社内ファイル名の一部が外部に流出し、従業員の氏名などを含む 146 件が対象。ファイル本体とゲームサービスの顧客情報は含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "ジョーシス「Josys」から窃取された認証情報を使われ、業務用端末で情報収集プログラムを実行された",
+      "data_types": [
+        "name",
+        "internal_doc"
+      ],
+      "affected": 146,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-08",
+      "disclosed_at": "2026-12-15",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社コロプラ",
+          "url": "https://colopl.co.jp/news/other/2026121502.php",
+          "published_at": "2026-12-15",
+          "title": "一部の業務用端末への不正アクセスについて"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+          "published_at": "2026-12-16",
+          "title": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "detected",
+          "text": "一部の業務用端末で不正なプログラムの実行を確認し調査開始",
+          "source": 0
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "disclosed",
+          "text": "社内ファイル名の一部（従業員の氏名等を含む 146 件）の流出を公表。対象者へ個別連絡。件数は項目数",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "supply-chain",
+        "credential-theft",
+        "employee-info",
+        "online-game"
+      ],
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-15-golf-do",
+      "org": "golf-do",
+      "org_name": "株式会社ゴルフドゥ",
+      "org_aliases": [
+        "ゴルフドゥ",
+        "ゴルフ・ドゥ",
+        "ゴルフドゥ！オンラインショップ",
+        "GOLF-DO",
+        "golfdo.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "ゴルフドゥ「ゴルフドゥ！オンラインショップ」問い合わせ機能への不正アクセスによる個人情報流出",
+      "summary": "中古ゴルフ用品の通販・買取サイトで、問い合わせ機能のプログラムの脆弱性を突かれ、問い合わせをした顧客の氏名・メールアドレス・問い合わせ内容が流出した。重複を除き 29,750 人が対象。",
+      "cause": "unauthorized_access",
+      "vector": "問い合わせ機能のプログラムの脆弱性を悪用された",
+      "data_types": [
+        "name",
+        "email",
+        "other"
+      ],
+      "affected": 29750,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-14",
+      "disclosed_at": "2026-12-15",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ゴルフドゥ",
+          "url": "https://www.golfdo.co.jp/corporate/c_news/other/20261215-826/",
+          "published_at": "2026-12-15",
+          "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194275",
+          "published_at": "2026-12-16",
+          "title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "kind": "detected",
+          "text": "顧客から身に覚えのないパスワード再設定メールが届いたとの連絡を受け調査し判明",
+          "source": 1
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "disclosed",
+          "text": "お詫びを掲載（本文 PDF は取得できず、内容は報道で確認）。マイページ経由の問い合わせ者 29,740 人の氏名、商品詳細画面からの問い合わせ者 14,230 人の氏名・メールアドレス・問い合わせ内容が対象。個人情報保護委員会へ報告予定",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "web-form",
+        "vulnerability-exploit",
+        "password-reset"
+      ],
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17"
     }
   ]
 }

@@ -770,6 +770,94 @@
       ],
       "created_at": "2026-11-26",
       "updated_at": "2026-11-26"
+    },
+    {
+      "id": "2026-09-25-park24",
+      "org": "park24",
+      "org_name": "パーク24株式会社",
+      "org_aliases": [
+        "パーク24",
+        "タイムズモビリティ",
+        "タイムズカー",
+        "タイムズクラブ",
+        "Times Car",
+        "timescar.jp",
+        "park24.co.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "パーク24・タイムズモビリティ「タイムズカー」不正アクセスによる会員情報と本人確認書類画像の漏えい",
+      "summary": "「タイムズカー」「タイムズクラブ」の Web システムがサポート切れフレームワークのデシリアライズ脆弱性を突かれ、ウェブシェル経由で会員データベースと本人確認書類の画像にアクセスされた。個人情報保護委員会によると漏えい等の対象は延べ約 679 万人分（うち身分証明書画像 235 万人超）。委員会は 12 月 16 日に両社へ指導を行った。",
+      "cause": "unauthorized_access",
+      "vector": "サポート終了済みフレームワークのデシリアライズ脆弱性（2022 年頃から把握・未対処）を悪用され、Web サーバにウェブシェルを設置された",
+      "data_types": [
+        "name",
+        "address",
+        "birthday",
+        "phone",
+        "email",
+        "credential",
+        "other"
+      ],
+      "affected": 6790306,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-09-25",
+      "disclosed_at": "2026-09-25",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "authority",
+          "publisher": "個人情報保護委員会",
+          "url": "https://www.ppc.go.jp/news/press/2026/261216_houdou",
+          "published_at": "2026-12-16",
+          "title": "パーク24株式会社及びタイムズモビリティ株式会社に対する個人情報の保護に関する法律に基づく行政上の対応について（令和８年12月16日）"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "＠IT",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2609/30/news038.html",
+          "published_at": "2026-09-30",
+          "title": "タイムズカーで不正アクセス 「退会済み」含む約660万件の情報が流出:免許証画像も漏えい"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-25",
+          "kind": "detected",
+          "text": "9 時 07 分頃に Web システムへの外部からの不正アクセスを検知（侵入は 9 月頃、日付は委員会資料でも特定されていない）",
+          "source": 1
+        },
+        {
+          "date": "2026-09-25",
+          "kind": "disclosed",
+          "text": "第 1 報で会員情報が漏えいした可能性を公表（公式ページは取得できず、報道で確認）",
+          "source": 1
+        },
+        {
+          "date": "2026-09-28",
+          "kind": "updated",
+          "text": "第 2 報で退会者を含む約 660 万件の流出と運転免許証画像等の漏えいを公表。パスワードはハッシュ化、カード番号は対象外",
+          "source": 1
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "report_filed",
+          "text": "個人情報保護委員会が両社に指導。漏えい等報告の本人数は延べ 6,790,306 人（アカウント数で重複・退会者を含む）、うち身分証明書画像 2,356,402 人。脆弱性の放置と退会後 7 年の画像保存が問題とされた。画像は 10 月末に削除済み",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "member-info",
+        "web-service",
+        "vulnerability-exploit",
+        "id-document-image"
+      ],
+      "created_at": "2026-12-17",
+      "updated_at": "2026-12-17"
     }
   ]
 }
