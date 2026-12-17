@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:30:00+09:00",
+  "stats": {
+    "collected": 20,
+    "candidates": 6,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "ジャストシステムの公式通販「Just MyShop」で、不正アクセスにより最大約 148 万人分の会員情報が閲覧可能な状態に。パスワード・カード情報は含まれず、閲覧の事実は未確認としている。",
+      "incidents": [
+        "2026-12-14-justsystems"
+      ]
+    },
+    {
+      "text": "協会けんぽ京都支部で、健診の委託先が無断で再委託し被扶養者情報 16,689 件を提供。再委託先のミスで 14 件が第三者に流出した。",
+      "incidents": [
+        "2026-12-17-kyoukai-kenpo"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-14-justsystems",
+    "2026-12-17-kyoukai-kenpo"
+  ],
+  "updated": [],
+  "skipped": []
+}

@@ -2016,6 +2016,138 @@
       ],
       "created_at": "2026-12-17",
       "updated_at": "2026-12-17"
+    },
+    {
+      "id": "2026-12-14-justsystems",
+      "org": "justsystems",
+      "org_name": "株式会社ジャストシステム",
+      "org_aliases": [
+        "ジャストシステム",
+        "JustSystems",
+        "Just MyShop",
+        "justmyshop.com",
+        "justsystems.com"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "ジャストシステム「Just MyShop」不正アクセスによる会員情報の閲覧可能状態",
+      "summary": "公式通販サイト「Just MyShop」が外部から不正アクセスを受け、最大約 148 万人分の会員情報が閲覧可能な状態になった。氏名・生年月日・住所・電話番号・メールアドレス・法人名などが対象で、パスワードとカード情報は含まれないとしている。閲覧の事実は確認されていないとし、攻撃手法や原因は公表していない。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "birthday",
+        "address",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 1485216,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-08",
+      "disclosed_at": "2026-12-14",
+      "status": "disclosed",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ジャストシステム",
+          "url": "https://www.justmyshop.com/top/info/info_2026121401.html",
+          "published_at": "2026-12-14",
+          "title": "不正アクセスによるお客様情報の閲覧可能状態について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194213",
+          "published_at": "2026-12-17",
+          "title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/12/16/29162.html",
+          "published_at": "2026-12-16",
+          "title": "ジャストシステムの直営EC「Just MyShop」に不正アクセス、会員情報 最大148万件が閲覧可能な状態に"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "detected",
+          "text": "外部からの不正アクセスにより会員情報が閲覧可能な状態であったことを把握",
+          "source": 0
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "お知らせを公表。最大 1,485,216 人分が対象、パスワード・カード情報は含まれず、閲覧の事実は未確認。調査完了・再発防止策実施済みとし、対象者へ個別連絡",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info"
+      ],
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-17-kyoukai-kenpo",
+      "org": "kyoukai-kenpo",
+      "org_name": "全国健康保険協会",
+      "org_aliases": [
+        "協会けんぽ",
+        "全国健康保険協会",
+        "協会けんぽ京都支部",
+        "kyoukaikenpo.or.jp"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "協会けんぽ京都支部 健診委託先の無断再委託による個人情報提供と一部流出",
+      "summary": "協会けんぽ京都支部の健診業務の委託先が、契約に反して一部業務を外部業者へ再委託し、被扶養者の氏名・住所など 16,689 件を提供していた。再委託先の事務処理ミスで 14 件が第三者に流出した。再委託先に削除を指示し、削除を確認したとしている。",
+      "cause": "other",
+      "vector": "委託先（健診実施機関）による契約違反の無断再委託と、再委託先の事務処理ミス",
+      "data_types": [
+        "name",
+        "address",
+        "other"
+      ],
+      "affected": 16689,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-17",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194349",
+          "published_at": "2026-12-17",
+          "title": "委託先が個人情報を再委託先へ提供 - 協会けんぽ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "kind": "disclosed",
+          "text": "報道で判明（協会側の発表ページと公表日は確認できず、報道日を公表日とした）。無断再委託先へ 16,689 件を提供、うち 14 件が第三者に流出。対象者に謝罪の書面を送付予定",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "contractor",
+        "health-info"
+      ],
+      "created_at": "2026-12-18",
+      "updated_at": "2026-12-18"
     }
   ]
 }

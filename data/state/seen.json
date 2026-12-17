@@ -1,4 +1,8 @@
 {
+ "https://www.security-next.com/194349": {
+  "incident": "2026-12-17-kyoukai-kenpo",
+  "at": "2026-12-17"
+ },
  "https://www.security-next.com/194244": {
   "incident": "2026-12-15-trend-micro",
   "at": "2026-12-15"
@@ -17,6 +21,18 @@
  },
  "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043": {
   "incident": "2026-12-04-josys",
+  "at": "2026-12-16"
+ },
+ "https://www.justmyshop.com/top/info/info_2026121401.html": {
+  "incident": "2026-12-14-justsystems",
+  "at": "2026-12-14"
+ },
+ "https://www.security-next.com/194213": {
+  "incident": "2026-12-14-justsystems",
+  "at": "2026-12-17"
+ },
+ "https://www.gamebusiness.jp/article/2026/12/16/29162.html": {
+  "incident": "2026-12-14-justsystems",
   "at": "2026-12-16"
  },
  "https://internet.gmo/info/news/5": {

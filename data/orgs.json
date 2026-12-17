@@ -2655,6 +2655,24 @@
   "last": "2026-12-11",
   "affected_total": 269727
  },
+ "justsystems": {
+  "name": "株式会社ジャストシステム",
+  "aliases": [
+   "ジャストシステム",
+   "JustSystems",
+   "Just MyShop",
+   "justmyshop.com",
+   "justsystems.com"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-14-justsystems"
+  ],
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "affected_total": 1485216
+ },
  "trend-micro": {
   "name": "トレンドマイクロ株式会社",
   "aliases": [
@@ -2705,5 +2723,21 @@
   "first": "2026-12-15",
   "last": "2026-12-15",
   "affected_total": 146
+ },
+ "kyoukai-kenpo": {
+  "name": "全国健康保険協会",
+  "aliases": [
+   "協会けんぽ",
+   "協会けんぽ京都支部",
+   "kyoukaikenpo.or.jp"
+  ],
+  "industry": "public",
+  "country": "JP",
+  "incidents": [
+   "2026-12-17-kyoukai-kenpo"
+  ],
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "affected_total": 16689
  }
 }
