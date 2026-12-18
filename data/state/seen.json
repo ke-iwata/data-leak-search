@@ -1,4 +1,8 @@
 {
+ "https://www.security-next.com/194414": {
+  "incident": "2026-12-18-konami-digital-entertainment",
+  "at": "2026-12-18"
+ },
  "https://www.security-next.com/194349": {
   "incident": "2026-12-17-kyoukai-kenpo",
   "at": "2026-12-17"
@@ -86,6 +90,14 @@
  "https://www.security-next.com/194015": {
   "incident": "2026-12-09-nissen",
   "at": "2026-12-14"
+ },
+ "https://www.rikuden.co.jp/nw_press/attach/26120901.pdf": {
+  "incident": "2026-12-09-hokuriku-electric-power-transmission",
+  "at": "2026-12-09"
+ },
+ "https://www.security-next.com/194020": {
+  "incident": "2026-12-09-hokuriku-electric-power-transmission",
+  "at": "2026-12-18"
  },
  "https://www.watch.impress.co.jp/docs/news/2163319.html": {
   "incident": "2026-12-08-montbell",

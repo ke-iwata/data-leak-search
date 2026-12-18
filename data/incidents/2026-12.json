@@ -2148,6 +2148,156 @@
       ],
       "created_at": "2026-12-18",
       "updated_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-09-hokuriku-electric-power-transmission",
+      "org": "hokuriku-electric-power-transmission",
+      "org_name": "北陸電力送配電株式会社",
+      "org_aliases": [
+        "北陸電力送配電",
+        "北陸電力グループ",
+        "Bルートサービス",
+        "電力メーター情報発信サービス"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "北陸電力送配電 Bルートサービス申込システムへの不正アクセスによる本人確認書類の漏洩",
+      "summary": "電力メーター情報発信サービス（Bルートサービス）の申込システムが不正アクセスを受け、2025 年 7 月 1 日以降の申込者 339 名分の本人確認書類（運転免許証・マイナンバーカードの写しなど）が外部に漏洩した。対策本部を設置して影響範囲を調査中で、同システム以外への影響は確認されていないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "Bルートサービス申込システムへの不正アクセス（手口は未公表）",
+      "data_types": [
+        "mynumber",
+        "other"
+      ],
+      "affected": 339,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-12-03",
+      "detected_at": "2026-12-08",
+      "disclosed_at": "2026-12-09",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "北陸電力送配電株式会社",
+          "url": "https://www.rikuden.co.jp/nw_press/attach/26120901.pdf",
+          "published_at": "2026-12-09",
+          "title": "電力メーター情報発信サービス申込システムへの不正アクセスおよび本人確認書類の情報漏洩について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194020",
+          "published_at": "2026-12-18",
+          "title": "サービス申込システムから本人確認書類が流出 - 北陸電力G会社"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "kind": "occurred",
+          "text": "申込システムに不正な申し込みがあった",
+          "source": 0
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "updated",
+          "text": "Bルートサービス申込システムを停止（同システム経由の新規申込受付を停止）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "detected",
+          "text": "関係システムのログ調査で、不正アクセスによる本人確認書類の漏洩を確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "disclosed",
+          "text": "第一報を公表。対象者には個別に案内し、不審な連絡への注意を呼びかけ",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "id-document-image",
+        "web-form",
+        "service-outage"
+      ],
+      "created_at": "2026-12-19",
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": "2026-12-18-konami-digital-entertainment",
+      "org": "konami-digital-entertainment",
+      "org_name": "株式会社コナミデジタルエンタテインメント",
+      "org_aliases": [
+        "コナミデジタルエンタテインメント",
+        "コナミスタイル",
+        "KONAMI",
+        "Konami Digital Entertainment",
+        "konami.com"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "コナミデジタルエンタテインメント 通販サイト「コナミスタイル」への不正アクセスによる顧客情報流出の可能性",
+      "summary": "通販サイト「コナミスタイル」が 2026 年 12 月 16 日に第三者の不正アクセスを受け、2003 年 7 月以降の登録者最大約 224 万件（氏名・住所・電話番号・生年月日・メールアドレス・購入履歴・ログイン ID）と、配送先のべ最大約 600 万件（氏名・住所・電話番号、登録者と重複の可能性あり）が流出した可能性がある。外部からのアクセスを遮断してサービスを停止し、原因と影響範囲を調査中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "other"
+      ],
+      "affected": 2240000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-16",
+      "detected_at": null,
+      "disclosed_at": "2026-12-18",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194414",
+          "published_at": "2026-12-18",
+          "title": "「コナミスタイル」、登録者や配送先が流出した可能性"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "kind": "occurred",
+          "text": "通販サイトが第三者の不正アクセスを受けた",
+          "source": 0
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "report_filed",
+          "text": "個人情報保護委員会へ報告（報道による）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "報道で判明（同社の発表ページと公表日は確認できず、報道日を公表日とした）。外部アクセスを遮断しサービスを停止、対象者へメールで連絡予定。affected は登録者の最大約 224 万件で、配送先のべ最大約 600 万件は含めていない",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "order-history",
+        "service-outage"
+      ],
+      "created_at": "2026-12-19",
+      "updated_at": "2026-12-19"
     }
   ]
 }

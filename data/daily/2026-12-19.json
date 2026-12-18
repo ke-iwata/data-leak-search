@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T05:30:00+09:00",
+  "stats": {
+    "collected": 17,
+    "candidates": 4,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "コナミデジタルエンタテインメントの通販サイト「コナミスタイル」が不正アクセスを受け、登録者最大約 224 万件・配送先のべ最大約 600 万件の顧客情報が流出した可能性。サービスを停止して調査中。",
+      "incidents": [
+        "2026-12-18-konami-digital-entertainment"
+      ]
+    },
+    {
+      "text": "北陸電力送配電の Bルートサービス申込システムへの不正アクセスで、申込者 339 名分の運転免許証・マイナンバーカードの写しなど本人確認書類が漏洩（12 月 9 日公表）。",
+      "incidents": [
+        "2026-12-09-hokuriku-electric-power-transmission"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-09-hokuriku-electric-power-transmission",
+    "2026-12-18-konami-digital-entertainment"
+  ],
+  "updated": [],
+  "skipped": []
+}

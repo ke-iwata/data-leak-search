@@ -2571,6 +2571,23 @@
   "last": "2026-12-09",
   "affected_total": 0
  },
+ "hokuriku-electric-power-transmission": {
+  "name": "北陸電力送配電株式会社",
+  "aliases": [
+   "北陸電力送配電",
+   "北陸電力グループ",
+   "Bルートサービス",
+   "電力メーター情報発信サービス"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-09-hokuriku-electric-power-transmission"
+  ],
+  "first": "2026-12-09",
+  "last": "2026-12-09",
+  "affected_total": 339
+ },
  "zenginkyo": {
   "name": "一般社団法人全国銀行協会",
   "aliases": [
@@ -2739,5 +2756,23 @@
   "first": "2026-12-17",
   "last": "2026-12-17",
   "affected_total": 16689
+ },
+ "konami-digital-entertainment": {
+  "name": "株式会社コナミデジタルエンタテインメント",
+  "aliases": [
+   "コナミデジタルエンタテインメント",
+   "コナミスタイル",
+   "KONAMI",
+   "Konami Digital Entertainment",
+   "konami.com"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-18-konami-digital-entertainment"
+  ],
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "affected_total": 2240000
  }
 }
