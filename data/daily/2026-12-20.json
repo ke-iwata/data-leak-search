@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:15:00+09:00",
+  "stats": {
+    "collected": 4,
+    "candidates": 2,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "新規なし。週末で新着は Security NEXT の 4 件のみ。候補 2 件（コナミスタイル、北陸電力送配電）はいずれも昨日登録済みの事案の処理済み出典で、新たな事実はなし。",
+      "incidents": [
+        "2026-12-18-konami-digital-entertainment",
+        "2026-12-09-hokuriku-electric-power-transmission"
+      ]
+    }
+  ],
+  "new": [],
+  "updated": [],
+  "skipped": []
+}
