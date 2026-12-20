@@ -2606,6 +2606,23 @@
   "last": "2026-12-10",
   "affected_total": 124000
  },
+ "nestle": {
+  "name": "Nestlé S.A.",
+  "aliases": [
+   "Nestlé",
+   "Nestle",
+   "ネスレ",
+   "nestle.com"
+  ],
+  "industry": "manufacturing",
+  "country": "CH",
+  "incidents": [
+   "2026-12-10-nestle"
+  ],
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "affected_total": 1048287
+ },
  "tv-asahi": {
   "name": "株式会社テレビ朝日",
   "aliases": [

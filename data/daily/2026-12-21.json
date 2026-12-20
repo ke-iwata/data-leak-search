@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:20:00+09:00",
+  "stats": {
+    "collected": 1,
+    "candidates": 1,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "Nestlé が 12 月 10 日に認めたサイバー攻撃で、恐喝グループが公開した Entra ID ディレクトリ（メールアドレス約 105 万件・氏名・役職・電話番号など）が HIBP に登録された。",
+      "incidents": [
+        "2026-12-10-nestle"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-10-nestle"
+  ],
+  "updated": [],
+  "skipped": []
+}

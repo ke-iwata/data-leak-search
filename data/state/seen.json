@@ -83,6 +83,18 @@
   "incident": "2026-12-10-zenginkyo",
   "at": "2026-12-11"
  },
+ "https://www.foxbusiness.com/technology/nestle-confirms-cyberattack-exposed-sensitive-employee-customer-partner-data": {
+  "incident": "2026-12-10-nestle",
+  "at": "2026-12-10"
+ },
+ "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack": {
+  "incident": "2026-12-10-nestle",
+  "at": "2026-12-10"
+ },
+ "https://haveibeenpwned.com/Breach/Nestle": {
+  "incident": "2026-12-10-nestle",
+  "at": "2026-12-20"
+ },
  "https://www.nissen.co.jp/oshirase/261208": {
   "incident": "2026-12-09-nissen",
   "at": "2026-12-09"

@@ -2298,6 +2298,90 @@
       ],
       "created_at": "2026-12-19",
       "updated_at": "2026-12-19"
+    },
+    {
+      "id": "2026-12-10-nestle",
+      "org": "nestle",
+      "org_name": "Nestlé S.A.",
+      "org_aliases": [
+        "Nestlé",
+        "Nestle",
+        "ネスレ",
+        "nestle.com"
+      ],
+      "industry": "manufacturing",
+      "country": "CH",
+      "title": "Nestlé サイバー攻撃による従業員・消費者・取引先情報の流出",
+      "summary": "スイスの食品大手 Nestlé がサイバー攻撃を受け、従業員・消費者・取引先の情報にアクセスされたと認めた。同社は外部専門家と封じ込めを行い、事業への影響はないとして当局と対象者への連絡を進めている。恐喝グループが公開した Microsoft Entra ID ディレクトリのデータを HIBP が収録し、メールアドレス約 105 万件と氏名・役職・電話番号・所属・所在地が含まれる。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "other"
+      ],
+      "affected": 1048287,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-07",
+      "detected_at": null,
+      "disclosed_at": "2026-12-10",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Fox Business",
+          "url": "https://www.foxbusiness.com/technology/nestle-confirms-cyberattack-exposed-sensitive-employee-customer-partner-data",
+          "published_at": "2026-12-10",
+          "title": "Nestlé confirms cyberattack exposed sensitive employee, customer and partner data"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "FoodNavigator",
+          "url": "https://www.foodnavigator.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/",
+          "published_at": "2026-12-10",
+          "title": "Nestlé confirms hackers stole sensitive data in cyberattack"
+        },
+        {
+          "role": "secondary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/Nestle",
+          "published_at": "2026-12-20",
+          "title": "Nestlé (nestle.com) — 1,048,287 accounts"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "kind": "occurred",
+          "text": "HIBP 記載の侵害日。報道では同週初めに攻撃があり、恐喝グループ 2 つが侵害を主張（主張の件数・身代金要求は同社未確認）",
+          "source": 2
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "Nestlé が従業員・消費者・取引先情報へのアクセスを認めた。封じ込め済みで事業は継続、当局と対象者へ連絡中（同社の発表ページは 403 で読めず、報道本文で確認）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-20",
+          "kind": "updated",
+          "text": "HIBP に登録。Entra ID ディレクトリ由来のメールアドレス 1,048,287 件（同社の公表人数ではないため affected は推定扱い）",
+          "source": 2
+        }
+      ],
+      "keywords": [
+        "employee-info",
+        "business-contacts",
+        "leak-published",
+        "extortion"
+      ],
+      "created_at": "2026-12-21",
+      "updated_at": "2026-12-21"
     }
   ]
 }
