@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:20:00+09:00",
+  "stats": {
+    "collected": 10,
+    "candidates": 2,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 1
+  },
+  "digest": [
+    {
+      "text": "ラコステ公式オンラインストアへの不正アクセスで購入者 26,701 名の情報が漏えい。約 7 割（19,612 名）はカード情報の一部を含むが、データの大半は 2011〜2013 年の古い注文。",
+      "incidents": [
+        "2026-12-14-lacoste-japan"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-14-lacoste-japan"
+  ],
+  "updated": [],
+  "skipped": [
+    {
+      "url": "https://www.security-next.com/194376",
+      "reason": "SonicWall Email Security の脆弱性情報で事案ではない"
+    }
+  ]
+}

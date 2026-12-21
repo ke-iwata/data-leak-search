@@ -27,6 +27,18 @@
   "incident": "2026-12-04-josys",
   "at": "2026-12-16"
  },
+ "https://www.lacoste.jp/important-annoucement": {
+  "incident": "2026-12-14-lacoste-japan",
+  "at": "2026-12-14"
+ },
+ "https://news.web.nhk/newsweb/na/nd-20261214de91485": {
+  "incident": "2026-12-14-lacoste-japan",
+  "at": "2026-12-14"
+ },
+ "https://www.security-next.com/194208": {
+  "incident": "2026-12-14-lacoste-japan",
+  "at": "2026-12-21"
+ },
  "https://www.justmyshop.com/top/info/info_2026121401.html": {
   "incident": "2026-12-14-justsystems",
   "at": "2026-12-14"
@@ -1522,5 +1534,9 @@
  "https://www.security-next.com/194128": {
   "skipped": "東芝テック製複合機の初期設定に関する脆弱性情報で事案ではない",
   "at": "2026-12-15"
+ },
+ "https://www.security-next.com/194376": {
+  "skipped": "SonicWall Email Security の脆弱性情報で事案ではない",
+  "at": "2026-12-22"
  }
 }

@@ -2382,6 +2382,87 @@
       ],
       "created_at": "2026-12-21",
       "updated_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-14-lacoste-japan",
+      "org": "lacoste-japan",
+      "org_name": "ラコステ ジャパン",
+      "org_aliases": [
+        "ラコステ",
+        "LACOSTE",
+        "Lacoste",
+        "lacoste.jp",
+        "ラコステ公式オンラインストア"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "ラコステ ジャパン 公式オンラインストアへの不正アクセスによる顧客情報漏えい",
+      "summary": "ラコステ公式オンラインストアが第三者の不正アクセスを受け、2011年5月〜2026年11月の購入者 26,701 名の氏名・住所・生年月日などが閲覧・取得された。うち 19,612 名はカード下4桁・名義などカード情報の一部を含み、2025〜2026年の注文 8 件ではセキュリティコードも漏えい。対象データの約 99% は 2011〜2013 年の注文。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "card",
+        "other"
+      ],
+      "affected": 26701,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-08",
+      "disclosed_at": "2026-12-14",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "ラコステ公式オンラインストア",
+          "url": "https://www.lacoste.jp/important-annoucement",
+          "published_at": "2026-12-14",
+          "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261214de91485",
+          "published_at": "2026-12-14",
+          "title": "ラコステ 不正アクセスで2万6000人余の顧客情報漏えい"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194208",
+          "published_at": "2026-12-21",
+          "title": "通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "detected",
+          "text": "第三者による不正アクセスで購入者情報が閲覧・取得されたことを確認。通信遮断とシステム停止を実施",
+          "source": 0
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "お詫びを公表（公表文に日付の記載がなく、NHK 報道日で判断）。個人情報保護委員会と決済代行会社へ報告済み、警察への相談を準備中。返品申込・注文キャンセル機能を制限",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "card-info",
+        "member-info"
+      ],
+      "created_at": "2026-12-22",
+      "updated_at": "2026-12-22"
     }
   ]
 }

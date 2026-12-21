@@ -2689,6 +2689,24 @@
   "last": "2026-12-11",
   "affected_total": 269727
  },
+ "lacoste-japan": {
+  "name": "ラコステ ジャパン",
+  "aliases": [
+   "ラコステ",
+   "LACOSTE",
+   "Lacoste",
+   "lacoste.jp",
+   "ラコステ公式オンラインストア"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-14-lacoste-japan"
+  ],
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "affected_total": 26701
+ },
  "justsystems": {
   "name": "株式会社ジャストシステム",
   "aliases": [
