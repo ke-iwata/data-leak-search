@@ -2809,5 +2809,23 @@
   "first": "2026-12-18",
   "last": "2026-12-18",
   "affected_total": 2240000
+ },
+ "sumitomo-mitsui-trust-bank": {
+  "name": "三井住友信託銀行株式会社",
+  "aliases": [
+   "三井住友信託銀行",
+   "三井住友信託",
+   "SMTB",
+   "smtb.jp",
+   "三井住友信託ライフガイド"
+  ],
+  "industry": "finance",
+  "country": "JP",
+  "incidents": [
+   "2026-12-21-sumitomo-mitsui-trust-bank"
+  ],
+  "first": "2026-12-21",
+  "last": "2026-12-21",
+  "affected_total": 3770000
  }
 }

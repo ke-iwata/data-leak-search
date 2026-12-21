@@ -2463,6 +2463,83 @@
       ],
       "created_at": "2026-12-22",
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-sumitomo-mitsui-trust-bank",
+      "org": "sumitomo-mitsui-trust-bank",
+      "org_name": "三井住友信託銀行株式会社",
+      "org_aliases": [
+        "三井住友信託銀行",
+        "三井住友信託",
+        "SMTB",
+        "smtb.jp",
+        "三井住友信託ライフガイド"
+      ],
+      "industry": "finance",
+      "country": "JP",
+      "title": "三井住友信託銀行「三井住友信託ライフガイド」への不正アクセスによる確定拠出年金加入者情報などの漏えい疑い",
+      "summary": "確定拠出年金（DC）の残高確認などに使う Web サービス「三井住友信託ライフガイド」と関連システムが不正アクセスを受け、最大約 377 万件の顧客情報が第三者に閲覧された可能性。DC 加入者等約 360 万件（氏名・生年月日・基礎年金番号、受給者約 21 万件は給付額・振込先口座番号も）と積立貯蓄申込者約 17 万件で、うち約 850 件はキャッシュカードの暗証番号を含む。原因は調査中で、サービスは停止している。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "birthday",
+        "bank",
+        "credential",
+        "other"
+      ],
+      "affected": 3770000,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-18",
+      "disclosed_at": "2026-12-21",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "ITmedia NEWS（Yahoo!ニュース配信）",
+          "url": "https://news.yahoo.co.jp/articles/05d016b9f96db05b3cae094f1ad6fc827c6a194b",
+          "published_at": "2026-12-21",
+          "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUB2167L0R21C26A2000000/",
+          "published_at": "2026-12-21",
+          "title": "三井住友信託銀行、年金情報など377万件が漏洩の恐れ 暗証番号も"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "detected",
+          "text": "不正アクセスを検知。サービスを外部ネットワークから遮断し、外部専門家と調査を開始",
+          "source": 0
+        },
+        {
+          "date": "2026-12-19",
+          "kind": "detected",
+          "text": "第三者が顧客情報を閲覧した痕跡を確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "最大約 377 万件の漏えい可能性を公表。不正利用は未確認。暗証番号が漏えいした恐れのある口座に不正防止策を講じ、対象者へ個別連絡するとした（同行の発表本文は未確認で報道により記録）",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "pension",
+        "member-info",
+        "web-service"
+      ],
+      "created_at": "2026-12-22",
+      "updated_at": "2026-12-22"
     }
   ]
 }
