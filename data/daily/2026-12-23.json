@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:30:00+09:00",
+  "stats": {
+    "collected": 21,
+    "candidates": 9,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 2
+  },
+  "digest": [
+    {
+      "text": "トーハンの書籍通販「e-hon」で会員約 300 万人分（氏名・住所・生年月日・パスワード等）の流出可能性。12 月 14 日の侵入で会員データの書き出し痕跡。",
+      "incidents": [
+        "2026-12-15-tohan"
+      ]
+    },
+    {
+      "text": "NHK ONE でパスワード再設定機能が悪用され 1,937 アカウントが乗っ取られ、1,871 件でメールアドレス・電話番号・視聴履歴が漏えい。",
+      "incidents": [
+        "2026-12-22-nhk"
+      ]
+    },
+    {
+      "text": "金融で不正アクセスが続く。三井住友信託銀行は発表 PDF で最大約 377 万件を確認、りそな銀行はマンション管理組合向けサービスで約 3 万件の支払先口座情報が閲覧された可能性。",
+      "incidents": [
+        "2026-12-21-sumitomo-mitsui-trust-bank",
+        "2026-12-16-resona-bank"
+      ]
+    },
+    {
+      "text": "デジタル庁がマイナポータル関連の電子申請 2 システムへの不正アクセスを検知し停止。個人情報流出の有無は調査中。",
+      "incidents": [
+        "2026-12-22-digital-agency"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-16-resona-bank",
+    "2026-12-22-nhk",
+    "2026-12-22-digital-agency",
+    "2026-12-15-tohan",
+    "2026-12-22-ss-bodyguard"
+  ],
+  "updated": [
+    {
+      "id": "2026-12-21-sumitomo-mitsui-trust-bank",
+      "text": "同行の発表 PDF を一次出典に追加し confidence を 0.9 に"
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112",
+      "reason": "Movable Type の脆弱性情報で個別事案ではない"
+    },
+    {
+      "url": "https://www.security-next.com/194208",
+      "reason": "処理済み（2026-12-14-lacoste-japan の出典と同一話題、seen）"
+    }
+  ]
+}

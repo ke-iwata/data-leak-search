@@ -1,4 +1,20 @@
 {
+ "https://www.security-next.com/194418": {
+  "incident": "2026-12-22-ss-bodyguard",
+  "at": "2026-12-22"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245": {
+  "incident": "2026-12-22-nhk",
+  "at": "2026-12-22"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554": {
+  "incident": "2026-12-22-digital-agency",
+  "at": "2026-12-22"
+ },
+ "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf": {
+  "incident": "2026-12-21-sumitomo-mitsui-trust-bank",
+  "at": "2026-12-21"
+ },
  "https://news.yahoo.co.jp/articles/05d016b9f96db05b3cae094f1ad6fc827c6a194b": {
   "incident": "2026-12-21-sumitomo-mitsui-trust-bank",
   "at": "2026-12-21"
@@ -6,6 +22,14 @@
  "https://www.nikkei.com/article/DGXZQOUB2167L0R21C26A2000000": {
   "incident": "2026-12-21-sumitomo-mitsui-trust-bank",
   "at": "2026-12-21"
+ },
+ "https://www.security-next.com/194537": {
+  "incident": "2026-12-21-sumitomo-mitsui-trust-bank",
+  "at": "2026-12-22"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631": {
+  "incident": "2026-12-21-sumitomo-mitsui-trust-bank",
+  "at": "2026-12-22"
  },
  "https://www.security-next.com/194414": {
   "incident": "2026-12-18-konami-digital-entertainment",
@@ -15,9 +39,17 @@
   "incident": "2026-12-17-kyoukai-kenpo",
   "at": "2026-12-17"
  },
+ "https://www.security-next.com/194336": {
+  "incident": "2026-12-16-resona-bank",
+  "at": "2026-12-22"
+ },
  "https://www.security-next.com/194244": {
   "incident": "2026-12-15-trend-micro",
   "at": "2026-12-15"
+ },
+ "https://www.security-next.com/194548": {
+  "incident": "2026-12-15-tohan",
+  "at": "2026-12-22"
  },
  "https://www.golfdo.co.jp/corporate/c_news/other/20261215-826": {
   "incident": "2026-12-15-golf-do",
@@ -1546,5 +1578,9 @@
  "https://www.security-next.com/194376": {
   "skipped": "SonicWall Email Security の脆弱性情報で事案ではない",
   "at": "2026-12-22"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112": {
+  "skipped": "Movable Type の脆弱性情報で個別事案ではない",
+  "at": "2026-12-23"
  }
 }

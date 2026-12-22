@@ -881,16 +881,18 @@
   "aliases": [
    "りそな銀行",
    "りそな",
-   "resonabank.co.jp"
+   "resonabank.co.jp",
+   "りそな振込承認サービス"
   ],
   "industry": "finance",
   "country": "JP",
   "incidents": [
+   "2026-12-16-resona-bank",
    "2026-10-26-resona-bank"
   ],
   "first": "2026-10-26",
-  "last": "2026-10-26",
-  "affected_total": 9000
+  "last": "2026-12-16",
+  "affected_total": 39000
  },
  "rakuten-travel-xchange": {
   "name": "Rakuten Travel Xchange",
@@ -2066,15 +2068,17 @@
    "Digital Agency",
    "digital.go.jp",
    "ガバメントソリューションサービス",
-   "GSS"
+   "GSS",
+   "マイナポータル"
   ],
   "industry": "public",
   "country": "JP",
   "incidents": [
+   "2026-12-22-digital-agency",
    "2026-11-20-digital-agency"
   ],
   "first": "2026-11-20",
-  "last": "2026-11-20",
+  "last": "2026-12-22",
   "affected_total": 0
  },
  "tower-records": {
@@ -2742,6 +2746,24 @@
   "last": "2026-12-15",
   "affected_total": 0
  },
+ "tohan": {
+  "name": "株式会社トーハン",
+  "aliases": [
+   "トーハン",
+   "e-hon",
+   "全国書店ネットワークe-hon",
+   "tohan.jp",
+   "e-hon.ne.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-15-tohan"
+  ],
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "affected_total": 3000000
+ },
  "golf-do": {
   "name": "株式会社ゴルフドゥ",
   "aliases": [
@@ -2827,5 +2849,34 @@
   "first": "2026-12-21",
   "last": "2026-12-21",
   "affected_total": 3770000
+ },
+ "ss-bodyguard": {
+  "name": "エスエスボディガード",
+  "aliases": [
+   "防犯グッズの販売店ボディーガード"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-22-ss-bodyguard"
+  ],
+  "first": "2026-12-22",
+  "last": "2026-12-22",
+  "affected_total": 634
+ },
+ "nhk": {
+  "name": "日本放送協会",
+  "aliases": [
+   "NHK",
+   "NHK ONE"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-22-nhk"
+  ],
+  "first": "2026-12-22",
+  "last": "2026-12-22",
+  "affected_total": 1871
  }
 }

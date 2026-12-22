@@ -2494,8 +2494,16 @@
       "detected_at": "2026-12-18",
       "disclosed_at": "2026-12-21",
       "status": "investigating",
-      "confidence": 0.7,
+      "confidence": 0.9,
       "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "三井住友信託銀行株式会社",
+          "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
+          "published_at": "2026-12-21",
+          "title": "三井住友信託ライフガイド等への不正アクセスに伴う情報漏えいの可能性について"
+        },
         {
           "role": "secondary",
           "trust": "media",
@@ -2511,6 +2519,22 @@
           "url": "https://www.nikkei.com/article/DGXZQOUB2167L0R21C26A2000000/",
           "published_at": "2026-12-21",
           "title": "三井住友信託銀行、年金情報など377万件が漏洩の恐れ 暗証番号も"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194537",
+          "published_at": "2026-12-22",
+          "title": "確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
+          "published_at": "2026-12-22",
+          "title": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた"
         }
       ],
       "timeline": [
@@ -2518,18 +2542,24 @@
           "date": "2026-12-18",
           "kind": "detected",
           "text": "不正アクセスを検知。サービスを外部ネットワークから遮断し、外部専門家と調査を開始",
-          "source": 0
+          "source": 1
         },
         {
           "date": "2026-12-19",
           "kind": "detected",
           "text": "第三者が顧客情報を閲覧した痕跡を確認",
-          "source": 0
+          "source": 1
         },
         {
           "date": "2026-12-21",
           "kind": "disclosed",
-          "text": "最大約 377 万件の漏えい可能性を公表。不正利用は未確認。暗証番号が漏えいした恐れのある口座に不正防止策を講じ、対象者へ個別連絡するとした（同行の発表本文は未確認で報道により記録）",
+          "text": "最大約 377 万件の漏えい可能性を公表。不正利用は未確認。暗証番号が閲覧された可能性のある口座に不正利用対策を講じ、対象者へ個別連絡するとした",
+          "source": 0
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "updated",
+          "text": "同行の発表 PDF 本文を確認し一次出典として追加（confidence を 0.7 から 0.9 に変更）。件数・項目は報道どおりで、住所・資産残高の漏えいは記載なし。原因は調査中のまま",
           "source": 0
         }
       ],
@@ -2539,7 +2569,347 @@
         "web-service"
       ],
       "created_at": "2026-12-22",
-      "updated_at": "2026-12-22"
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-16-resona-bank",
+      "org": "resona-bank",
+      "org_name": "株式会社りそな銀行",
+      "org_aliases": [
+        "りそな銀行",
+        "りそな",
+        "resonabank.co.jp",
+        "りそな振込承認サービス"
+      ],
+      "industry": "finance",
+      "country": "JP",
+      "title": "りそな銀行「りそな振込承認サービス」への不正アクセスによる管理組合の口座情報などの閲覧可能性",
+      "summary": "マンション管理会社・管理組合向けの「りそな振込承認サービス」に第三者がアクセスし、管理会社 10 社・管理組合 4,077 組合の登録情報と約 3 万件の支払先情報が閲覧された可能性。支払先の金融機関・口座番号・口座名義・支払額などを含む。翌日にサービスを停止し、原因を調査中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "bank",
+        "credential"
+      ],
+      "affected": 30000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-10",
+      "detected_at": null,
+      "disclosed_at": "2026-12-16",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194336",
+          "published_at": "2026-12-22",
+          "title": "マンション管理向け振込承認サービスで情報流出か - りそな銀"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "occurred",
+          "text": "第三者がサービスにアクセス",
+          "source": 0
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "detected",
+          "text": "サービスを停止し、原因と影響を調査開始（検知日は記事に記載なし）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "disclosed",
+          "text": "公表（公表日は検索結果の要約による。同行の発表本文は未確認）。管理会社のユーザー ID・担当者連絡先、管理組合の登録口座、支払先口座情報が対象",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "business-contacts",
+        "service-outage"
+      ],
+      "created_at": "2026-12-23",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-22-nhk",
+      "org": "nhk",
+      "org_name": "日本放送協会",
+      "org_aliases": [
+        "NHK",
+        "NHK ONE",
+        "日本放送協会"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "NHK「NHK ONE」アカウントの不正なパスワード再設定による利用者情報の漏えい",
+      "summary": "配信サービス「NHK ONE」のアカウント管理システムに海外とみられる複数 IP からのアクセスが急増し、1,937 件のアカウントで本人の操作なくパスワードが再設定された。うち 1,871 件でメールアドレス・ログイン ID・電話番号・視聴履歴などの漏えいを確認。受信料アカウント（氏名・住所）への影響は確認されていない。",
+      "cause": "unauthorized_access",
+      "vector": "パスワード再設定機能を悪用した不正な再設定（仕組みは調査中）",
+      "data_types": [
+        "email",
+        "phone",
+        "credential",
+        "other"
+      ],
+      "affected": 1871,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-12-21",
+      "detected_at": "2026-12-22",
+      "disclosed_at": "2026-12-22",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245",
+          "published_at": "2026-12-22",
+          "title": "NHK ONEへの不正アクセスについてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "occurred",
+          "text": "午後 11 時すぎから特定の複数 IP アドレスからのアクセスが急増",
+          "source": 0
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "detected",
+          "text": "視聴者からの連絡を受け、午前に不正アクセスと確認。午後 1 時までにシステム対応",
+          "source": 0
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "disclosed",
+          "text": "公表。パスワード再設定とメールアドレス変更を一時停止し、不正に再設定されたアカウントは削除して再作成を依頼する方針",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "account-takeover",
+        "password-reset",
+        "media",
+        "member-info"
+      ],
+      "created_at": "2026-12-23",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-22-digital-agency",
+      "org": "digital-agency",
+      "org_name": "デジタル庁",
+      "org_aliases": [
+        "デジタル庁",
+        "マイナポータル"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "デジタル庁 マイナポータル関連の電子申請システムへの不正アクセス",
+      "summary": "マイナポータルから手続きできる「自治体への電子申請システム」と「法人設立等ワンストップサービス」への不正アクセスを検知し、両システムを停止して外部との通信を遮断した。原因・影響範囲・個人情報流出の有無は調査中。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-19",
+      "disclosed_at": "2026-12-22",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+          "published_at": "2026-12-22",
+          "title": "マイナポータル関連システムへの不正アクセスについてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "detected",
+          "text": "2 システムへの不正アクセスを検知し、同日中に停止・外部通信を遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "disclosed",
+          "text": "デジタル大臣が会見で公表。個人情報流出の有無は調査中で、予防的に停止を継続",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "government",
+        "service-outage",
+        "web-service"
+      ],
+      "created_at": "2026-12-23",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-15-tohan",
+      "org": "tohan",
+      "org_name": "株式会社トーハン",
+      "org_aliases": [
+        "トーハン",
+        "e-hon",
+        "全国書店ネットワークe-hon",
+        "tohan.jp",
+        "e-hon.ne.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "トーハン「全国書店ネットワーク e-hon」への不正アクセスによる会員情報の流出可能性",
+      "summary": "出版取次のトーハンが運営する通販サイト「全国書店ネットワーク e-hon」が侵害され、会員データが書き出された痕跡が見つかった。約 300 万人分の氏名・住所・電話番号・生年月日・性別・メールアドレス・ログインパスワードが流出した可能性。個人情報保護委員会に報告し、対象会員へメールで連絡している。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "credential"
+      ],
+      "affected": 3000000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-14",
+      "detected_at": null,
+      "disclosed_at": "2026-12-15",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194548",
+          "published_at": "2026-12-22",
+          "title": "「全国書店ネットワークe-hon」、会員情報流出の可能性"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "kind": "occurred",
+          "text": "10 時台〜12 時台に不正アクセスがあった可能性（検索結果の要約による）",
+          "source": null
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "disclosed",
+          "text": "第 1 報で不正アクセスの可能性を公表しサイトを一時停止（検索結果の要約による。同社発表本文は未確認）",
+          "source": null
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "updated",
+          "text": "第 2 報で会員約 300 万人分の情報流出の可能性を公表（検索結果の要約による）",
+          "source": null
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "updated",
+          "text": "報道で、個人情報保護委員会への報告と対象会員へのメール連絡を確認",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "service-outage"
+      ],
+      "created_at": "2026-12-23",
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-22-ss-bodyguard",
+      "org": "ss-bodyguard",
+      "org_name": "エスエスボディガード",
+      "org_aliases": [
+        "防犯グッズの販売店ボディーガード",
+        "エスエスボディガード"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "エスエスボディガード「防犯グッズの販売店ボディーガード」決済改ざんによるカード情報流出",
+      "summary": "防犯グッズの通販サイトがシステムの脆弱性を突かれて決済アプリケーションを改ざんされ、2026 年 6 月 12 日〜8 月 7 日にカード決済した顧客 634 人分のカード情報（名義・番号・有効期限・セキュリティコード）が流出した可能性。一部で不正利用の可能性も確認。",
+      "cause": "unauthorized_access",
+      "vector": "システムの脆弱性を突かれ決済アプリケーションを改ざん",
+      "data_types": [
+        "name",
+        "card"
+      ],
+      "affected": 634,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-06-12",
+      "detected_at": "2026-08-07",
+      "disclosed_at": "2026-12-22",
+      "status": "reported",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194418",
+          "published_at": "2026-12-22",
+          "title": "防犯グッズの通販サイトに不正アクセス - 顧客情報流出の可能性"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-06-12",
+          "kind": "occurred",
+          "text": "対象期間の開始（この日以降のカード決済が対象）",
+          "source": 0
+        },
+        {
+          "date": "2026-08-07",
+          "kind": "detected",
+          "text": "警察からの連絡で流出の可能性が判明。カード決済を停止",
+          "source": 0
+        },
+        {
+          "date": "2026-08-12",
+          "kind": "report_filed",
+          "text": "個人情報保護委員会へ報告",
+          "source": 0
+        },
+        {
+          "date": "2026-10-22",
+          "kind": "updated",
+          "text": "調査が完了し、流出と一部の不正利用の可能性を確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "disclosed",
+          "text": "公表日は報道日を採用（同社の発表本文は未確認）",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "payment-skimming",
+        "vulnerability-exploit"
+      ],
+      "created_at": "2026-12-23",
+      "updated_at": "2026-12-23"
     }
   ]
 }
