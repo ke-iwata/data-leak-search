@@ -2279,6 +2279,20 @@
   "last": "2026-11-30",
   "affected_total": 882519
  },
+ "niigata-nursing-univ": {
+  "name": "新潟県立看護大学",
+  "aliases": [
+   "niigata-cn.ac.jp"
+  ],
+  "industry": "education",
+  "country": "JP",
+  "incidents": [
+   "2026-12-01-niigata-nursing-univ"
+  ],
+  "first": "2026-12-01",
+  "last": "2026-12-01",
+  "affected_total": 0
+ },
  "nhk-culture": {
   "name": "株式会社NHK文化センター",
   "aliases": [
@@ -2521,6 +2535,23 @@
   "first": "2026-12-04",
   "last": "2026-12-04",
   "affected_total": 38510
+ },
+ "united-arrows": {
+  "name": "株式会社ユナイテッドアローズ",
+  "aliases": [
+   "ユナイテッドアローズ",
+   "UNITED ARROWS",
+   "united-arrows.co.jp",
+   "TABAYAホールディングス"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-07-united-arrows"
+  ],
+  "first": "2026-12-07",
+  "last": "2026-12-07",
+  "affected_total": 5420000
  },
  "seibu-holdings": {
   "name": "株式会社西武ホールディングス",

@@ -7,6 +7,10 @@
   "incident": "2026-12-22-nhk",
   "at": "2026-12-22"
  },
+ "https://www.security-next.com/194595": {
+  "incident": "2026-12-22-nhk",
+  "at": "2026-12-23"
+ },
  "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554": {
   "incident": "2026-12-22-digital-agency",
   "at": "2026-12-22"
@@ -179,6 +183,18 @@
   "incident": "2026-12-08-mhlw",
   "at": "2026-12-08"
  },
+ "https://www.united-arrows.co.jp/news/16762": {
+  "incident": "2026-12-07-united-arrows",
+  "at": "2026-12-22"
+ },
+ "https://www.united-arrows.co.jp/news/16752": {
+  "incident": "2026-12-07-united-arrows",
+  "at": "2026-12-07"
+ },
+ "https://www.security-next.com/194600": {
+  "incident": "2026-12-07-united-arrows",
+  "at": "2026-12-23"
+ },
  "https://www.princehotels.co.jp/file.jsp?id=531037": {
   "incident": "2026-12-07-seibu-holdings",
   "at": "2026-12-07"
@@ -258,6 +274,18 @@
  "https://www.esecurityplanet.com/threats/news-fukoku-life-data-breach-japan": {
   "incident": "2026-12-02-fukoku-life",
   "at": "2026-12-02"
+ },
+ "https://www.niigata-cn.ac.jp/information/2026-1203-1410-1.html": {
+  "incident": "2026-12-01-niigata-nursing-univ",
+  "at": "2026-12-03"
+ },
+ "https://www.niigata-cn.ac.jp/information/2026-1201-1521-12.html": {
+  "incident": "2026-12-01-niigata-nursing-univ",
+  "at": "2026-12-01"
+ },
+ "https://www.security-next.com/193765": {
+  "incident": "2026-12-01-niigata-nursing-univ",
+  "at": "2026-12-23"
  },
  "https://www.security-next.com/193565": {
   "incident": "2026-12-01-nhk-culture",
@@ -1582,5 +1610,13 @@
  "https://piyolog.hatenadiary.jp/entry/2026/12/22/215112": {
   "skipped": "Movable Type の脆弱性情報で個別事案ではない",
   "at": "2026-12-23"
+ },
+ "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker": {
+  "skipped": "恐喝グループの主張と HIBP 登録のみで、組織・公的機関・信頼できるメディアの公表を確認できない",
+  "at": "2026-12-24"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620": {
+  "skipped": "年末年始のサービス計画停止のまとめで、個別の漏えい事案ではない",
+  "at": "2026-12-24"
  }
 }

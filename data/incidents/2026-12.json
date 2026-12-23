@@ -2675,6 +2675,14 @@
           "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245",
           "published_at": "2026-12-22",
           "title": "NHK ONEへの不正アクセスについてまとめてみた"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194595",
+          "published_at": "2026-12-23",
+          "title": "「NHK ONE」に不正アクセス - 第三者によるPW再設定も"
         }
       ],
       "timeline": [
@@ -2695,6 +2703,12 @@
           "kind": "disclosed",
           "text": "公表。パスワード再設定とメールアドレス変更を一時停止し、不正に再設定されたアカウントは削除して再作成を依頼する方針",
           "source": 0
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "updated",
+          "text": "Security NEXT が続報。パスワード再設定・メールアドレス変更機能の停止は継続、復旧時期は未定。件数（再設定 1,937 件、情報取得 1,871 件）に変更なし",
+          "source": 1
         }
       ],
       "keywords": [
@@ -2704,7 +2718,7 @@
         "member-info"
       ],
       "created_at": "2026-12-23",
-      "updated_at": "2026-12-23"
+      "updated_at": "2026-12-24"
     },
     {
       "id": "2026-12-22-digital-agency",
@@ -2910,6 +2924,183 @@
       ],
       "created_at": "2026-12-23",
       "updated_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-01-niigata-nursing-univ",
+      "org": "niigata-nursing-univ",
+      "org_name": "新潟県立看護大学",
+      "org_aliases": [
+        "新潟県立看護大学",
+        "niigata-cn.ac.jp"
+      ],
+      "industry": "education",
+      "country": "JP",
+      "title": "新潟県立看護大学 学内システムへの不正アクセスによる個人情報漏えいの可能性",
+      "summary": "保守業者から学内ネットワークへの不審な接続と不正アクセスの痕跡の報告を受け判明。学生・卒業生の成績情報や教職員の給与額などが漏えいした可能性があり、件数は調査中。SSL-VPN 機能を無効化した。",
+      "cause": "unauthorized_access",
+      "vector": "学内ネットワークへの不正接続（侵入経路は未公表。対策として SSL-VPN 機能を無効化）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-11-30",
+      "disclosed_at": "2026-12-01",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "新潟県立看護大学",
+          "url": "https://www.niigata-cn.ac.jp/information/2026-1203-1410-1.html",
+          "published_at": "2026-12-03",
+          "title": "学内システムへの不正アクセスに関するお知らせ(12月3日続報）"
+        },
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "新潟県立看護大学",
+          "url": "https://www.niigata-cn.ac.jp/information/2026-1201-1521-12.html",
+          "published_at": "2026-12-01",
+          "title": "学内システムへの不正アクセスに関するお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/193765",
+          "published_at": "2026-12-23",
+          "title": "学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "kind": "detected",
+          "text": "保守業者から不審な接続と不正アクセスの痕跡の報告",
+          "source": 0
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "disclosed",
+          "text": "第一報を公表（本文は未確認）",
+          "source": 1
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "report_filed",
+          "text": "新潟県・個人情報保護委員会・文部科学省へ報告",
+          "source": 0
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "updated",
+          "text": "続報で漏えいの可能性がある項目（学生の成績情報、教職員の給与額など）を公表。件数は調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "university",
+        "vpn",
+        "student-info"
+      ],
+      "created_at": "2026-12-24",
+      "updated_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-07-united-arrows",
+      "org": "united-arrows",
+      "org_name": "株式会社ユナイテッドアローズ",
+      "org_aliases": [
+        "ユナイテッドアローズ",
+        "UNITED ARROWS",
+        "united-arrows.co.jp",
+        "TABAYAホールディングス"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "ユナイテッドアローズ オンラインストア管理・分析システムへの不正アクセスによる顧客情報漏えい",
+      "summary": "外部企業が管理するオンラインストアの管理システムと分析システムに第三者がアクセス制限を回避して侵入し、重複を除き約 542 万人分の会員情報が漏えいした。管理システム側は氏名・住所・電話番号・生年月日・ハッシュ化パスワード・カードの名義と番号の一部・有効期限などを含む。",
+      "cause": "unauthorized_access",
+      "vector": "外部企業が管理する業務システムのアクセス制限を回避して侵入（詳細は調査中）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "credential",
+        "card",
+        "other"
+      ],
+      "affected": 5420000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-05",
+      "detected_at": null,
+      "disclosed_at": "2026-12-07",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ユナイテッドアローズ",
+          "url": "https://www.united-arrows.co.jp/news/16762/",
+          "published_at": "2026-12-22",
+          "title": "当社システムへの不正アクセスに関する個人情報漏えいのお詫びとお知らせ＜第二報＞"
+        },
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ユナイテッドアローズ",
+          "url": "https://www.united-arrows.co.jp/news/16752/",
+          "published_at": "2026-12-07",
+          "title": "当社システムへの不正アクセスに関するお詫びとお知らせ＜第一報＞"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194600",
+          "published_at": "2026-12-23",
+          "title": "複数システムが侵害、個人情報流出 - ユナイテッドアローズ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-05",
+          "kind": "occurred",
+          "text": "12 月 5〜6 日に第三者が業務システムへ侵入",
+          "source": 0
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "disclosed",
+          "text": "第一報を公表（本文は未確認）",
+          "source": 1
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "updated",
+          "text": "第二報。管理システムのみ約 131 万人、分析システムのみ約 275 万人、両方約 136 万人の計約 542 万人。カード番号の全桁とセキュリティコードは対象外。個人情報保護委員会へ速報済み、警察に相談",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "card-info",
+        "third-party-vendor"
+      ],
+      "created_at": "2026-12-24",
+      "updated_at": "2026-12-24"
     }
   ]
 }

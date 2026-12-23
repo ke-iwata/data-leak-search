@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:30:00+09:00",
+  "stats": {
+    "collected": 23,
+    "candidates": 12,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 2
+  },
+  "digest": [
+    {
+      "text": "ユナイテッドアローズがオンラインストアの管理・分析システム侵害で約 542 万人分の会員情報漏えいを第二報で公表。カード名義・番号の一部・有効期限を含む。",
+      "incidents": [
+        "2026-12-07-united-arrows"
+      ]
+    },
+    {
+      "text": "新潟県立看護大学で学内ネットワークへの不正接続。学生の成績情報や教職員の給与額などが漏えいした可能性、件数は調査中。",
+      "incidents": [
+        "2026-12-01-niigata-nursing-univ"
+      ]
+    },
+    {
+      "text": "NHK ONE のアカウント乗っ取りは機能停止が続き、復旧時期は未定。",
+      "incidents": [
+        "2026-12-22-nhk"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-01-niigata-nursing-univ",
+    "2026-12-07-united-arrows"
+  ],
+  "updated": [
+    {
+      "id": "2026-12-22-nhk",
+      "text": "Security NEXT の続報を出典に追加。機能停止の継続を記録"
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker",
+      "reason": "恐喝グループの主張と HIBP 登録のみで、組織・公的機関・信頼できるメディアの公表を確認できない"
+    },
+    {
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
+      "reason": "年末年始のサービス計画停止のまとめで、個別の漏えい事案ではない"
+    }
+  ]
+}
