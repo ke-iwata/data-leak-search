@@ -468,16 +468,18 @@
    "ファンケル",
    "FANCL",
    "fancl.jp",
-   "fancl.co.jp"
+   "fancl.co.jp",
+   "ファンケルオンライン"
   ],
   "industry": "retail",
   "country": "JP",
   "incidents": [
+   "2026-12-21-fancl",
    "2026-10-16-fancl"
   ],
   "first": "2026-10-16",
-  "last": "2026-10-16",
-  "affected_total": 368184
+  "last": "2026-12-21",
+  "affected_total": 1038896
  },
  "attenir": {
   "name": "株式会社アテニア",
@@ -2658,6 +2660,24 @@
   "last": "2026-12-10",
   "affected_total": 1048287
  },
+ "gakken-holdings": {
+  "name": "株式会社学研ホールディングス",
+  "aliases": [
+   "学研ホールディングス",
+   "学研HD",
+   "Gakken ID",
+   "学研プロダクツサポート",
+   "gakken.co.jp"
+  ],
+  "industry": "education",
+  "country": "JP",
+  "incidents": [
+   "2026-12-10-gakken-holdings"
+  ],
+  "first": "2026-12-10",
+  "last": "2026-12-10",
+  "affected_total": 2625279
+ },
  "tv-asahi": {
   "name": "株式会社テレビ朝日",
   "aliases": [
@@ -2669,6 +2689,24 @@
   "country": "JP",
   "incidents": [
    "2026-12-11-tv-asahi"
+  ],
+  "first": "2026-12-11",
+  "last": "2026-12-11",
+  "affected_total": 0
+ },
+ "suntory-holdings": {
+  "name": "サントリーホールディングス株式会社",
+  "aliases": [
+   "サントリーホールディングス",
+   "サントリー",
+   "サントリービバレッジ＆フード",
+   "Suntory",
+   "suntory.co.jp"
+  ],
+  "industry": "manufacturing",
+  "country": "JP",
+  "incidents": [
+   "2026-12-11-suntory-holdings"
   ],
   "first": "2026-12-11",
   "last": "2026-12-11",
@@ -2845,6 +2883,25 @@
   "last": "2026-12-17",
   "affected_total": 16689
  },
+ "ppih": {
+  "name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+  "aliases": [
+   "パン・パシフィック・インターナショナルホールディングス",
+   "PPIH",
+   "majica",
+   "パン・パシフィック・インターナショナルフィナンシャルサービス",
+   "majica-net.com",
+   "ppihgroup.com"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-18-ppih"
+  ],
+  "first": "2026-12-18",
+  "last": "2026-12-18",
+  "affected_total": 748515
+ },
  "konami-digital-entertainment": {
   "name": "株式会社コナミデジタルエンタテインメント",
   "aliases": [
@@ -2909,5 +2966,39 @@
   "first": "2026-12-22",
   "last": "2026-12-22",
   "affected_total": 1871
+ },
+ "ccijp": {
+  "name": "Commission de la carte d'identité des journalistes professionnels",
+  "aliases": [
+   "CCIJP",
+   "Commission de la carte de presse",
+   "ccijp.fr"
+  ],
+  "industry": "public",
+  "country": "FR",
+  "incidents": [
+   "2026-12-22-ccijp"
+  ],
+  "first": "2026-12-22",
+  "last": "2026-12-22",
+  "affected_total": 156839
+ },
+ "shachihata": {
+  "name": "シヤチハタ株式会社",
+  "aliases": [
+   "シヤチハタ",
+   "Shachihata",
+   "シヤチハタオフィシャルショップ",
+   "shachihata.jp",
+   "shachihata.co.jp"
+  ],
+  "industry": "manufacturing",
+  "country": "JP",
+  "incidents": [
+   "2026-12-24-shachihata"
+  ],
+  "first": "2026-12-24",
+  "last": "2026-12-24",
+  "affected_total": 0
  }
 }

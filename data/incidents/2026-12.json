@@ -3101,6 +3101,472 @@
       ],
       "created_at": "2026-12-24",
       "updated_at": "2026-12-24"
+    },
+    {
+      "id": "2026-12-10-gakken-holdings",
+      "org": "gakken-holdings",
+      "org_name": "株式会社学研ホールディングス",
+      "org_aliases": [
+        "学研ホールディングス",
+        "学研HD",
+        "Gakken ID",
+        "学研プロダクツサポート",
+        "gakken.co.jp"
+      ],
+      "industry": "education",
+      "country": "JP",
+      "title": "学研ホールディングス グループ共通会員ID「Gakken ID」への不正アクセスによる個人情報漏えい",
+      "summary": "グループ共通の会員 ID サービス「Gakken ID」のポータルサイトがシステムの脆弱性を突かれて不正アクセスを受け、未成年者を含む利用者の個人情報が最大 2,625,279 件漏えいした。氏名・住所・電話番号・生年月日・性別・メールアドレスなどを含み、パスワードとカード情報は対象外。その後の調査でニックネームや家族コードなど管理用コードの流出も判明したと報じられている。",
+      "cause": "unauthorized_access",
+      "vector": "Gakken ID ポータルサイトのシステム上の脆弱性を突かれた（脆弱性の種類は非公表）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "other"
+      ],
+      "affected": 2625279,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-09",
+      "disclosed_at": "2026-12-10",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社学研ホールディングス",
+          "url": "https://www.gakken.co.jp/ja/news/20269370289940480.html",
+          "published_at": "2026-12-10",
+          "title": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報）"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html",
+          "published_at": "2026-12-23",
+          "title": "学研グループ共通会員IDサービス「Gakken ID」に不正アクセス、最大 262万5,279件の利用者情報が漏えい"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194699",
+          "published_at": "2026-12-24",
+          "title": "グループ共通のIDサービスに不正アクセス - 学研HD"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "kind": "detected",
+          "text": "個人情報の漏えいが判明。同日 16 時 30 分までにポータルサイトと関連サービスサイトを停止し、個人情報保護委員会へ報告",
+          "source": 0
+        },
+        {
+          "date": "2026-12-10",
+          "kind": "disclosed",
+          "text": "第一報を公表。最大 2,625,279 件、再開時期は未定",
+          "source": 0
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "updated",
+          "text": "追加調査でニックネーム・郵便番号・家族コード・Cookie ID などの管理用コードの流出も判明したと報道。第 2 報では関連サービスの再開を案内（本文は未確認）",
+          "source": 2
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "member-info",
+        "vulnerability-exploit",
+        "service-outage"
+      ],
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-11-suntory-holdings",
+      "org": "suntory-holdings",
+      "org_name": "サントリーホールディングス株式会社",
+      "org_aliases": [
+        "サントリーホールディングス",
+        "サントリー",
+        "サントリービバレッジ＆フード",
+        "Suntory",
+        "suntory.co.jp"
+      ],
+      "industry": "manufacturing",
+      "country": "JP",
+      "title": "サントリーホールディングス 出荷管理システムを含むサーバへの不正アクセスによる従業員等の個人情報流出",
+      "summary": "12 月 10 日に出荷管理システムを含むサーバへの不正アクセスを検知し、翌 11 日は酒類・清涼飲料の出荷が停止した。物流企業の乗務員約 3,000 人、国内グループ 37 法人の従業員約 3 万 1,000 人、その家族約 10 万 2,000 人の情報が流出し、ダイナック従業員約 900 人分も流出の可能性があるとサントリービバレッジ＆フードと共同で公表した。一部は給与振込口座情報を含む。",
+      "cause": "unauthorized_access",
+      "vector": "出荷管理システムを含むサーバへの外部からの侵入（攻撃の種類・侵入経路は未公表）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "bank",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-10",
+      "disclosed_at": "2026-12-11",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194656",
+          "published_at": "2026-12-24",
+          "title": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "NHK",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261211de89948",
+          "published_at": "2026-12-11",
+          "title": "サントリー 出荷管理システム障害はサイバー攻撃 きょうは出荷できず"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "detected",
+          "text": "出荷管理システムを含むサーバでの侵害を検知し、外部からのアクセスを遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "disclosed",
+          "text": "出荷管理システムの障害がサイバー攻撃によるものと公表。同日は酒類・清涼飲料の出荷ができず",
+          "source": 1
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "updated",
+          "text": "乗務員約 3,000 人、グループ従業員約 3 万 1,000 人、家族約 10 万 2,000 人、ダイナック従業員約 900 人（可能性）の情報流出を報道。合計件数の記載はなく affected は null。公式発表の本文は未確認（403）",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "employee-info",
+        "logistics",
+        "service-outage",
+        "network-intrusion"
+      ],
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-18-ppih",
+      "org": "ppih",
+      "org_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+      "org_aliases": [
+        "パン・パシフィック・インターナショナルホールディングス",
+        "PPIH",
+        "majica",
+        "パン・パシフィック・インターナショナルフィナンシャルサービス",
+        "majica-net.com",
+        "ppihgroup.com"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "パン・パシフィック・インターナショナルHD 電子マネー「majica」サーバへの不正アクセスによる個人情報漏えい",
+      "summary": "電子マネー「majica」のサーバが脆弱性を突かれて侵入され、問い合わせ記録・キャンペーン管理・取引先情報の複数データベースに不正アクセスを受けた。問い合わせ記録に含まれる顧客 748,515 件分の電話番号・氏名・majica 番号などが漏えいし、一部にカード番号（セキュリティコード・有効期限なし）、銀行口座番号、パスポート番号を含む。取引先 645 社の担当者連絡先も対象。",
+      "cause": "unauthorized_access",
+      "vector": "脆弱性を利用して管理サーバに侵入し、複数のシステムに到達（現時点の判断）",
+      "data_types": [
+        "phone",
+        "name",
+        "email",
+        "address",
+        "birthday",
+        "card",
+        "bank",
+        "other"
+      ],
+      "affected": 748515,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-16",
+      "disclosed_at": "2026-12-18",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社パン・パシフィック・インターナショナルホールディングス・株式会社パン・パシフィック・インターナショナルフィナンシャルサービス",
+          "url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+          "published_at": "2026-12-18",
+          "title": "majica 不正アクセスに関する個人情報漏えいのお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194602",
+          "published_at": "2026-12-24",
+          "title": "電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "kind": "detected",
+          "text": "majica サーバへの不正アクセスを検知。同日サーバを停止し不正な通信を遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "disclosed",
+          "text": "子会社と連名で公表。対象顧客 748,515 件（項目ごとの件数は重複あり）。同日 15 時時点で二次被害の報告なし、原因と範囲は調査継続",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "contact-center",
+        "business-contacts",
+        "vulnerability-exploit",
+        "card-info"
+      ],
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-21-fancl",
+      "org": "fancl",
+      "org_name": "株式会社ファンケル",
+      "org_aliases": [
+        "ファンケル",
+        "FANCL",
+        "ファンケルオンライン",
+        "fancl.jp",
+        "fancl.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "株式会社ファンケル「ファンケルオンライン」への不正アクセスによる会員情報の閲覧（12 月）",
+      "summary": "EC サイト「ファンケルオンライン」が 12 月 15〜16 日に第三者の不正アクセスを受け、会員 670,712 名の氏名・住所・電話番号・メールアドレス・生年月日・性別・お客様番号が閲覧された。決済情報は対象外。10 月の不正アクセス（2026-10-16-fancl）から約 2 か月での再発。",
+      "cause": "unauthorized_access",
+      "vector": "第三者による不正アクセス（詳細は被害拡大防止のため非開示）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "other"
+      ],
+      "affected": 670712,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-12-15",
+      "detected_at": "2026-12-17",
+      "disclosed_at": "2026-12-21",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ファンケル",
+          "url": "https://www.fancl.jp/news/pdf/20261221_1.pdf",
+          "published_at": "2026-12-21",
+          "title": "「ファンケルオンライン」への不正アクセスに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194539",
+          "published_at": "2026-12-24",
+          "title": "ファンケルの通販サイト、個人情報が流出"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "kind": "occurred",
+          "text": "12 月 15〜16 日に会員情報が閲覧される",
+          "source": 0
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "detected",
+          "text": "不正アクセスによる閲覧が判明。閲覧防止措置を講じ、個人情報保護委員会と警察へ報告・相談",
+          "source": 0
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "公表。対象 670,712 名に順次個別連絡。12 月 22 日から相談窓口を開設",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info"
+      ],
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-22-ccijp",
+      "org": "ccijp",
+      "org_name": "Commission de la carte d'identité des journalistes professionnels",
+      "org_aliases": [
+        "CCIJP",
+        "Commission de la carte de presse",
+        "ccijp.fr"
+      ],
+      "industry": "public",
+      "country": "FR",
+      "title": "CCIJP（フランス記者証委員会）オンライン申請基盤へのサイバー攻撃による個人情報窃取",
+      "summary": "フランスで記者証を発行する CCIJP のオンライン申請プラットフォームがサイバー攻撃を受け、156,839 アカウント分の個人情報が窃取された。乗っ取られた利用者アカウントを起点に、セキュリティ上の欠陥で他アカウントの情報にアクセスされた。身元情報・連絡先・顔写真を含み、銀行情報は対象外。データはハッキングフォーラムに公開され、HIBP には 84,944 件のメールアドレスが登録された。",
+      "cause": "unauthorized_access",
+      "vector": "侵害された利用者アカウントを使い、セキュリティ上の欠陥を突いて他アカウントの情報にアクセス",
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "address",
+        "birthday",
+        "other"
+      ],
+      "affected": 156839,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-21",
+      "disclosed_at": "2026-12-22",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "CCIJP",
+          "url": "https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/",
+          "published_at": "2026-12-22",
+          "title": "La Commission de la carte de presse victime d'une cyberattaque ayant entraîné le vol de données personnelles"
+        },
+        {
+          "role": "secondary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/CCIJP",
+          "published_at": "2026-12-25",
+          "title": "CCIJP (ccijp.fr) — 84,944 accounts"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "kind": "detected",
+          "text": "攻撃を検知し、オンライン申請プラットフォームへのアクセスを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-22",
+          "kind": "disclosed",
+          "text": "公表。CNIL に通知し、刑事告訴。パリ検察が捜査を開始",
+          "source": 0
+        },
+        {
+          "date": "2026-12-25",
+          "kind": "updated",
+          "text": "HIBP に 84,944 件のメールアドレスが登録（データはハッキングフォーラムで公開）",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "account-takeover",
+        "leak-published"
+      ],
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-24-shachihata",
+      "org": "shachihata",
+      "org_name": "シヤチハタ株式会社",
+      "org_aliases": [
+        "シヤチハタ",
+        "Shachihata",
+        "シヤチハタオフィシャルショップ",
+        "shachihata.jp",
+        "shachihata.co.jp"
+      ],
+      "industry": "manufacturing",
+      "country": "JP",
+      "title": "シヤチハタ 通販サイト「シヤチハタオフィシャルショップ」侵害による個人情報流出の可能性",
+      "summary": "通販サイト「シヤチハタオフィシャルショップ」が侵害され、第三者のアクセスにより顧客の氏名・住所・電話番号・生年月日・性別・メールアドレス・会員番号・注文情報が流出した可能性がある。対象範囲と件数は調査中で、サイトを停止している。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "birthday",
+        "email",
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-19",
+      "disclosed_at": "2026-12-24",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194651",
+          "published_at": "2026-12-24",
+          "title": "通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "kind": "detected",
+          "text": "通販サイトの侵害を検知",
+          "source": 0
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "updated",
+          "text": "第三者のアクセスによる個人情報流出の可能性が判明",
+          "source": 0
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "報道日。組織の公表日は未確認（公式サイトは停止中で発表本文を読めず）。サイト停止・調査中、二次被害は未確認",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "order-history",
+        "service-outage"
+      ],
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25"
     }
   ]
 }

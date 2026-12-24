@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:00:00+09:00",
+  "stats": {
+    "collected": 17,
+    "candidates": 10,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "学研 HD の共通会員 ID「Gakken ID」が脆弱性を突かれ、未成年者を含む最大 262 万件の利用者情報が漏えい。",
+      "incidents": [
+        "2026-12-10-gakken-holdings"
+      ]
+    },
+    {
+      "text": "ドンキ親会社 PPIH の電子マネー majica で問い合わせ記録 74.9 万件が漏えい。一部にカード番号・口座番号・パスポート番号を含む。",
+      "incidents": [
+        "2026-12-18-ppih"
+      ]
+    },
+    {
+      "text": "ファンケルの EC サイトが 10 月に続き再び不正アクセスを受け、会員 67 万人の情報が閲覧された。シヤチハタの通販サイトでも流出の可能性。",
+      "incidents": [
+        "2026-12-21-fancl",
+        "2026-12-24-shachihata"
+      ]
+    },
+    {
+      "text": "サントリーは出荷管理システムを含むサーバ侵害で出荷が一時停止し、グループ従業員約 3.1 万人とその家族約 10.2 万人などの情報が流出。",
+      "incidents": [
+        "2026-12-11-suntory-holdings"
+      ]
+    },
+    {
+      "text": "海外ではフランスの記者証委員会 CCIJP が攻撃を受け、15.7 万アカウント分の個人情報が窃取された。",
+      "incidents": [
+        "2026-12-22-ccijp"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-10-gakken-holdings",
+    "2026-12-11-suntory-holdings",
+    "2026-12-18-ppih",
+    "2026-12-21-fancl",
+    "2026-12-22-ccijp",
+    "2026-12-24-shachihata"
+  ],
+  "updated": [],
+  "skipped": []
+}
