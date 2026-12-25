@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:00:00+09:00",
+  "stats": {
+    "collected": 17,
+    "candidates": 12,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 1
+  },
+  "digest": [
+    {
+      "text": "ドスパラ運営のサードウェーブが社内システムへの不正アクセスを公表。2000 年以降の顧客 727 万人分の氏名・住所・銀行口座情報などが漏えいした可能性。",
+      "incidents": ["2026-12-23-thirdwave"]
+    },
+    {
+      "text": "名鉄観光サービスの予約 WEB システムに不正アクセス。パスポート番号を含む最大約 400 万件が調査対象で、予約サービスは停止中。",
+      "incidents": ["2026-12-15-meitetsu-kanko-service"]
+    },
+    {
+      "text": "飲食・小売の EC でも被害が続き、ココスのテイクアウトサイトで約 115 万件、アニメイト通販で顧客・元従業員約 1 万件の情報が流出。",
+      "incidents": ["2026-12-25-cocos-japan", "2026-12-25-animate"]
+    },
+    {
+      "text": "競輪の基幹システムがサーバ侵害を受けレースの順延・中止や決済遅延が発生、KEIRIN.JP 会員情報流出のおそれ。B.LEAGUE でも委託先構築システムの脆弱性から取引先 1,169 人分が流出。",
+      "incidents": ["2026-12-25-jka", "2026-12-24-b-league"]
+    }
+  ],
+  "new": [
+    "2026-12-15-meitetsu-kanko-service",
+    "2026-12-25-cocos-japan",
+    "2026-12-23-thirdwave",
+    "2026-12-24-b-league",
+    "2026-12-25-animate",
+    "2026-12-25-shunan-city",
+    "2026-12-25-jka"
+  ],
+  "updated": [],
+  "skipped": [
+    {"url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726", "reason": "再侵害事例のまとめ記事で、新たな個別事案ではない"}
+  ]
+}

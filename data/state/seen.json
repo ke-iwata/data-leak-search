@@ -1,7 +1,39 @@
 {
+ "https://www.security-next.com/194287": {
+  "incident": "2026-12-25-shunan-city",
+  "at": "2026-12-25"
+ },
+ "https://www.security-next.com/194711": {
+  "incident": "2026-12-25-jka",
+  "at": "2026-12-25"
+ },
+ "https://www.security-next.com/194597": {
+  "incident": "2026-12-25-cocos-japan",
+  "at": "2026-12-25"
+ },
+ "https://www.security-next.com/194060": {
+  "incident": "2026-12-25-animate",
+  "at": "2026-12-25"
+ },
  "https://www.security-next.com/194651": {
   "incident": "2026-12-24-shachihata",
   "at": "2026-12-24"
+ },
+ "https://www.bleague.jp/news_detail/id=669331": {
+  "incident": "2026-12-24-b-league",
+  "at": "2026-12-24"
+ },
+ "https://www.security-next.com/194719": {
+  "incident": "2026-12-24-b-league",
+  "at": "2026-12-25"
+ },
+ "https://www.dospara.co.jp/event/info-261223.html": {
+  "incident": "2026-12-23-thirdwave",
+  "at": "2026-12-23"
+ },
+ "https://www.security-next.com/194653": {
+  "incident": "2026-12-23-thirdwave",
+  "at": "2026-12-25"
  },
  "https://www.security-next.com/194418": {
   "incident": "2026-12-22-ss-bodyguard",
@@ -82,6 +114,18 @@
  "https://www.security-next.com/194548": {
   "incident": "2026-12-15-tohan",
   "at": "2026-12-22"
+ },
+ "https://www.mwt.co.jp/press/2026/press_20261215.pdf": {
+  "incident": "2026-12-15-meitetsu-kanko-service",
+  "at": "2026-12-15"
+ },
+ "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html": {
+  "incident": "2026-12-15-meitetsu-kanko-service",
+  "at": "2026-12-17"
+ },
+ "https://www.security-next.com/194269": {
+  "incident": "2026-12-15-meitetsu-kanko-service",
+  "at": "2026-12-25"
  },
  "https://www.golfdo.co.jp/corporate/c_news/other/20261215-826": {
   "incident": "2026-12-15-golf-do",
@@ -1666,5 +1710,9 @@
  "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620": {
   "skipped": "年末年始のサービス計画停止のまとめで、個別の漏えい事案ではない",
   "at": "2026-12-24"
+ },
+ "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726": {
+  "skipped": "再侵害事例のまとめ記事で、新たな個別事案ではない",
+  "at": "2026-12-26"
  }
 }

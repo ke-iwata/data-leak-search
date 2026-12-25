@@ -3567,6 +3567,520 @@
       ],
       "created_at": "2026-12-25",
       "updated_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-15-meitetsu-kanko-service",
+      "org": "meitetsu-kanko-service",
+      "org_name": "名鉄観光サービス株式会社",
+      "org_aliases": [
+        "名鉄観光サービス",
+        "名鉄観光",
+        "mwt.co.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "名鉄観光サービス 予約 WEB システムへの不正アクセスによる個人情報漏えいの可能性（最大約 400 万件）",
+      "summary": "旅行商品の予約や交通・宿泊手配に使う WEB システムが不正アクセスを受け、予約時に登録された氏名・生年月日・性別・住所・連絡先・パスポート番号などが流出した可能性がある。調査対象は最大約 400 万件で、予約・変更サービスを停止して調査中。",
+      "cause": "unauthorized_access",
+      "vector": "WEB サーバーへの外部からの不正アクセス（手口は未公表）",
+      "data_types": [
+        "name",
+        "birthday",
+        "address",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 4000000,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-10",
+      "detected_at": null,
+      "disclosed_at": "2026-12-15",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "名鉄観光サービス株式会社",
+          "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+          "published_at": "2026-12-15",
+          "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "ScanNetSecurity",
+          "url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html",
+          "published_at": "2026-12-17",
+          "title": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194269",
+          "published_at": "2026-12-25",
+          "title": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "kind": "occurred",
+          "text": "WEB サーバーに外部から不正アクセス。直後に予約・変更サービスを停止しネットワークを遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "disclosed",
+          "text": "第一報を公表。調査対象は最大約 400 万件、個人情報保護委員会・警察・監督官庁へ報告済み。二次被害は未確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "updated",
+          "text": "発表文を更新（年末年始の問い合わせ受付を追記）。サービス再開時期は未定",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "travel",
+        "booking-info",
+        "id-document-image",
+        "service-outage"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-cocos-japan",
+      "org": "cocos-japan",
+      "org_name": "株式会社ココスジャパン",
+      "org_aliases": [
+        "ココスジャパン",
+        "ココス",
+        "ココスのテイクアウト",
+        "cocos-jpn.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "ココスジャパン テイクアウトサイトの一時保管ファイルへの不正アクセスによる顧客情報流出の可能性",
+      "summary": "テイクアウトサイト「ココスのテイクアウト」で、他システムへ顧客データを受け渡すための一時保管ファイルが不正アクセスを受けた。ハッシュ化されたメールアドレス・電話番号 86.4 万件と、カナ氏名・電話番号 28.5 万件（うち 6.6 万件はメールアドレスとカード番号の一部を含む）が対象。",
+      "cause": "unauthorized_access",
+      "vector": "他システム連携用の一時保管ファイルへの不正アクセス",
+      "data_types": [
+        "name",
+        "phone",
+        "email",
+        "card"
+      ],
+      "affected": 1149405,
+      "affected_is_estimate": true,
+      "occurred_at": null,
+      "detected_at": "2026-12-17",
+      "disclosed_at": "2026-12-25",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194597",
+          "published_at": "2026-12-25",
+          "title": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "kind": "detected",
+          "text": "不正アクセスを検知し、サーバーを一時停止してアクセスを遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "updated",
+          "text": "安全性を確認のうえサイトを再開",
+          "source": 0
+        },
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "報道日。組織の公表日は未確認（発表本文を読めず。親会社の開示は 12 月 22 日と報じられている）。件数は 864,127 件と 285,278 件の合計。対象者へ SMS・メールで順次連絡、二次被害は未確認",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "food-service",
+        "ec-site",
+        "card-info",
+        "web-service"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-23-thirdwave",
+      "org": "thirdwave",
+      "org_name": "株式会社サードウェーブ",
+      "org_aliases": [
+        "サードウェーブ",
+        "ドスパラ",
+        "dospara",
+        "THIRDWAVE",
+        "dospara.co.jp",
+        "twave.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "サードウェーブ（ドスパラ）社内システムへの不正アクセスによる顧客情報 727 万件漏えいの可能性",
+      "summary": "PC ショップ「ドスパラ」を運営するサードウェーブの社内システムが不正アクセスを受け、侵入者がシステム内の情報を閲覧した痕跡が見つかった。2000 年以降の会員・購入者など 727 万 5328 人分の氏名・住所・連絡先・生年月日・銀行口座情報・購入履歴などが漏えいした可能性がある。カード情報・パスワードは含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "外部の第三者による社内システムへの不正アクセス（手口は未公表）",
+      "data_types": [
+        "name",
+        "email",
+        "phone",
+        "birthday",
+        "address",
+        "bank",
+        "other"
+      ],
+      "affected": 7275328,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-12-18",
+      "detected_at": "2026-12-21",
+      "disclosed_at": "2026-12-23",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社サードウェーブ",
+          "url": "https://www.dospara.co.jp/event/info-261223.html",
+          "published_at": "2026-12-23",
+          "title": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194653",
+          "published_at": "2026-12-25",
+          "title": "PCショップの顧客情報が流出した可能性 - サードウェーブ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "kind": "occurred",
+          "text": "12 月 18〜19 日に社内システムへ不正アクセス",
+          "source": 0
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "detected",
+          "text": "12 月 21〜23 日に侵入の痕跡を確認し、システムを外部から遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "第一報を公表。対象は 2000 年 6 月〜2026 年 12 月の顧客 727 万 5328 人。関係機関へ報告中、被害は未確認。12 月 16 日公表の外部レビューサービス経由の事案とは別件で関連は未確認としている",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "order-history",
+        "network-intrusion"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-24-b-league",
+      "org": "b-league",
+      "org_name": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
+      "org_aliases": [
+        "B.LEAGUE",
+        "Bリーグ",
+        "ジャパン・プロフェッショナル・バスケットボールリーグ",
+        "bleague.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "B.LEAGUE 申請関連業務システムへの不正アクセスによる取引先情報の流出",
+      "summary": "クラブや取引先との申請業務に使うシステムが、委託先が構築したソフトウェアの脆弱性を突かれて不正アクセスを受け、93 社・団体の 1,169 人分の氏名・メールアドレス・会社名や申請データ（住所・電話番号など）が外部に送信された。ファン・ブースターの情報は含まれないとしている。",
+      "cause": "unauthorized_access",
+      "vector": "委託先が構築したシステムのソフトウェア脆弱性を悪用され内部ネットワーク領域に侵入",
+      "data_types": [
+        "name",
+        "email",
+        "address",
+        "phone",
+        "other"
+      ],
+      "affected": 1169,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-11-15",
+      "detected_at": "2026-12-11",
+      "disclosed_at": "2026-12-24",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "B.LEAGUE",
+          "url": "https://www.bleague.jp/news_detail/id=669331",
+          "published_at": "2026-12-24",
+          "title": "B.LEAGUEが運用する申請関連業務システムへの不正アクセスおよび情報流出について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194719",
+          "published_at": "2026-12-25",
+          "title": "業務システムから取引先の個人情報が流出 - B.LEAGUE"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-15",
+          "kind": "occurred",
+          "text": "11 月 15〜16 日に不正アクセス",
+          "source": 0
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "updated",
+          "text": "12 月 7〜8 日にデータが外部へ送信された",
+          "source": 0
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "detected",
+          "text": "不正アクセスを確認し、システムを緊急停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "report_filed",
+          "text": "個人情報保護委員会へ報告（12 日から対象のクラブ・取引先へ連絡開始）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "公表。脆弱性を修正し、不正アカウントの停止と認証情報の変更を実施。二次被害は未確認",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "business-contacts",
+        "contractor",
+        "vulnerability-exploit",
+        "web-service"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-animate",
+      "org": "animate",
+      "org_name": "株式会社アニメイト",
+      "org_aliases": [
+        "アニメイト",
+        "アニメイト通販",
+        "animate",
+        "animate.co.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "アニメイト 通販システムの非公開ファイル取得による顧客・従業員情報の流出",
+      "summary": "通販システムで本来外部から参照できないファイルが第三者に参照・取得され、2017〜2021 年の出荷関連ファイルに含まれる顧客 6,163 件（氏名・住所・電話番号・メールアドレス・購入商品）と、元従業員 3,710 件、現従業員の情報が流出した。",
+      "cause": "unauthorized_access",
+      "vector": "外部から参照できない想定のファイルが第三者に参照・取得された",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 9873,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-11-17",
+      "detected_at": null,
+      "disclosed_at": "2026-12-25",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194060",
+          "published_at": "2026-12-25",
+          "title": "通販システムで個人情報が流出 - アニメイト"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-17",
+          "kind": "occurred",
+          "text": "この日以降、非公開ファイルへの外部からのアクセスを確認",
+          "source": 0
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "updated",
+          "text": "12 月 6〜7 日にファイルの持ち出しを確認し、外部からのアクセスを遮断",
+          "source": 0
+        },
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "報道日。組織の公表日は未確認（発表本文を読めず。12 月 10 日公表とする解説記事あり）。件数は顧客 6,163 件と元従業員 3,710 件の合計で、現従業員分（373 ファイル）は人数不明。2026 年 10 月公表のメール配信サービス経由の事案とは別件",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "employee-info",
+        "web-misconfiguration",
+        "order-history"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-shunan-city",
+      "org": "shunan-city",
+      "org_name": "周南市",
+      "org_aliases": [
+        "周南市",
+        "周南市教育委員会",
+        "city.shunan.lg.jp"
+      ],
+      "industry": "education",
+      "country": "JP",
+      "title": "周南市 市立中学校で生徒の個人情報を含む私物 USB メモリを紛失",
+      "summary": "市内の中学校で、教職員が校務の印刷に使った私物の USB メモリが所在不明になった。生徒の氏名・学年・組・出席番号、教員の氏名、行事写真約 150 点など約 360 人分の情報が保存されていた。作業後に誤って廃棄された可能性があるとしている。",
+      "cause": "lost_device",
+      "vector": "職員室の共用 PC で使用した私物 USB メモリを紛失（誤廃棄の可能性）",
+      "data_types": [
+        "name",
+        "other"
+      ],
+      "affected": 360,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-10-29",
+      "detected_at": "2026-10-29",
+      "disclosed_at": "2026-12-25",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194287",
+          "published_at": "2026-12-25",
+          "title": "生徒の個人情報含む私物USBメモリを紛失 - 周南市"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-29",
+          "kind": "occurred",
+          "text": "午前に共用 PC で USB メモリを使用し、同日昼前に所在不明に気付く",
+          "source": 0
+        },
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "報道日。市の公表日は未確認。校内捜索でも見つからず、生徒・保護者への通知と説明会を実施",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "lost-media",
+        "school-roster",
+        "student-info"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-25-jka",
+      "org": "jka",
+      "org_name": "公益財団法人JKA",
+      "org_aliases": [
+        "JKA",
+        "KEIRIN.JP",
+        "keirin-autorace.or.jp",
+        "keirin.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "JKA 競輪の基幹システム（車両情報システム）サーバ侵害、会員情報流出のおそれ",
+      "summary": "競輪の基幹システム「車両情報システム」の一部サーバが外部からアクセスを受け、競輪の開催や電話投票の決済処理に影響が出た。公式投票サービス KEIRIN.JP の CTC 会員の個人情報が流出した可能性があり、影響範囲を調査中。",
+      "cause": "unauthorized_access",
+      "vector": "車両情報システムの一部サーバへの外部からのアクセス（手口は未公表）",
+      "data_types": [
+        "other"
+      ],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-25",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194711",
+          "published_at": "2026-12-25",
+          "title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "kind": "updated",
+          "text": "12 月 23〜24 日ごろから開催・決済処理に影響。一部銀行の電話投票で 23 日夜以降の精算・入金が未完了",
+          "source": 0
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "updated",
+          "text": "予定レースの順延・中止が発生し、KEIRIN.JP を停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "報道日。組織の発表本文は取得できず（公式サイトが 403）、公表日は未確認。システムベンダーと調査中",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "service-outage",
+        "member-info",
+        "network-intrusion"
+      ],
+      "created_at": "2026-12-26",
+      "updated_at": "2026-12-26"
     }
   ]
 }

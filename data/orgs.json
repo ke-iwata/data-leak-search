@@ -2833,6 +2833,22 @@
   "last": "2026-12-15",
   "affected_total": 3000000
  },
+ "meitetsu-kanko-service": {
+  "name": "名鉄観光サービス株式会社",
+  "aliases": [
+   "名鉄観光サービス",
+   "名鉄観光",
+   "mwt.co.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-15-meitetsu-kanko-service"
+  ],
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "affected_total": 4000000
+ },
  "golf-do": {
   "name": "株式会社ゴルフドゥ",
   "aliases": [
@@ -2983,6 +2999,25 @@
   "last": "2026-12-22",
   "affected_total": 156839
  },
+ "thirdwave": {
+  "name": "株式会社サードウェーブ",
+  "aliases": [
+   "サードウェーブ",
+   "ドスパラ",
+   "dospara",
+   "THIRDWAVE",
+   "dospara.co.jp",
+   "twave.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-23-thirdwave"
+  ],
+  "first": "2026-12-23",
+  "last": "2026-12-23",
+  "affected_total": 7275328
+ },
  "shachihata": {
   "name": "シヤチハタ株式会社",
   "aliases": [
@@ -3000,5 +3035,88 @@
   "first": "2026-12-24",
   "last": "2026-12-24",
   "affected_total": 0
+ },
+ "b-league": {
+  "name": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
+  "aliases": [
+   "B.LEAGUE",
+   "Bリーグ",
+   "ジャパン・プロフェッショナル・バスケットボールリーグ",
+   "bleague.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-24-b-league"
+  ],
+  "first": "2026-12-24",
+  "last": "2026-12-24",
+  "affected_total": 1169
+ },
+ "shunan-city": {
+  "name": "周南市",
+  "aliases": [
+   "周南市教育委員会",
+   "city.shunan.lg.jp"
+  ],
+  "industry": "education",
+  "country": "JP",
+  "incidents": [
+   "2026-12-25-shunan-city"
+  ],
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "affected_total": 360
+ },
+ "jka": {
+  "name": "公益財団法人JKA",
+  "aliases": [
+   "JKA",
+   "KEIRIN.JP",
+   "keirin-autorace.or.jp",
+   "keirin.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-25-jka"
+  ],
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "affected_total": 0
+ },
+ "cocos-japan": {
+  "name": "株式会社ココスジャパン",
+  "aliases": [
+   "ココスジャパン",
+   "ココス",
+   "ココスのテイクアウト",
+   "cocos-jpn.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-25-cocos-japan"
+  ],
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "affected_total": 1149405
+ },
+ "animate": {
+  "name": "株式会社アニメイト",
+  "aliases": [
+   "アニメイト",
+   "アニメイト通販",
+   "animate",
+   "animate.co.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-25-animate"
+  ],
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "affected_total": 9873
  }
 }
