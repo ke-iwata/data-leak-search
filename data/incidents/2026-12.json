@@ -4081,6 +4081,77 @@
       ],
       "created_at": "2026-12-26",
       "updated_at": "2026-12-26"
+    },
+    {
+      "id": "2026-12-24-benesse",
+      "org": "benesse",
+      "org_name": "株式会社ベネッセコーポレーション",
+      "org_aliases": [
+        "ベネッセ",
+        "Benesse",
+        "benesse.co.jp",
+        "進研ゼミ",
+        "こどもちゃれんじ"
+      ],
+      "industry": "education",
+      "country": "JP",
+      "title": "ベネッセ 会員サイトへの不正アクセス検知、全デジタルサービスを停止",
+      "summary": "一部会員サイトで不正なアクセスを検知し、安全確認のため個人向け・学校向けの全デジタルサービスを停止した。漏えいの有無や件数、原因は公表されておらず調査中。多くのサービスは 2027 年 1 月 5 日頃まで停止の見込み。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-24",
+      "disclosed_at": "2026-12-24",
+      "status": "investigating",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "株式会社ベネッセコーポレーション",
+          "url": "https://company.benesse.co.jp/notice/post.html",
+          "published_at": "2026-12-24",
+          "title": "【重要】弊社デジタルサービスの安全確認のための停止について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+          "published_at": "2026-12-27",
+          "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "kind": "detected",
+          "text": "一部会員サイトで不正なアクセスを検知（時刻は未公表）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "disclosed",
+          "text": "個人向け・学校向けの全デジタルサービスの停止を公表。漏えいの有無は記載なし、詳細は調査中",
+          "source": 0
+        },
+        {
+          "date": "2026-12-27",
+          "kind": "updated",
+          "text": "まとめ記事によると Classi など学校向けサービスの多くは 1 月 5 日頃まで停止、tetoru は再開の目処なし。学校向けシステム提供の EDUCOM も一部サービスを停止",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "service-outage",
+        "member-info",
+        "edtech"
+      ],
+      "created_at": "2026-12-27",
+      "updated_at": "2026-12-27"
     }
   ]
 }

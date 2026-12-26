@@ -3036,6 +3036,24 @@
   "last": "2026-12-24",
   "affected_total": 0
  },
+ "benesse": {
+  "name": "株式会社ベネッセコーポレーション",
+  "aliases": [
+   "ベネッセ",
+   "Benesse",
+   "benesse.co.jp",
+   "進研ゼミ",
+   "こどもちゃれんじ"
+  ],
+  "industry": "education",
+  "country": "JP",
+  "incidents": [
+   "2026-12-24-benesse"
+  ],
+  "first": "2026-12-24",
+  "last": "2026-12-24",
+  "affected_total": 0
+ },
  "b-league": {
   "name": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
   "aliases": [

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:20:00+09:00",
+  "stats": {
+    "collected": 12,
+    "candidates": 8,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "ベネッセが一部会員サイトで不正アクセスを検知し、進研ゼミや Classi など個人向け・学校向けの全デジタルサービスを停止。漏えいの有無は調査中で、多くは 1 月 5 日頃まで停止の見込み。",
+      "incidents": [
+        "2026-12-24-benesse"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-24-benesse"
+  ],
+  "updated": [],
+  "skipped": []
+}
