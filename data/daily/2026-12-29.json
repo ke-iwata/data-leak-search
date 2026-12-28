@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T05:40:00+09:00",
+  "stats": {
+    "collected": 13,
+    "candidates": 9,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 4
+  },
+  "digest": [
+    {
+      "text": "三井不動産リアルティの「三井のリハウス」査定システムに不正アクセス。査定依頼顧客 733 件のほか登記情報 3,012 件や他社担当者情報などのファイルが外部に取得された（12/14・12/18 公表）。",
+      "incidents": [
+        "2026-12-14-mitsui-fudosan-realty"
+      ]
+    },
+    {
+      "text": "包装資材通販「箱マイスター」でソフトウェアの脆弱性悪用により会員情報 推計 15,641 件が流出の可能性。",
+      "incidents": [
+        "2026-12-28-takakuwa-bijutsu-insatsu"
+      ]
+    },
+    {
+      "text": "海外ではベルギーの政党 MR がクリスマスにデータを公開され（HIBP 57,678 件）、米 Orlando Health は AI 型攻撃ツールによるサイバー攻撃でシステムを停止（患者情報への影響は未公表）。",
+      "incidents": [
+        "2026-12-25-mouvement-reformateur",
+        "2026-12-21-orlando-health"
+      ]
+    },
+    {
+      "text": "福岡県の測量・登記委託先が土地所有者 25 人分などを含む書類を紛失。",
+      "incidents": [
+        "2026-12-28-fukuoka-pref"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-14-mitsui-fudosan-realty",
+    "2026-12-28-takakuwa-bijutsu-insatsu",
+    "2026-12-28-fukuoka-pref",
+    "2026-12-21-orlando-health",
+    "2026-12-25-mouvement-reformateur"
+  ],
+  "updated": [],
+  "skipped": [
+    {
+      "url": "https://www.security-next.com/194793",
+      "reason": "MySqlConnector の脆弱性情報で事案ではない"
+    },
+    {
+      "url": "https://www.security-next.com/194777",
+      "reason": "日本クレジット協会の対応ガイド公開で個別事案ではない"
+    },
+    {
+      "url": "https://haveibeenpwned.com/Breach/LeakedCx",
+      "reason": "HIBP のみで運営主体の所在国・組織実体を確認できず台帳の必須項目（country）を埋められないため見送り"
+    },
+    {
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/005831",
+      "reason": "処理済み（2026-12-28 に skip 済みの majica ポイント不正付与）"
+    }
+  ]
+}

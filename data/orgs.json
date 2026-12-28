@@ -220,16 +220,18 @@
   "aliases": [
    "福岡県庁",
    "pref.fukuoka.lg.jp",
-   "福岡県働きやすい介護職場認証制度"
+   "福岡県働きやすい介護職場認証制度",
+   "福岡県農林業総合試験場"
   ],
   "industry": "public",
   "country": "JP",
   "incidents": [
+   "2026-12-28-fukuoka-pref",
    "2026-09-29-fukuoka-pref"
   ],
   "first": "2026-09-29",
-  "last": "2026-09-29",
-  "affected_total": 183
+  "last": "2026-12-28",
+  "affected_total": 211
  },
  "sagawa-express": {
   "name": "佐川急便株式会社",
@@ -2762,6 +2764,22 @@
   "last": "2026-12-11",
   "affected_total": 269727
  },
+ "mitsui-fudosan-realty": {
+  "name": "三井不動産リアルティ株式会社",
+  "aliases": [
+   "三井不動産リアルティ",
+   "三井のリハウス",
+   "mf-realty.jp"
+  ],
+  "industry": "service",
+  "country": "JP",
+  "incidents": [
+   "2026-12-14-mitsui-fudosan-realty"
+  ],
+  "first": "2026-12-14",
+  "last": "2026-12-14",
+  "affected_total": 733
+ },
  "lacoste-japan": {
   "name": "ラコステ ジャパン",
   "aliases": [
@@ -2954,6 +2972,20 @@
   "last": "2026-12-21",
   "affected_total": 3770000
  },
+ "orlando-health": {
+  "name": "Orlando Health",
+  "aliases": [
+   "orlandohealth.com"
+  ],
+  "industry": "medical",
+  "country": "US",
+  "incidents": [
+   "2026-12-21-orlando-health"
+  ],
+  "first": "2026-12-21",
+  "last": "2026-12-21",
+  "affected_total": 0
+ },
  "ss-bodyguard": {
   "name": "エスエスボディガード",
   "aliases": [
@@ -3086,6 +3118,21 @@
   "last": "2026-12-25",
   "affected_total": 360
  },
+ "mouvement-reformateur": {
+  "name": "Mouvement Réformateur",
+  "aliases": [
+   "mr.be",
+   "Mouvement Reformateur"
+  ],
+  "industry": "service",
+  "country": "BE",
+  "incidents": [
+   "2026-12-25-mouvement-reformateur"
+  ],
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "affected_total": 57678
+ },
  "jka": {
   "name": "公益財団法人JKA",
   "aliases": [
@@ -3136,5 +3183,20 @@
   "first": "2026-12-25",
   "last": "2026-12-25",
   "affected_total": 9873
+ },
+ "takakuwa-bijutsu-insatsu": {
+  "name": "高桑美術印刷",
+  "aliases": [
+   "箱マイスター",
+   "takakuwa.wave.jp"
+  ],
+  "industry": "retail",
+  "country": "JP",
+  "incidents": [
+   "2026-12-28-takakuwa-bijutsu-insatsu"
+  ],
+  "first": "2026-12-28",
+  "last": "2026-12-28",
+  "affected_total": 15641
  }
 }

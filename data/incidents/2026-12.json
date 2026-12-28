@@ -4152,6 +4152,357 @@
       ],
       "created_at": "2026-12-27",
       "updated_at": "2026-12-27"
+    },
+    {
+      "id": "2026-12-14-mitsui-fudosan-realty",
+      "org": "mitsui-fudosan-realty",
+      "org_name": "三井不動産リアルティ株式会社",
+      "org_aliases": [
+        "三井不動産リアルティ",
+        "三井のリハウス",
+        "mf-realty.jp"
+      ],
+      "industry": "service",
+      "country": "JP",
+      "title": "三井不動産リアルティ 「三井のリハウス」不動産査定システムへの不正アクセスで顧客情報など漏えい",
+      "summary": "不動産査定システムが第三者の不正アクセスを受け、保存ファイルの一部が外部に取得された。査定依頼顧客 733 件の氏名・連絡先・査定情報のほか、登記情報 3,012 件、他社担当者情報 1,239 件、従業員氏名 1,073 件なども対象。カード・口座・マイナンバーは含まれない。",
+      "cause": "unauthorized_access",
+      "vector": "不動産査定システムへの不正アクセス（手口は未公表）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "other"
+      ],
+      "affected": 733,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": "2026-12-08",
+      "disclosed_at": "2026-12-14",
+      "status": "reported",
+      "confidence": 0.9,
+      "sources": [
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "三井不動産リアルティ株式会社",
+          "url": "https://www.mf-realty.jp/news/2026/re_pdf/20261218_01.pdf",
+          "published_at": "2026-12-18",
+          "title": "「三井のリハウス」不動産査定システムへの不正アクセスによる情報漏洩について（第2報）"
+        },
+        {
+          "role": "primary",
+          "trust": "official",
+          "publisher": "三井不動産リアルティ株式会社",
+          "url": "https://www.mf-realty.jp/news/2026/re_pdf/20261217_01.pdf",
+          "published_at": "2026-12-14",
+          "title": "「三井のリハウス」不動産査定システムへの不正アクセスによる情報漏洩について"
+        },
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194344",
+          "published_at": "2026-12-28",
+          "title": "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "kind": "detected",
+          "text": "不動産査定システムへの不正アクセスを確認し、対象サーバーを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-14",
+          "kind": "disclosed",
+          "text": "第一報を公表。査定依頼顧客 733 件の漏えい、参考資料などは件数調査中",
+          "source": 1
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "updated",
+          "text": "第 2 報で参考資料等の件数（成約・売出事例 389 件、登記情報 3,012 件、他社担当者 1,239 件、従業員氏名 1,073 件）を公表。国土交通省を通じ個人情報保護委員会へ報告済み",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "web-service",
+        "business-contacts",
+        "employee-info"
+      ],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "2026-12-28-takakuwa-bijutsu-insatsu",
+      "org": "takakuwa-bijutsu-insatsu",
+      "org_name": "高桑美術印刷",
+      "org_aliases": [
+        "箱マイスター",
+        "takakuwa.wave.jp"
+      ],
+      "industry": "retail",
+      "country": "JP",
+      "title": "高桑美術印刷 包装資材通販サイト「箱マイスター」への不正アクセスで会員情報流出の可能性",
+      "summary": "包装資材の通販サイト「箱マイスター」で、サイトの一部機能が悪用され第三者がアクセスした痕跡が見つかった。2026 年 10 月 10 日時点の会員情報のうち推計 15,641 件の氏名・住所・生年月日・購入履歴などが流出した可能性がある。",
+      "cause": "unauthorized_access",
+      "vector": "サイトで使用していたソフトウェアの脆弱性を悪用し、一部機能経由でアクセスされたとみられる",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "other"
+      ],
+      "affected": 15641,
+      "affected_is_estimate": true,
+      "occurred_at": "2026-10-10",
+      "detected_at": "2026-12-09",
+      "disclosed_at": "2026-12-28",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194466",
+          "published_at": "2026-12-28",
+          "title": "包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-10",
+          "kind": "occurred",
+          "text": "10 月 10〜11 日に第三者によるアクセスの痕跡",
+          "source": 0
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "detected",
+          "text": "不正アクセスの可能性が判明し、同日サイトを停止",
+          "source": 0
+        },
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "報道で判明（組織の公表日は未確認のため報道日を公表日とした）",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "ec-site",
+        "member-info",
+        "vulnerability-exploit"
+      ],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "2026-12-28-fukuoka-pref",
+      "org": "fukuoka-pref",
+      "org_name": "福岡県",
+      "org_aliases": [
+        "福岡県庁",
+        "pref.fukuoka.lg.jp",
+        "福岡県農林業総合試験場"
+      ],
+      "industry": "public",
+      "country": "JP",
+      "title": "福岡県 農林業総合試験場の測量・登記委託先が土地所有者情報を含む書類を紛失",
+      "summary": "農林業総合試験場豊前分場が敷地の測量・登記を委託した土地家屋調査士協会で、立会証明書兼筆界承諾書と添付資料が所在不明になった。土地所有者 25 人分の氏名・住所・地番などと、署名者 3 人の連絡先・印影が含まれる。",
+      "cause": "lost_device",
+      "vector": "委託先担当者が書類を携行したまま業務外の施設に立ち寄った後に紛失。不用品処分やシュレッダー処分に紛れた可能性",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "other"
+      ],
+      "affected": 28,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-10-03",
+      "detected_at": "2026-10-03",
+      "disclosed_at": "2026-12-28",
+      "status": "disclosed",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Security NEXT",
+          "url": "https://www.security-next.com/194727",
+          "published_at": "2026-12-28",
+          "title": "委託先が測量や登記関連の書類を紛失 - 福岡県"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-10-03",
+          "kind": "occurred",
+          "text": "委託先が書類を携行して業務外の施設に立ち寄った後、土地所有者宅へ向かう途中で紛失に気付く",
+          "source": 0
+        },
+        {
+          "date": "2026-12-28",
+          "kind": "disclosed",
+          "text": "報道で判明（県の発表ページは未確認）。対象者を訪問して説明・謝罪",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "contractor",
+        "lost-media",
+        "government"
+      ],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "2026-12-21-orlando-health",
+      "org": "orlando-health",
+      "org_name": "Orlando Health",
+      "org_aliases": [
+        "orlandohealth.com"
+      ],
+      "industry": "medical",
+      "country": "US",
+      "title": "Orlando Health（米フロリダ州）サイバー攻撃でシステム停止、AI 型攻撃ツール「ARTEX」と説明",
+      "summary": "米フロリダ州の医療機関 Orlando Health がサイバー攻撃を受け、12 月 20 日夜に一部システムを予防的に停止した。12 月 24 日に AI エージェント型の攻撃ツール「ARTEX」による攻撃と説明。患者情報への影響は公表されていない。",
+      "cause": "unauthorized_access",
+      "vector": "AI エージェント型ペネトレーションテストツール「ARTEX」による攻撃と説明",
+      "data_types": [],
+      "affected": null,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-12-20",
+      "detected_at": "2026-12-20",
+      "disclosed_at": "2026-12-21",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "piyolog",
+          "url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
+          "published_at": "2026-12-28",
+          "title": "「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-20",
+          "kind": "detected",
+          "text": "一部の技術システムを予防的にオフライン化（米東部時間）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "disclosed",
+          "text": "サイバー事象で電子システムと電話回線に影響と公表",
+          "source": 0
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "updated",
+          "text": "AI 型攻撃ツール「ARTEX」による攻撃と説明。患者ポータルを一部再開",
+          "source": 0
+        },
+        {
+          "date": "2026-12-26",
+          "kind": "updated",
+          "text": "封じ込めたとの認識を示す。患者データへのアクセス有無は未公表。11 月に別グループがリークサイトに掲載したとの訴訟上の主張があるが、組織は未確認",
+          "source": 0
+        }
+      ],
+      "keywords": [
+        "service-outage",
+        "generative-ai",
+        "health-info"
+      ],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": "2026-12-25-mouvement-reformateur",
+      "org": "mouvement-reformateur",
+      "org_name": "Mouvement Réformateur",
+      "org_aliases": [
+        "mr.be",
+        "Mouvement Reformateur"
+      ],
+      "industry": "service",
+      "country": "BE",
+      "title": "ベルギーの政党 Mouvement Réformateur サイバー攻撃で党員・支持者などのデータが公開",
+      "summary": "ベルギーの政党 MR が 12 月 25 日にサイバー攻撃を受け、党員・元党員・議員・オンラインショップ顧客などのデータが攻撃者の用意したサイトで公開された。氏名・住所・電話番号・メールのほか一部で銀行口座番号を含む。党首が攻撃を認め、刑事告訴の方針。",
+      "cause": "unauthorized_access",
+      "vector": null,
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "bank",
+        "other"
+      ],
+      "affected": 57678,
+      "affected_is_estimate": false,
+      "occurred_at": "2026-12-25",
+      "detected_at": "2026-12-25",
+      "disclosed_at": "2026-12-25",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "RTBF",
+          "url": "https://www.rtbf.be/article/le-mr-victime-d-un-piratage-des-hackers-affirment-avoir-publie-les-donnees-d-adherents-d-elus-et-de-clients-11834722",
+          "published_at": "2026-12-25",
+          "title": "Le MR victime d'un piratage : les données de membres, anciens membres et mandataires publiées par des hackers"
+        },
+        {
+          "role": "secondary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/MR",
+          "published_at": "2026-12-28",
+          "title": "Mouvement Réformateur"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-25",
+          "kind": "occurred",
+          "text": "党の公式アドレスを装いデータ公開を告げるメールが関係者に送信され、ウェブサイトにも影響",
+          "source": 0
+        },
+        {
+          "date": "2026-12-25",
+          "kind": "disclosed",
+          "text": "党が攻撃を認め、刑事告訴の方針を示す。報道は約 10 万人分（現党員約 3.5 万・元党員約 6.5 万など）のデータが閲覧可能と報じた",
+          "source": 0
+        },
+        {
+          "date": "2026-12-28",
+          "kind": "updated",
+          "text": "HIBP が 57,678 件のメールアドレスを収録。政治的見解も含むセンシティブ扱い",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "leak-published",
+        "member-info",
+        "phishing-mail"
+      ],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29"
     }
   ]
 }
