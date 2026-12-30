@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T05:25:00+09:00",
+  "stats": {
+    "collected": 2,
+    "candidates": 1,
+    "sources_ok": 7,
+    "sources_total": 7,
+    "failed_sources": [],
+    "skipped_count": 0
+  },
+  "digest": [
+    {
+      "text": "米スキーリゾート運営の Vail Resorts で不正アクセス。恐喝グループがデータを公開し、HIBP は約 894 万件のメールアドレスを収録（会社は件数未公表・調査中）。",
+      "incidents": [
+        "2026-12-23-vail-resorts"
+      ]
+    }
+  ],
+  "new": [
+    "2026-12-23-vail-resorts"
+  ],
+  "updated": [],
+  "skipped": []
+}

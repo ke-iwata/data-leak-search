@@ -51,6 +51,14 @@
   "incident": "2026-12-24-b-league",
   "at": "2026-12-25"
  },
+ "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach": {
+  "incident": "2026-12-23-vail-resorts",
+  "at": "2026-12-23"
+ },
+ "https://haveibeenpwned.com/Breach/Vail": {
+  "incident": "2026-12-23-vail-resorts",
+  "at": "2026-12-30"
+ },
  "https://www.dospara.co.jp/event/info-261223.html": {
   "incident": "2026-12-23-thirdwave",
   "at": "2026-12-23"

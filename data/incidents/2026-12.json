@@ -4503,6 +4503,91 @@
       ],
       "created_at": "2026-12-29",
       "updated_at": "2026-12-29"
+    },
+    {
+      "id": "2026-12-23-vail-resorts",
+      "org": "vail-resorts",
+      "org_name": "Vail Resorts",
+      "org_aliases": [
+        "Vail Resorts, Inc.",
+        "vail.com",
+        "vailresorts.com",
+        "Epic Pass"
+      ],
+      "industry": "service",
+      "country": "US",
+      "title": "Vail Resorts 不正アクセスで顧客・従業員情報が流出、恐喝グループがデータを公開",
+      "summary": "米スキーリゾート運営の Vail Resorts が、社内システムの一部に第三者が不正にアクセスしたことを従業員向けに認めた。恐喝グループ Inception が犯行を主張してデータをリークサイトで公開し、HIBP は約 894 万件のメールアドレスのほか氏名・連絡先・生年月日・Epic Pass の購入履歴・カード情報の一部などを収録した。会社は影響範囲や件数を公表しておらず調査を継続中。",
+      "cause": "unauthorized_access",
+      "vector": "多数の企業を狙った広範な攻撃キャンペーンの一環で社内システムの一部に不正アクセス（会社説明）",
+      "data_types": [
+        "name",
+        "address",
+        "phone",
+        "email",
+        "birthday",
+        "card",
+        "other"
+      ],
+      "affected": 8945406,
+      "affected_is_estimate": false,
+      "occurred_at": null,
+      "detected_at": null,
+      "disclosed_at": "2026-12-23",
+      "status": "investigating",
+      "confidence": 0.7,
+      "sources": [
+        {
+          "role": "secondary",
+          "trust": "media",
+          "publisher": "Vail Daily",
+          "url": "https://www.vaildaily.com/news/current-and-former-vail-resorts-employees-should-be-on-high-alert-following-data-breach/",
+          "published_at": "2026-12-23",
+          "title": "Current and former Vail Resorts' employees should be on high alert following data breach"
+        },
+        {
+          "role": "secondary",
+          "trust": "aggregator",
+          "publisher": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/Breach/Vail",
+          "published_at": "2026-12-30",
+          "title": "Vail Resorts"
+        }
+      ],
+      "timeline": [
+        {
+          "date": null,
+          "kind": "occurred",
+          "text": "2026 年 12 月上旬に攻撃（第三者トラッカーは 12 月 1 日としているが会社は日付を公表していない）",
+          "source": 0
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "detected",
+          "text": "CIO 名の社内メールで、システムが不正な活動を検知し封じ込め、連邦法執行機関に通報したと従業員に通知",
+          "source": 0
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "disclosed",
+          "text": "報道で会社の説明が公表される。重要システムや営業への影響はなく調査を継続中。漏えいしたデータの種類・件数は未公表",
+          "source": 0
+        },
+        {
+          "date": "2026-12-30",
+          "kind": "updated",
+          "text": "HIBP が 8,945,406 件のメールアドレスを収録。氏名・住所・電話・生年月日・Epic Pass の購入履歴・カード情報の一部・アンケート回答、従業員の役職などを含むとされる",
+          "source": 1
+        }
+      ],
+      "keywords": [
+        "leak-published",
+        "member-info",
+        "employee-info",
+        "travel"
+      ],
+      "created_at": "2026-12-31",
+      "updated_at": "2026-12-31"
     }
   ]
 }

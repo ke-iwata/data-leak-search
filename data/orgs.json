@@ -3031,6 +3031,23 @@
   "last": "2026-12-22",
   "affected_total": 156839
  },
+ "vail-resorts": {
+  "name": "Vail Resorts",
+  "aliases": [
+   "Vail Resorts, Inc.",
+   "vail.com",
+   "vailresorts.com",
+   "Epic Pass"
+  ],
+  "industry": "service",
+  "country": "US",
+  "incidents": [
+   "2026-12-23-vail-resorts"
+  ],
+  "first": "2026-12-23",
+  "last": "2026-12-23",
+  "affected_total": 8945406
+ },
  "thirdwave": {
   "name": "株式会社サードウェーブ",
   "aliases": [
