@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:20:00+09:00",
+  "stats": {"collected": 3, "candidates": 1, "sources_ok": 7, "sources_total": 7, "failed_sources": [], "skipped_count": 0},
+  "digest": [
+    {"text": "新規事案なし。候補は HIBP の Vail Resorts の 1 件のみで、昨日登録済みの事案（2026-12-23-vail-resorts）と同じ出典のため追加更新なし。", "incidents": ["2026-12-23-vail-resorts"]}
+  ],
+  "new": [],
+  "updated": [],
+  "skipped": []
+}
