@@ -1,0 +1,11 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T05:10:00+09:00",
+  "stats": {"collected": 2, "candidates": 0, "sources_ok": 7, "sources_total": 7, "failed_sources": [], "skipped_count": 0},
+  "digest": [
+    {"text": "新規事案なし。年始休暇で各情報源の更新が少なく、収集した 2 件（Security NEXT）はいずれも漏えいキーワードに該当せず候補 0 件。", "incidents": []}
+  ],
+  "new": [],
+  "updated": [],
+  "skipped": []
+}
